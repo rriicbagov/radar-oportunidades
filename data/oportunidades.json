@@ -31,7 +31,7 @@
     ],
     "extracted": false,
     "product": "cooperacion",
-    "verifiedAt": "2026-12-05",
+    "verifiedAt": "2026-12-11",
     "dateNote": "La ficha corresponde al ejercicio 2026. La CONABIP no fija un día límite para adherirse.",
     "sub": {
       "eje": 2,
@@ -995,7 +995,7 @@
       "contra"
     ],
     "deadlineAt": "2027-01-05T16:00:00Z",
-    "verifiedAt": "2026-12-05",
+    "verifiedAt": "2026-12-11",
     "reviewNote": "El tópico abierto hoy (centros europeos de startups y scaleups) exige hubs de Estados miembros o países asociados: actores argentinos no pueden integrarlo directamente. Conviene mirar los tópicos de la convocatoria 2027.1 (junio de 2027)."
   },
   {
@@ -1946,7 +1946,7 @@
       "e": true
     },
     "extracted": true,
-    "verifiedAt": "2026-12-05",
+    "verifiedAt": "2026-12-11",
     "deadlineAt": "2027-01-01T06:59:00Z",
     "sub": {
       "eje": 4,
@@ -2324,7 +2324,7 @@
       "e": true
     },
     "extracted": true,
-    "verifiedAt": "2026-12-05",
+    "verifiedAt": "2026-12-11",
     "deadlineAt": "2027-01-12T10:59:00Z",
     "sub": {
       "eje": 2,
@@ -2660,7 +2660,7 @@
       "e": false
     },
     "extracted": true,
-    "verifiedAt": "2026-12-05",
+    "verifiedAt": "2026-12-11",
     "sub": {
       "eje": 2,
       "urg": 2,
@@ -2706,7 +2706,7 @@
       "e": false
     },
     "extracted": true,
-    "verifiedAt": "2026-12-05",
+    "verifiedAt": "2026-12-11",
     "sub": {
       "eje": 2,
       "urg": 2,
@@ -2734,7 +2734,7 @@
       "Salud",
       "Ciencia, tecnología e innovación"
     ],
-    "amount": "Subvención para investigación según el presupuesto de la propuesta",
+    "amount": "Subvención para investigación según el presupuesto de la propuesta. Sin tope fijo: suele financiar 5 o 6 proyectos por año, con un promedio cercano a USD 50.000 por unos 20 meses.",
     "objective": "Investigar cómo la convivencia y las intervenciones con animales se relacionan con la salud y el bienestar.",
     "eligibility": "Instituciones académicas y organizaciones sin fines de lucro de cualquier país, incluidas las de Córdoba.",
     "requirements": "Enviar la propuesta a submissions@habri.org según la guía anual. Tramitar las aprobaciones éticas correspondientes y prever atención veterinaria. Se excluyen procedimientos invasivos.",
@@ -2752,7 +2752,7 @@
       "e": true
     },
     "extracted": true,
-    "verifiedAt": "2026-12-05",
+    "verifiedAt": "2026-12-11",
     "sub": {
       "eje": 4,
       "urg": 2,
@@ -2838,7 +2838,7 @@
     ],
     "scores": {
       "s": 2,
-      "o": 3,
+      "o": 2,
       "e": 2.5
     },
     "estimated": {
@@ -2847,11 +2847,11 @@
       "e": false
     },
     "extracted": true,
-    "verifiedAt": "2026-12-05",
+    "verifiedAt": "2026-12-11",
     "dateNote": "Inscripción hasta el 10/01/2027. Los equipos registrados pueden entregar la propuesta hasta el 31/01/2027.",
     "sub": {
       "eje": 2,
-      "urg": 2,
+      "urg": 1,
       "part": 1,
       "tipo": 1,
       "contra": 1,
@@ -2893,7 +2893,7 @@
       "e": false
     },
     "extracted": true,
-    "verifiedAt": "2026-12-05",
+    "verifiedAt": "2026-12-11",
     "sub": {
       "eje": 4,
       "urg": 2,
@@ -2937,7 +2937,7 @@
       "e": false
     },
     "extracted": true,
-    "verifiedAt": "2026-12-05",
+    "verifiedAt": "2026-12-11",
     "dateNote": "Cierra el 1 de febrero a las 23:59 UTC−12, el 2 de febrero a las 08:59 en Córdoba.",
     "deadlineAt": "2027-02-02T11:59:00Z",
     "sub": {
@@ -3313,7 +3313,7 @@
     "requirements": "Formulario completo, propuesta con objetivos, actividades e impacto, presupuesto detallado, constancia de registro y estructura del equipo. THRIVE es para organizaciones ya financiadas por ORT.",
     "scores": {
       "s": 2,
-      "o": 2,
+      "o": 1,
       "e": 2.0
     },
     "estimated": {
@@ -3328,7 +3328,7 @@
     "reviewNote": "El tope de presupuesto anual varía entre fuentes (USD 50.000 o 100.000). Confirmar en el portal oficial antes de postular.",
     "sub": {
       "eje": 2,
-      "urg": 1,
+      "urg": 0,
       "part": 1,
       "tipo": 1,
       "contra": 0.5,
@@ -3814,7 +3814,7 @@
       "https://initiatives.weforum.org/technology-pioneers/criteria"
     ],
     "extracted": true,
-    "verifiedAt": "2026-12-05",
+    "verifiedAt": "2026-12-11",
     "addedAt": "2026-11-29",
     "sub": {
       "eje": 4,
@@ -3872,7 +3872,7 @@
       "e": false
     },
     "extracted": true,
-    "verifiedAt": "2026-12-05",
+    "verifiedAt": "2026-12-11",
     "addedAt": "2026-11-29",
     "sub": {
       "eje": 2,
@@ -5210,7 +5210,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-05",
-    "verifiedAt": "2026-12-05",
+    "verifiedAt": "2026-12-11",
     "sub": {
       "part": 0,
       "tipo": 1,
