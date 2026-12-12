@@ -61,7 +61,7 @@
     ],
     "amount": "ARS 2.000.000 a 35.000.000 (préstamo a tasa 0 % más UVA, hasta 60 cuotas)",
     "objective": "Financiar procesos creativos, producción, equipamiento, mobiliario y materiales de empresas culturales y creativas.",
-    "eligibility": "Empresas con domicilio legal en Argentina, objeto artístico-cultural y capacidad estatutaria de endeudamiento.",
+    "eligibility": "Empresas con domicilio legal en Argentina, objeto artístico-cultural y capacidad estatutaria de endeudamiento, con al menos un balance anual completo.",
     "requirements": "Garantía de Sociedad de Garantía Recíproca por el total de la deuda y solicitud en la plataforma del FNA.",
     "scores": {
       "s": 2,
@@ -79,7 +79,7 @@
     ],
     "extracted": false,
     "product": "cooperacion",
-    "verifiedAt": "2026-12-06",
+    "verifiedAt": "2026-12-12",
     "sub": {
       "eje": 2,
       "urg": 2,
@@ -168,7 +168,7 @@
     ],
     "extracted": false,
     "product": "cooperacion",
-    "verifiedAt": "2026-12-06",
+    "verifiedAt": "2026-12-12",
     "sub": {
       "eje": 2,
       "urg": 2,
@@ -262,7 +262,7 @@
     ],
     "extracted": true,
     "product": "becas",
-    "verifiedAt": "2026-12-06",
+    "verifiedAt": "2026-12-12",
     "sub": {
       "eje": 4,
       "urg": 2,
@@ -309,7 +309,7 @@
     "extracted": true,
     "product": "cooperacion",
     "dateNote": "Recepción continua durante todo el año.",
-    "verifiedAt": "2026-12-06",
+    "verifiedAt": "2026-12-12",
     "sub": {
       "eje": 4,
       "urg": 2,
@@ -548,7 +548,7 @@
     ],
     "extracted": false,
     "product": "cooperacion",
-    "verifiedAt": "2026-12-06",
+    "verifiedAt": "2026-12-12",
     "sub": {
       "eje": 2,
       "urg": 2,
@@ -648,7 +648,7 @@
     ],
     "extracted": true,
     "product": "cooperacion",
-    "verifiedAt": "2026-12-06",
+    "verifiedAt": "2026-12-12",
     "sub": {
       "eje": 4,
       "urg": 2,
@@ -1127,7 +1127,7 @@
     "extracted": true,
     "product": "cooperacion",
     "deadlineAt": "2029-12-31T23:00:00Z",
-    "verifiedAt": "2026-12-06",
+    "verifiedAt": "2026-12-12",
     "sub": {
       "eje": 4,
       "urg": 2,
@@ -1853,7 +1853,7 @@
       "e": true
     },
     "extracted": true,
-    "verifiedAt": "2026-12-06",
+    "verifiedAt": "2026-12-12",
     "sub": {
       "eje": 4,
       "urg": 2,
@@ -1901,7 +1901,7 @@
       "e": false
     },
     "extracted": true,
-    "verifiedAt": "2026-12-06",
+    "verifiedAt": "2026-12-12",
     "sub": {
       "eje": 4,
       "urg": 2,
@@ -2092,7 +2092,7 @@
       "e": false
     },
     "extracted": true,
-    "verifiedAt": "2026-12-06",
+    "verifiedAt": "2026-12-12",
     "deadlineAt": "2027-02-22T02:59:59Z",
     "sub": {
       "eje": 4,
@@ -2459,7 +2459,7 @@
     ],
     "scores": {
       "s": 4,
-      "o": 2,
+      "o": 1,
       "e": 2.0
     },
     "estimated": {
@@ -2471,7 +2471,7 @@
     "verifiedAt": "2026-12-10",
     "sub": {
       "eje": 4,
-      "urg": 1,
+      "urg": 0,
       "part": 1,
       "tipo": 1,
       "contra": 0.5,
@@ -2580,13 +2580,13 @@
   },
   {
     "id": "ea-funds-proyectos-alto-impacto",
-    "title": "Fondos de bienestar animal, IA e infraestructura del altruismo efectivo",
+    "title": "Fondos de bienestar animal e infraestructura del altruismo efectivo",
     "org": "Effective Altruism Funds",
     "product": "cooperacion",
     "state": "Abierta",
     "deadline": null,
     "dateText": "Sin fecha de cierre publicada",
-    "dateNote": "Recepción continua en los tres fondos indicados.",
+    "dateNote": "Recepción continua en los dos fondos que hoy aceptan solicitudes (Animal Welfare Fund y EA Infrastructure Fund).",
     "types": [
       "Financiera"
     ],
@@ -2595,8 +2595,8 @@
       "Desarrollo sostenible"
     ],
     "amount": "Financiación orientativa de USD 1.000 a 500.000, según el fondo",
-    "objective": "Apoyar proyectos para mejorar el bienestar animal, reducir riesgos derivados de la IA avanzada o fortalecer iniciativas de altruismo efectivo.",
-    "eligibility": "Personas y organizaciones de distintos países, incluida Argentina, con proyectos alineados con uno de los tres fondos.",
+    "objective": "Apoyar proyectos para mejorar el bienestar animal o fortalecer iniciativas de altruismo efectivo.",
+    "eligibility": "Personas y organizaciones de distintos países, incluida Argentina, con proyectos alineados con uno de los dos fondos.",
     "requirements": "Seleccionar un fondo y describir la intervención, el impacto esperado, los recursos y la capacidad de ejecución mediante el formulario del organismo.",
     "links": [
       "https://funds.effectivealtruism.org/apply-for-funding"
@@ -2612,7 +2612,7 @@
       "e": true
     },
     "extracted": true,
-    "verifiedAt": "2026-12-06",
+    "verifiedAt": "2026-12-12",
     "sub": {
       "eje": 4,
       "urg": 2,
@@ -3391,7 +3391,7 @@
   },
   {
     "extracted": true,
-    "verifiedAt": "2026-12-06",
+    "verifiedAt": "2026-12-12",
     "addedAt": "2026-11-25",
     "id": "rainforest-trust-2027",
     "title": "Financiamiento para crear áreas protegidas o conservadas",
@@ -3542,7 +3542,7 @@
   },
   {
     "extracted": true,
-    "verifiedAt": "2026-12-06",
+    "verifiedAt": "2026-12-12",
     "addedAt": "2026-11-25",
     "id": "erasmus-cbhe-2027",
     "title": "Erasmus+ 2027 · Desarrollo de capacidades en educación superior (CBHE)",
@@ -3887,7 +3887,7 @@
   {
     "extracted": false,
     "addedAt": "2026-11-30",
-    "verifiedAt": "2026-12-06",
+    "verifiedAt": "2026-12-12",
     "id": "lincoln-simposio-suelo-2027",
     "title": "Simposio Latinoamericano de Política de Suelo 2027 · Propuestas de sesiones",
     "org": "Lincoln Institute of Land Policy",
@@ -3903,7 +3903,7 @@
       "Desarrollo sostenible",
       "Ambiente y Economía Circular"
     ],
-    "amount": "No especificado · cubre pasaje, alojamiento y comidas de quienes presenten",
+    "amount": "No especificado · cubre pasaje, alojamiento, traslados, desayunos y almuerzos de la persona que presenta (no las cenas).",
     "objective": "Reúne investigaciones, experiencias de gestión y herramientas sobre política de suelo para debatirlas en el simposio regional de abril de 2027 y transformarlas en recomendaciones para América Latina.",
     "eligibility": "Equipos de investigación, universidades, funcionarios de gobiernos nacionales, provinciales y municipales, organismos multilaterales y organizaciones civiles de América Latina.",
     "requirements": "Propuesta individual o de hasta seis coautores en una de tres modalidades (investigación, experiencia de gestión o herramienta), con un resumen de hasta 550 palabras centrado en política de suelo y una breve biografía de cada participante. Se acepta español, portugués o inglés.",
@@ -3934,7 +3934,7 @@
   {
     "extracted": false,
     "addedAt": "2026-11-30",
-    "verifiedAt": "2026-12-06",
+    "verifiedAt": "2026-12-12",
     "id": "erasmus-jean-monnet-2027",
     "title": "Erasmus+ 2027 · Acciones Jean Monnet en educación superior",
     "org": "Comisión Europea · Erasmus+",
@@ -3982,7 +3982,7 @@
   {
     "extracted": false,
     "addedAt": "2026-11-30",
-    "verifiedAt": "2026-12-06",
+    "verifiedAt": "2026-12-12",
     "id": "rufford-small-grants",
     "title": "Rufford Small Grants · Proyectos de conservación de la naturaleza",
     "org": "The Rufford Foundation",
@@ -4018,53 +4018,6 @@
       "s": 4,
       "o": 3,
       "e": 2.5
-    },
-    "estimated": {
-      "s": false,
-      "o": false,
-      "e": false
-    }
-  },
-  {
-    "extracted": false,
-    "addedAt": "2026-11-30",
-    "verifiedAt": "2026-12-10",
-    "id": "creative-bureaucracy-2027",
-    "title": "Creative Bureaucracy Festival 2027 · Convocatoria global de participación",
-    "org": "Creative Bureaucracy Festival (Berlín)",
-    "product": "premios",
-    "state": "Abierta",
-    "deadline": "2026-12-11",
-    "deadlineAt": "2026-12-11T22:59:00Z",
-    "dateText": "Cierra el 11/12/2026 a las 23:59 (CET)",
-    "types": [
-      "Técnica"
-    ],
-    "themes": [
-      "Ciencia, tecnología e innovación",
-      "Otras"
-    ],
-    "amount": "Sin premio en dinero · visibilidad internacional",
-    "objective": "Elige proyectos, investigaciones e ideas que transforman la administración pública para presentarlos en la décima edición del festival, en Berlín, el 2 y 3 de junio de 2027.",
-    "eligibility": "Equipos públicos de cualquier nivel de gobierno, incluidos provincias y municipios, e investigadores, organizaciones y artistas que trabajen en innovación estatal.",
-    "requirements": "Enviar una contribución en una de cuatro categorías (presentación de proyecto, investigación, arte y burocracia o ideas audaces). La participación queda confirmada solo con aviso escrito del festival.",
-    "links": [
-      "https://creativebureaucracy.org/global-call-participation-2027"
-    ],
-    "dateNote": "La página no menciona apoyo para viajes.",
-    "sub": {
-      "eje": 4,
-      "urg": 0,
-      "part": 1,
-      "tipo": 0,
-      "contra": 1,
-      "ticket": 0
-    },
-    "subEst": [],
-    "scores": {
-      "s": 4,
-      "o": 1,
-      "e": 1
     },
     "estimated": {
       "s": false,
@@ -5358,7 +5311,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-09",
-    "verifiedAt": "2026-12-09",
+    "verifiedAt": "2026-12-12",
     "sub": {
       "part": 1,
       "tipo": 1,
@@ -5468,6 +5421,151 @@
     "scores": {
       "s": 2,
       "o": 1.5,
+      "e": 1
+    },
+    "estimated": {
+      "s": false,
+      "o": false,
+      "e": false
+    }
+  },
+  {
+    "id": "latam-health-champions-2027",
+    "title": "LATAM Health Champions 2027 · misión a Boston para innovaciones en salud",
+    "org": "FIFARMA, INNOS, Universidad El Bosque y Universidad Nacional de Córdoba",
+    "product": "premios",
+    "state": "Abierta",
+    "deadline": "2027-03-07",
+    "deadlineAt": "2027-03-08T04:59:00Z",
+    "dateText": "07/03/2027",
+    "dateNote": "Las postulaciones abrieron el 27/10/2026 y cierran el 07/03/2027 a las 23:59, hora de Bogotá (UTC-5). Los ganadores se anuncian el 16/03/2027 y la misión a Boston está prevista del 26 al 28/04/2027, con fecha sujeta a cambios. Un boletín menciona el 05/03 como cierre, pero rige la fecha de la web oficial.",
+    "types": [
+      "Técnica"
+    ],
+    "themes": [
+      "Salud",
+      "Ciencia, tecnología e innovación",
+      "Emprendedurismo"
+    ],
+    "amount": "Sin premio en dinero. Hasta 5 ganadores reciben un cupo para un representante en una misión a Boston (EE. UU.), mentoría virtual en propiedad intelectual y difusión de su caso. Las bases no aclaran si se cubren pasajes y alojamiento.",
+    "objective": "Reconocer innovaciones latinoamericanas en salud que tengan una estrategia de propiedad intelectual y vincularlas con el ecosistema de Boston.",
+    "eligibility": "Universidades, centros de I+D+i, hospitales, clínicas, startups, pymes y otros actores constituidos como persona jurídica en un país de América Latina, entre ellos Argentina.",
+    "requirements": "Presentar una única innovación en salud (dispositivo, software, equipo u otra) que resuelva un problema concreto y cuente con una estrategia de propiedad intelectual aplicada. La persona que viaje debe tener visa estadounidense vigente.",
+    "links": [
+      "https://latamhealthchampions.com/",
+      "https://latamhealthchampions.com/postulacion/",
+      "https://latamhealthchampions.com/wp-content/uploads/2026/12/Terminos-de-Referencia_LHC-2027_ES.pdf"
+    ],
+    "extracted": true,
+    "addedAt": "2026-12-12",
+    "verifiedAt": "2026-12-12",
+    "sub": {
+      "part": 1,
+      "tipo": 0.5,
+      "contra": 1,
+      "ticket": 0,
+      "eje": 4,
+      "urg": 2
+    },
+    "subEst": [],
+    "scores": {
+      "s": 4,
+      "o": 3,
+      "e": 1.5
+    },
+    "estimated": {
+      "s": false,
+      "o": false,
+      "e": false
+    }
+  },
+  {
+    "id": "south-summit-madrid-2027",
+    "title": "South Summit Madrid 2027 · competencia internacional de startups",
+    "org": "South Summit (IE University y Comunidad de Madrid)",
+    "product": "premios",
+    "state": "Abierta",
+    "deadline": "2027-01-31",
+    "dateText": "31/01/2027",
+    "dateNote": "La inscripción cierra el 31/01/2027. Unas 400 startups se preseleccionan hacia febrero y los 100 finalistas se anuncian alrededor de la segunda semana de abril. El evento es en Madrid del 2 al 4/06/2027, con pitch presencial en inglés.",
+    "types": [
+      "Técnica"
+    ],
+    "themes": [
+      "Emprendedurismo",
+      "Ciencia, tecnología e innovación",
+      "Desarrollo productivo"
+    ],
+    "amount": "No hay premio en dinero. Los finalistas hacen su pitch en el escenario, reciben 2 entradas, tienen reuniones 1:1 con inversores y corporaciones, acceden a un programa de formación en mayo y a un stand con descuento, y compiten por 5 premios. Viaje y alojamiento corren por cuenta de la startup.",
+    "objective": "Dar visibilidad a startups de todo el mundo y conectarlas con inversores y corporaciones en el evento de Madrid.",
+    "eligibility": "Startups de cualquier país y etapa constituidas legalmente en su país de origen, entre ellos Argentina, que trabajen en alguna de las 10 verticales del concurso (IA, energía y agro, salud, fintech, movilidad, ciberseguridad, educación, entre otras).",
+    "requirements": "Completar el perfil en inglés en la plataforma antes del cierre. Si la startup queda finalista, debe presentarse en persona en Madrid. Postular es gratis.",
+    "links": [
+      "https://www.southsummit.io/en/content/startup-competition",
+      "https://www.southsummit.io/e/madrid/en"
+    ],
+    "extracted": true,
+    "addedAt": "2026-12-12",
+    "verifiedAt": "2026-12-12",
+    "sub": {
+      "part": 1,
+      "tipo": 0,
+      "contra": 1,
+      "ticket": 0,
+      "eje": 4,
+      "urg": 2
+    },
+    "subEst": [],
+    "scores": {
+      "s": 4,
+      "o": 3,
+      "e": 1
+    },
+    "estimated": {
+      "s": false,
+      "o": false,
+      "e": false
+    }
+  },
+  {
+    "id": "south-summit-brazil-2027",
+    "title": "South Summit Brazil 2027 · competencia de startups en Porto Alegre",
+    "org": "South Summit Brazil",
+    "product": "premios",
+    "state": "Abierta",
+    "deadline": "2026-12-14",
+    "dateText": "14/12/2026",
+    "dateNote": "La inscripción cierra el 14/12/2026 (urgente). En enero se seleccionan 50 finalistas, que se anuncian en febrero. En marzo hay mentorías y del 14 al 16/04/2027 se hacen los pitches en Porto Alegre.",
+    "types": [
+      "Técnica"
+    ],
+    "themes": [
+      "Emprendedurismo",
+      "Ciencia, tecnología e innovación",
+      "Desarrollo productivo"
+    ],
+    "amount": "No hay premio en dinero. Los 50 finalistas tienen un pitch de 3 minutos ante inversores, prensa y corporaciones, además de mentorías, y compiten por 5 premios. Las startups inscriptas obtienen 50% de descuento en entradas y tarifas especiales para exponer.",
+    "objective": "Elegir 50 startups de todo el mundo para presentarse ante inversores y corporaciones en South Summit Brazil.",
+    "eligibility": "Startups de cualquier país, incluida Argentina, sin importar sector ni etapa de desarrollo.",
+    "requirements": "Inscripción gratuita en línea antes del 14/12/2026. Los finalistas se presentan en Porto Alegre y, según lo publicado, cubren sus propios gastos de viaje.",
+    "links": [
+      "https://www.southsummit.io/e/brazil/content/startup-competition-2027"
+    ],
+    "extracted": true,
+    "addedAt": "2026-12-12",
+    "verifiedAt": "2026-12-12",
+    "sub": {
+      "part": 1,
+      "tipo": 0,
+      "contra": 1,
+      "ticket": 0,
+      "eje": 4,
+      "urg": 0
+    },
+    "subEst": [],
+    "scores": {
+      "s": 4,
+      "o": 1,
       "e": 1
     },
     "estimated": {
