@@ -2315,7 +2315,7 @@
     ],
     "scores": {
       "s": 2,
-      "o": 2,
+      "o": 1,
       "e": 2.5
     },
     "estimated": {
@@ -2328,7 +2328,7 @@
     "deadlineAt": "2027-01-12T10:59:00Z",
     "sub": {
       "eje": 2,
-      "urg": 2,
+      "urg": 1,
       "part": 0,
       "tipo": 1,
       "contra": 0.5,
@@ -2418,7 +2418,7 @@
       "e": true
     },
     "extracted": true,
-    "verifiedAt": "2026-11-30",
+    "verifiedAt": "2026-12-13",
     "deadlineAt": "2026-12-14T23:59:00Z",
     "sub": {
       "eje": 4,
@@ -2431,8 +2431,7 @@
     "subEst": [
       "contra"
     ],
-    "hidden": true,
-    "reviewNote": "Al 29/11/2026 la fundación suspendió temporalmente la recepción de solicitudes por alto volumen y anuncia que reabrirá antes del cierre del 14/12/2026."
+    "reviewNote": "Reactivada el 13/12/2026: la fundación la lista otra vez entre sus convocatorias abiertas y ya no muestra el aviso de pausa por alto volumen. No se pudo confirmar en el portal de postulación: conviene verificar antes de enviar."
   },
   {
     "id": "diaz-velez-escuelas-2027",
@@ -2468,7 +2467,7 @@
       "e": true
     },
     "extracted": true,
-    "verifiedAt": "2026-12-10",
+    "verifiedAt": "2026-12-13",
     "sub": {
       "eje": 4,
       "urg": 0,
@@ -2509,7 +2508,7 @@
     ],
     "scores": {
       "s": 2,
-      "o": 2,
+      "o": 1,
       "e": 2.0
     },
     "estimated": {
@@ -2518,10 +2517,10 @@
       "e": true
     },
     "extracted": true,
-    "verifiedAt": "2026-12-10",
+    "verifiedAt": "2026-12-13",
     "sub": {
       "eje": 2,
-      "urg": 1,
+      "urg": 0,
       "part": 1,
       "tipo": 1,
       "contra": 0.5,
@@ -3291,7 +3290,7 @@
   },
   {
     "extracted": true,
-    "verifiedAt": "2026-12-10",
+    "verifiedAt": "2026-12-13",
     "addedAt": "2026-11-25",
     "id": "oneness-revival-2026",
     "title": "Subvenciones SEED y THRIVE 2026 para ONG",
@@ -3439,7 +3438,7 @@
   },
   {
     "extracted": true,
-    "verifiedAt": "2026-12-10",
+    "verifiedAt": "2026-12-13",
     "addedAt": "2026-11-25",
     "id": "biswas-fast-grants-2026-c2",
     "title": "Fast Grants · Inteligencia artificial y salud (ciclo 2)",
@@ -3694,7 +3693,7 @@
   },
   {
     "extracted": true,
-    "verifiedAt": "2026-12-10",
+    "verifiedAt": "2026-12-13",
     "addedAt": "2026-11-27",
     "estimated": {
       "s": false,
@@ -3775,7 +3774,7 @@
       "https://www.worldfuturecouncil.org/call-for-nominations-wfpa-2027-esd-in-cities/"
     ],
     "extracted": true,
-    "verifiedAt": "2026-12-10",
+    "verifiedAt": "2026-12-13",
     "addedAt": "2026-11-28",
     "sub": {
       "eje": 2,
@@ -4765,7 +4764,7 @@
     ],
     "amount": "EUR 2.500 por mes durante 12 meses más EUR 500 de instalación y cobertura de salud (aprox. USD 35.000 en total); no cubre el pasaje internacional.",
     "objective": "Fortalecer la investigación sobre cambio climático y transición ambiental mediante estancias de un año de jóvenes doctores en laboratorios franceses.",
-    "eligibility": "Doctores de cualquier nacionalidad excepto francesa (Argentina incluida) que hayan defendido la tesis entre diciembre de 2021 y diciembre de 2026, que no vivan ni trabajen en Francia al postular y no hayan tenido antes esta beca.",
+    "eligibility": "Doctores de cualquier nacionalidad excepto francesa (Argentina incluida) que hayan defendido la tesis entre diciembre de 2021 y diciembre de 2026, que no vivan ni trabajen en Francia al postular y no hayan tenido antes esta beca. La ventana de fecha de doctorado se extiende 18 meses por hijo o por la duración de la licencia de maternidad, con constancias.",
     "requirements": "Proyecto en ciencias del sistema terrestre, cambio climático, transición energética, desafíos sociales ambientales o Una Salud, con laboratorio francés anfitrión; carta de apoyo del supervisor avalada por la dirección del laboratorio, CV, título y 1-3 recomendaciones.",
     "links": [
       "https://www.campusfrance.org/en/mopga-2027",
@@ -4773,7 +4772,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-03",
-    "verifiedAt": "2026-12-10",
+    "verifiedAt": "2026-12-13",
     "sub": {
       "part": 0.5,
       "tipo": 1,
@@ -5567,6 +5566,55 @@
       "s": 4,
       "o": 1,
       "e": 1
+    },
+    "estimated": {
+      "s": false,
+      "o": false,
+      "e": false
+    }
+  },
+  {
+    "id": "lincoln-adaptacion-climatica-2027",
+    "title": "Curso Lincoln 2027 · Adaptación climática, riesgo de desastres y políticas de suelo para gobiernos locales",
+    "org": "Lincoln Institute of Land Policy (Programa para América Latina y el Caribe)",
+    "product": "cooperacion",
+    "state": "Abierta",
+    "deadline": "2027-02-05",
+    "deadlineAt": "2027-02-05T05:00:00Z",
+    "dateText": "05/02/2027",
+    "dateNote": "Postulación abierta desde diciembre de 2026 (las pautas indican el 1/12 y la página web el 9/12) hasta el 5 de febrero de 2027, 12:00 a. m. hora del Este de EE. UU. (se interpreta como el inicio de ese día; conviene enviar antes). Resultados el 22/02/2027. Etapa preparatoria del 29/03 al 5/04 y 16 jornadas (martes y jueves, 10 a 13 h de Boston) del 6/04 al 3/06/2027.",
+    "types": [
+      "Técnica"
+    ],
+    "themes": [
+      "Ambiente y Economía Circular",
+      "Desarrollo sostenible"
+    ],
+    "amount": "Capacitación sin costo para el equipo local; el Instituto no transfiere fondos ni cubre viajes, viáticos ni equipamiento.",
+    "objective": "Formar equipos locales intersectoriales para que diseñen políticas de adaptación al cambio climático y reducción del riesgo de desastres articuladas con la gestión del suelo urbano.",
+    "eligibility": "Gobiernos locales de cualquier país de América Latina y el Caribe, solos o asociados con municipios vecinos, sin mínimo de población; Argentina es elegible. Se prioriza a quienes no participaron antes y a países aún no representados; se seleccionan unas 10 ciudades.",
+    "requirements": "Conformar un equipo de 15 a 20 personas (hasta 30 si es conjunta) con no más de dos tercios del sector público y el resto de academia, sociedad civil y sector privado, con un liderazgo local designado. Garantizar una sede única con el equipamiento técnico pedido y asistencia presencial mínima del 70 %. Completar el formulario en línea y presentar carta institucional firmada por la máxima autoridad local más carta de la persona líder (una por municipio en postulaciones conjuntas).",
+    "links": [
+      "https://www.lincolninst.edu/es/courses/adaptacion-climatica-reduccion-riesgo-desastres-politicas-suelo/",
+      "https://www.lincolninst.edu/app/uploads/2026/12/pautas-postulacion-adaptacion-climatica-2027.pdf",
+      "https://lilp.formstack.com/forms/2027_pdc_adaptacion_climatica"
+    ],
+    "extracted": true,
+    "addedAt": "2026-12-13",
+    "verifiedAt": "2026-12-13",
+    "sub": {
+      "part": 0.5,
+      "tipo": 1,
+      "contra": 0.5,
+      "ticket": 0.5,
+      "eje": 2,
+      "urg": 2
+    },
+    "subEst": [],
+    "scores": {
+      "s": 2,
+      "o": 2.5,
+      "e": 2.0
     },
     "estimated": {
       "s": false,
