@@ -226,7 +226,7 @@
       "contra"
     ],
     "reviewNote": "La página vigente de la Embajada (actualizada en 2026) describe el programa como permanente: primero se envía un resumen del proyecto y luego el formulario. Lista proyectos firmados entre 2021 y 2026.",
-    "verifiedAt": "2026-12-08"
+    "verifiedAt": "2026-12-14"
   },
   {
     "id": "suiza-jovenes",
@@ -500,7 +500,7 @@
     ],
     "extracted": true,
     "product": "cooperacion",
-    "verifiedAt": "2026-12-08",
+    "verifiedAt": "2026-12-14",
     "sub": {
       "eje": 2,
       "urg": 2,
@@ -1458,7 +1458,7 @@
     ],
     "extracted": false,
     "product": "becas",
-    "verifiedAt": "2026-12-08",
+    "verifiedAt": "2026-12-14",
     "sub": {
       "eje": 2,
       "urg": 1,
@@ -2043,7 +2043,7 @@
       "e": true
     },
     "extracted": true,
-    "verifiedAt": "2026-12-08",
+    "verifiedAt": "2026-12-14",
     "sub": {
       "eje": 2,
       "urg": 2,
@@ -2371,7 +2371,7 @@
       "e": true
     },
     "extracted": true,
-    "verifiedAt": "2026-12-08",
+    "verifiedAt": "2026-12-14",
     "sub": {
       "eje": 4,
       "urg": 2,
@@ -2564,7 +2564,7 @@
       "e": true
     },
     "extracted": true,
-    "verifiedAt": "2026-12-08",
+    "verifiedAt": "2026-12-14",
     "sub": {
       "eje": 4,
       "urg": 2,
@@ -2783,7 +2783,7 @@
     ],
     "amount": "USD 100.000 a 1 millón por compromiso, con subvenciones para ONG o inversión para startups",
     "objective": "Apoyar soluciones de ingeniería y diseño con potencial de escala en energía, materiales, salud, resiliencia climática y empleo.",
-    "eligibility": "ONG y startups con soluciones alineadas con las prioridades de la fundación. La línea de salud y resiliencia incluye Sudamérica.",
+    "eligibility": "ONG y startups con soluciones alineadas con las prioridades de la fundación. La línea de salud y resiliencia apunta a comunidades de bajos recursos vulnerables al cambio climático.",
     "requirements": "Completar el Discovery Form y explicar la solución, su viabilidad, el impacto esperado y el aporte que haría Autodesk.",
     "links": [
       "https://www.autodesk.org/what-we-do/funding"
@@ -2799,7 +2799,7 @@
       "e": true
     },
     "extracted": true,
-    "verifiedAt": "2026-12-08",
+    "verifiedAt": "2026-12-14",
     "sub": {
       "eje": 4,
       "urg": 2,
@@ -3143,54 +3143,6 @@
     "subEst": []
   },
   {
-    "id": "mashav-violencia-genero-7362-2027",
-    "title": "Prevención y abordaje de la violencia de género · Haifa 2027",
-    "org": "Agencia Israelí de Cooperación Internacional para el Desarrollo",
-    "state": "Abierta",
-    "deadline": "2026-12-11",
-    "dateText": "11/12/2026",
-    "types": [
-      "Mixta"
-    ],
-    "themes": [
-      "Educación",
-      "Desarrollo sostenible"
-    ],
-    "amount": "Curso, alojamiento, pensión completa, traslados de aeropuerto y seguro para emergencias. Pasajes internacionales a cargo del participante.",
-    "objective": "Intercambiar herramientas de prevención, intervención y acompañamiento de sobrevivientes en una formación presencial en Haifa del 14 al 26 de febrero de 2027.",
-    "eligibility": "Profesionales de 30 a 55 años con al menos cinco años de experiencia en servicios sociales, gobiernos locales o nacionales, ONG, justicia, salud o centros de crisis. Se exige dominio del inglés.",
-    "requirements": "Postulación individual en el formulario de MASHAV. Elegir English, ingresar el código 7362 y adjuntar la declaración de salud.",
-    "scores": {
-      "s": 2,
-      "o": 1,
-      "e": 2.0
-    },
-    "estimated": {
-      "s": false,
-      "o": false,
-      "e": false
-    },
-    "links": [
-      "https://embassies.gov.il/sites/default/files/media_upload/brochure_gender_based_violence_2027.pdf",
-      "https://mashav-mfa.formtitan.com/ftproject/mashavhome"
-    ],
-    "extracted": true,
-    "product": "becas",
-    "dateNote": "MASHAV no indica una hora límite.",
-    "verifiedAt": "2026-11-24",
-    "sub": {
-      "eje": 2,
-      "urg": 0,
-      "part": 1,
-      "tipo": 0.5,
-      "contra": 1,
-      "ticket": 0.5
-    },
-    "subEst": [],
-    "hidden": true,
-    "reviewNote": "Oculta desde el 01/12/2026: no se pudo confirmar el curso ni su cierre en una fuente oficial durante más de una semana (sitios de MASHAV inaccesibles y el catálogo de cursos no lo lista)."
-  },
-  {
     "extracted": true,
     "verifiedAt": "2026-12-10",
     "addedAt": "2026-11-25",
@@ -3241,7 +3193,7 @@
   },
   {
     "extracted": true,
-    "verifiedAt": "2026-12-08",
+    "verifiedAt": "2026-12-14",
     "addedAt": "2026-11-25",
     "id": "qffd-expresion-interes",
     "title": "Portal de Expresiones de Interés para socios",
@@ -3261,7 +3213,7 @@
     "amount": "No especificado",
     "objective": "Identificar socios para proyectos de ayuda exterior y desarrollo alineados con las prioridades estratégicas de QFFD y los ODS.",
     "eligibility": "Organismos internacionales, ONG locales e internacionales con trayectoria, agencias multilaterales, instituciones públicas y empresas con capacidad de ejecución. No admite personas.",
-    "requirements": "Crear cuenta en el portal EOI, completar el perfil y presentar la expresión de interés. Seguimiento del estado desde la cuenta. Prioriza educación, salud, empoderamiento económico y respuesta humanitaria en países en desarrollo. Proyecto mínimo de USD 1,5 millones, presupuesto en USD y cofinanciación propia o de terceros de al menos 50 %. Sin respuesta en tres meses, la propuesta se considera no seleccionada.",
+    "requirements": "Crear cuenta en el portal EOI, completar el perfil y presentar la expresión de interés. Seguimiento del estado desde la cuenta. Los temas elegibles se eligen por país en el portal. La expresión de interés va en inglés y los proyectos de infraestructura no reciben donaciones. Proyecto mínimo de USD 1,5 millones, presupuesto en USD y cofinanciación propia o de terceros de al menos 50 %. Sin respuesta en tres meses, la propuesta se considera no seleccionada.",
     "scores": {
       "s": 2,
       "o": 3,
@@ -4052,7 +4004,7 @@
     ],
     "scores": {
       "s": 2,
-      "o": 3,
+      "o": 2,
       "e": 3
     },
     "estimated": {
@@ -4061,11 +4013,11 @@
       "e": false
     },
     "extracted": true,
-    "verifiedAt": "2026-12-08",
+    "verifiedAt": "2026-12-14",
     "addedAt": "2026-12-01",
     "sub": {
       "eje": 2,
-      "urg": 2,
+      "urg": 1,
       "part": 1,
       "tipo": 1,
       "contra": 1,
@@ -4096,7 +4048,7 @@
       "https://gijn.org/stories/submissions-open-gijc27-global-shining-light-awards/"
     ],
     "extracted": true,
-    "verifiedAt": "2026-12-08",
+    "verifiedAt": "2026-12-14",
     "addedAt": "2026-12-01",
     "sub": {
       "eje": 0,
@@ -5260,7 +5212,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-08",
-    "verifiedAt": "2026-12-08",
+    "verifiedAt": "2026-12-14",
     "sub": {
       "part": 0.5,
       "tipo": 0.5,
