@@ -16,3 +16,19 @@ Sitio: https://rriicbagov.github.io/radar-oportunidades/
 
 Esquema de la base: `supabase/migrations/`. Código de la función: `supabase/functions/radar-sync/`.
 La tabla es de solo lectura para el público; solo la función puede escribir.
+
+## Analítica
+
+`assets/radar-analitica.js` registra en la tabla `public.radar_eventos` de Supabase las visitas,
+las fichas abiertas, los clics al enlace de cada convocatoria, las búsquedas, las pestañas y las
+temáticas elegidas. No usa cookies ni guarda datos personales: cada pestaña del navegador recibe
+un id aleatorio que se borra al cerrarla. El público solo puede insertar eventos, no leerlos.
+
+- **Panel:** `panel.html` (https://rriicbagov.github.io/radar-oportunidades/panel.html), con clave.
+  Lee el resumen con la función `radar_estadisticas(clave, dias)`; la clave se guarda solo como hash
+  en `public.radar_panel`.
+- **No contar tus visitas:** abre el sitio una vez con `?no-medir` (o marca la casilla en el panel).
+  Con `?medir` se vuelve a contar.
+- **Campañas:** agrega `?utm_source=nombre` a los enlaces que compartas para ver de dónde llegan.
+- La sincronización diaria (`sync.py`) vuelve a insertar el script en `index.html` cada vez que
+  copia el radar, así que no se pierde.

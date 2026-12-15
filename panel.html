@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Panel de uso · Radar de oportunidades</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 240'%3E%3Ccircle cx='120' cy='120' r='100' fill='none' stroke='%23154e8d' stroke-width='22'/%3E%3Cline x1='120' y1='120' x2='175' y2='88' stroke='%23154e8d' stroke-width='18' stroke-linecap='round'/%3E%3Ccircle cx='120' cy='120' r='16' fill='%23154e8d'/%3E%3Ccircle cx='139' cy='76' r='16' fill='%23c7995a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0f1419);--ink:light-dark(#14181f,#e7ecf2);--muted:light-dark(#566173,#9aa7b8);
+--line:light-dark(#dde3ea,#2a3542);--grid:light-dark(#eef1f5,#1f2833);--panel:light-dark(#f4f7fb,#161e27);--card:light-dark(#ffffff,#131a22);
+--brand:#18518f;--brand-ink:light-dark(#18518f,#8cc4f0);--bar:light-dark(#18518f,#8cc4f0);--bar-soft:light-dark(#b9cde3,#355a7d);
+--rojo:light-dark(#b3261e,#ff8a80)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif}
+h1,h2{font-family:Montserrat,Inter,sans-serif;margin:0}
+h1{font-size:1.35rem}
+h2{font-size:1rem;margin-bottom:.6rem}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+header{background:var(--brand);color:#fff;padding:18px 0}
+header .wrap{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+header a{color:#fff}
+header p{margin:2px 0 0;opacity:.85;font-size:.9rem}
+main.wrap{padding-top:20px;padding-bottom:40px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.login{max-width:420px;margin:40px auto}
+.login form{display:flex;gap:8px;margin-top:10px}
+input[type=password]{flex:1;font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+button{font:inherit;cursor:pointer;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--ink);padding:7px 12px}
+button.primary{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+button[aria-pressed=true]{background:var(--brand);border-color:var(--brand);color:#fff}
+.err{color:var(--rojo);margin:.6rem 0 0;min-height:1.2em}
+.muted{color:var(--muted)}
+.toolbar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:16px}
+.toolbar .sp{flex:1}
+.seg{display:flex;gap:4px}
+.kpis{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-bottom:16px}
+.kpi{background:var(--panel);border-radius:12px;padding:12px 14px}
+.kpi b{display:block;font:800 1.7rem/1.1 Montserrat,Inter,sans-serif;font-variant-numeric:tabular-nums}
+.kpi span{color:var(--muted);font-size:.85rem}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:16px}
+.chart{position:relative}
+.chart svg{display:block;width:100%;height:220px;overflow:visible}
+.chart .tip{position:absolute;pointer-events:none;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 9px;font-size:.82rem;box-shadow:0 4px 14px rgba(0,0,0,.12);white-space:nowrap;transform:translate(-50%,-100%);display:none}
+.axis text{fill:var(--muted);font-size:11px}
+table{width:100%;border-collapse:collapse;font-size:.9rem}
+th{text-align:left;color:var(--muted);font-weight:600;font-size:.8rem;border-bottom:1px solid var(--line);padding:6px 8px 6px 0}
+td{padding:7px 8px 7px 0;border-bottom:1px solid var(--grid);vertical-align:middle}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tt{display:block}
+.tt a{color:var(--ink);text-decoration:none}
+.tt a:hover{text-decoration:underline}
+.sub{color:var(--muted);font-size:.78rem}
+.meter{display:block;height:6px;border-radius:0 3px 3px 0;background:var(--bar);margin-top:4px;min-width:2px}
+.meter.soft{background:var(--bar-soft)}
+.empty{color:var(--muted);padding:8px 0}
+.note{font-size:.82rem;color:var(--muted);margin-top:18px}
+.note code{font-size:.8rem}
+.switch{display:flex;gap:6px;align-items:center;font-size:.88rem}
+@media(max-width:820px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.grid2{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div><h1>Panel de uso del radar</h1><p>Visitas, fichas abiertas, clics y búsquedas en el Radar de oportunidades.</p></div>
+  <a href="./">Ir al radar ↗</a>
+</div></header>
+<main class="wrap">
+  <section class="card login" id="login" hidden>
+    <h2>Ingresar</h2>
+    <p class="muted" style="margin:0">Escribe la clave del panel. Se guarda en este navegador.</p>
+    <form id="f-login"><input id="clave" type="password" autocomplete="current-password" aria-label="Clave del panel" required><button class="primary" type="submit">Entrar</button></form>
+    <p class="err" id="login-err" role="alert"></p>
+  </section>
+
+  <section id="panel" hidden>
+    <div class="toolbar">
+      <div class="seg" role="group" aria-label="Período">
+        <button type="button" data-d="7">7 días</button>
+        <button type="button" data-d="30" aria-pressed="true">30 días</button>
+        <button type="button" data-d="90">90 días</button>
+        <button type="button" data-d="365">12 meses</button>
+      </div>
+      <span class="muted" id="rango"></span>
+      <span class="sp"></span>
+      <label class="switch"><input type="checkbox" id="no-medir"> No contar mis visitas en este navegador</label>
+      <button type="button" id="salir">Salir</button>
+    </div>
+    <p class="err" id="panel-err" role="alert"></p>
+
+    <div class="kpis" id="kpis"></div>
+
+    <div class="card">
+      <h2>Visitas por día</h2>
+      <div class="chart" id="chart"><svg id="svg" role="img" aria-labelledby="chart-desc"><desc id="chart-desc"></desc></svg><div class="tip" id="tip"></div></div>
+    </div>
+
+    <div class="card" style="margin-top:16px">
+      <h2>Oportunidades más consultadas</h2>
+      <p class="muted" style="margin:-.3rem 0 .6rem;font-size:.85rem">Fichas abiertas y clics al enlace oficial de cada convocatoria.</p>
+      <div id="t-oport"></div>
+    </div>
+
+    <div class="grid2">
+      <div class="card"><h2>Qué se busca</h2><div id="t-busq"></div></div>
+      <div class="card"><h2>De dónde llegan</h2><div id="t-orig"></div></div>
+      <div class="card"><h2>Temáticas filtradas</h2><div id="t-tema"></div></div>
+      <div class="card"><h2>Dispositivo y pestañas</h2><div id="t-disp"></div><div id="t-pest" style="margin-top:14px"></div></div>
+    </div>
+
+    <p class="note">Sin cookies ni datos personales: cada pestaña del navegador cuenta como una sesión con un id aleatorio que se borra al cerrarla. «Sesiones» es la mejor aproximación a la cantidad de personas. Los números de hoy se actualizan al recargar.</p>
+  </section>
+</main>
+<script>
+(function () {
+  "use strict";
+  var SUPABASE_URL = "https://mkagnkpipgcuhxwqkcfd.supabase.co";
+  var SUPABASE_KEY = "sb_publishable_d4vlBmzCSd0zTwA2uC1TSA_SGcjMI9C";
+  var CLAVE_LS = "radar-panel-clave";
+  var PROD = { cooperacion: "Cooperación", becas: "Becas", premios: "Premios" };
+  var DISP = { movil: "Celular", tableta: "Tableta", escritorio: "Computadora", "sin dato": "Sin dato" };
+  var $ = function (id) { return document.getElementById(id); };
+  var esc = function (v) { return String(v == null ? "" : v).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); };
+  var num = function (n) { return Number(n || 0).toLocaleString("es-AR"); };
+  var dm = function (iso) { var p = String(iso).split("-"); return p[2] + "/" + p[1]; };
+  var ls = function (k, v) { try { if (v === undefined) return localStorage.getItem(k); if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) { return null; } };
+  var dias = 30, clave = ls(CLAVE_LS), ultimo = null;
+
+  function pedir(c, d) {
+    return fetch(SUPABASE_URL + "/rest/v1/rpc/radar_estadisticas", {
+      method: "POST",
+      headers: { apikey: SUPABASE_KEY, "Content-Type": "application/json" },
+      body: JSON.stringify({ clave: c, dias: d })
+    }).then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); });
+  }
+
+  function mostrarLogin(msg) {
+    $("panel").hidden = true; $("login").hidden = false;
+    $("login-err").textContent = msg || ""; $("clave").focus();
+  }
+
+  function cargar() {
+    $("panel-err").textContent = "";
+    pedir(clave, dias).then(function (r) {
+      if (!r) { ls(CLAVE_LS, null); clave = null; mostrarLogin("La clave no es correcta."); return; }
+      $("login").hidden = true; $("panel").hidden = false;
+      ultimo = r; pintar(r);
+    }).catch(function () {
+      if ($("panel").hidden) mostrarLogin("No se pudo conectar con la base. Intenta de nuevo en unos minutos.");
+      else $("panel-err").textContent = "No se pudo conectar con la base. Intenta de nuevo en unos minutos.";
+    });
+  }
+
+  function tablaBarras(filas, cols, vacio) {
+    if (!filas.length) return '<div class="empty">' + esc(vacio) + "</div>";
+    var max = Math.max.apply(null, filas.map(function (f) { return f.n; }).concat([1]));
+    return "<table><thead><tr><th>" + esc(cols[0]) + '</th><th class="n">' + esc(cols[1]) + "</th></tr></thead><tbody>" +
+      filas.map(function (f) {
+        return "<tr><td><span class=\"tt\">" + esc(f.label) + '</span><span class="meter" style="width:' + (f.n / max * 100).toFixed(1) + '%"></span></td><td class="n">' + num(f.n) + "</td></tr>";
+      }).join("") + "</tbody></table>";
+  }
+
+  function pintar(r) {
+    var t = r.totales || {};
+    $("rango").textContent = "Desde el " + dm(r.desde) + " hasta hoy";
+    var kp = [["visitas", "Visitas"], ["sesiones", "Sesiones (personas aprox.)"], ["fichas", "Fichas abiertas"], ["clics", "Clics a convocatorias"], ["busquedas", "Búsquedas"]];
+    $("kpis").innerHTML = kp.map(function (k) { return '<div class="kpi"><b>' + num(t[k[0]]) + "</b><span>" + esc(k[1]) + "</span></div>"; }).join("");
+
+    grafico(r.por_dia || []);
+
+    var op = r.oportunidades || [];
+    if (!op.length) $("t-oport").innerHTML = '<div class="empty">Todavía no hay fichas abiertas en este período.</div>';
+    else {
+      var maxF = Math.max.apply(null, op.map(function (o) { return Math.max(o.fichas, o.clics); }).concat([1]));
+      $("t-oport").innerHTML = '<table><thead><tr><th>Oportunidad</th><th class="n">Fichas abiertas</th><th class="n">Clics al enlace</th></tr></thead><tbody>' +
+        op.map(function (o) {
+          var titulo = o.vigente ? '<a href="./#' + encodeURIComponent(o.id) + '" target="_blank" rel="noopener">' + esc(o.titulo) + "</a>" : esc(o.titulo);
+          var sub = (PROD[o.producto] || "") + (o.vigente ? "" : (o.producto ? " · " : "") + "ya no está en el radar");
+          return '<tr><td><span class="tt">' + titulo + "</span>" + (sub ? '<span class="sub">' + esc(sub) + "</span>" : "") +
+            '<span class="meter" style="width:' + (o.fichas / maxF * 100).toFixed(1) + '%" title="Fichas abiertas"></span>' +
+            '<span class="meter soft" style="width:' + (o.clics / maxF * 100).toFixed(1) + '%" title="Clics al enlace"></span></td>' +
+            '<td class="n">' + num(o.fichas) + '</td><td class="n">' + num(o.clics) + "</td></tr>";
+        }).join("") + "</tbody></table>" +
+        '<p class="sub" style="margin:.5rem 0 0"><span class="meter" style="display:inline-block;width:18px;vertical-align:middle;margin:0 4px 0 0"></span>Fichas abiertas &nbsp; <span class="meter soft" style="display:inline-block;width:18px;vertical-align:middle;margin:0 4px 0 0"></span>Clics al enlace</p>';
+    }
+
+    $("t-busq").innerHTML = tablaBarras((r.busquedas || []).map(function (b) { return { label: b.termino, n: b.n }; }), ["Término", "Veces"], "Todavía no hay búsquedas en este período.");
+    $("t-orig").innerHTML = tablaBarras((r.origenes || []).map(function (b) { return { label: b.origen, n: b.n }; }), ["Origen", "Visitas"], "Todavía no hay visitas en este período.");
+    $("t-tema").innerHTML = tablaBarras((r.tematicas || []).map(function (b) { return { label: b.tematica, n: b.n }; }), ["Temática", "Veces"], "Nadie filtró por temática en este período.");
+    var dsp = r.dispositivos || {}, pst = r.pestanas || {};
+    $("t-disp").innerHTML = tablaBarras(Object.keys(dsp).map(function (k) { return { label: DISP[k] || k, n: dsp[k] }; }).sort(function (a, b) { return b.n - a.n; }), ["Dispositivo", "Visitas"], "Sin datos de dispositivo.");
+    $("t-pest").innerHTML = tablaBarras(Object.keys(pst).map(function (k) { return { label: PROD[k] || k, n: pst[k] }; }).sort(function (a, b) { return b.n - a.n; }), ["Pestaña elegida", "Veces"], "Nadie cambió de pestaña en este período.");
+  }
+
+  function grafico(serie) {
+    var svg = $("svg"), tip = $("tip"), chart = $("chart");
+    var W = Math.max(chart.clientWidth, 300), H = 220, L = 34, R = 6, T = 10, B = 24;
+    var max = Math.max.apply(null, serie.map(function (d) { return d.visitas; }).concat([0]));
+    var crudo = Math.max(max / 4, 1), base = Math.pow(10, Math.floor(Math.log10(crudo)));
+    var paso = [1, 2, 5, 10].map(function (m) { return m * base; }).find(function (s) { return s >= crudo; });
+    var top = Math.max(paso, Math.ceil(max / paso) * paso);
+    var pw = W - L - R, ph = H - T - B, n = Math.max(serie.length, 1);
+    var bw = pw / n, gap = Math.min(2, bw * 0.2), w = Math.max(1, bw - gap);
+    var y = function (v) { return T + ph - v / top * ph; };
+    svg.setAttribute("viewBox", "0 0 " + W + " " + H);
+    var g = '<g class="axis">';
+    for (var v = 0; v <= top; v += paso) g += '<line x1="' + L + '" x2="' + (W - R) + '" y1="' + y(v) + '" y2="' + y(v) + '" stroke="var(--grid)"/><text x="' + (L - 6) + '" y="' + (y(v) + 4) + '" text-anchor="end">' + num(v) + "</text>";
+    var cada = Math.ceil(n / Math.max(2, Math.floor(pw / 56)));
+    serie.forEach(function (d, i) { if ((n - 1 - i) % cada === 0) g += '<text x="' + (L + i * bw + bw / 2) + '" y="' + (H - 6) + '" text-anchor="middle">' + dm(d.dia) + "</text>"; });
+    g += "</g>";
+    var rr = Math.min(4, w / 2);
+    var barras = serie.map(function (d, i) {
+      var x = L + i * bw + gap / 2, h = Math.max(0, y(0) - y(d.visitas)), yy = y(d.visitas);
+      var path = h <= 0 ? "" : h < rr ? '<rect x="' + x + '" y="' + yy + '" width="' + w + '" height="' + h + '" fill="var(--bar)"/>' :
+        '<path fill="var(--bar)" d="M' + x + "," + y(0) + "V" + (yy + rr) + "Q" + x + "," + yy + " " + (x + rr) + "," + yy + "H" + (x + w - rr) + "Q" + (x + w) + "," + yy + " " + (x + w) + "," + (yy + rr) + "V" + y(0) + 'Z"/>';
+      return path + '<rect class="hit" data-i="' + i + '" x="' + (L + i * bw) + '" y="' + T + '" width="' + bw + '" height="' + ph + '" fill="transparent"/>';
+    }).join("");
+    var desc = '<desc id="chart-desc">Visitas por día: ' + esc(serie.map(function (d) { return dm(d.dia) + " " + d.visitas; }).join(", ")) + "</desc>";
+    svg.innerHTML = desc + g + '<line x1="' + L + '" x2="' + (W - R) + '" y1="' + y(0) + '" y2="' + y(0) + '" stroke="var(--line)"/>' + barras;
+    svg.onmousemove = function (e) {
+      var h = e.target.closest && e.target.closest(".hit");
+      if (!h) { tip.style.display = "none"; return; }
+      var d = serie[+h.getAttribute("data-i")], box = svg.getBoundingClientRect(), k = box.width / W;
+      tip.innerHTML = "<b>" + esc(dm(d.dia)) + "</b><br>" + num(d.visitas) + " visitas · " + num(d.sesiones) + " sesiones";
+      tip.style.left = ((L + (+h.getAttribute("data-i") + 0.5) * bw) * k) + "px";
+      tip.style.top = (y(d.visitas) * k - 6) + "px";
+      tip.style.display = "block";
+    };
+    svg.onmouseleave = function () { tip.style.display = "none"; };
+  }
+
+  $("f-login").addEventListener("submit", function (e) {
+    e.preventDefault();
+    clave = $("clave").value.trim();
+    if (!clave) return;
+    ls(CLAVE_LS, clave); $("clave").value = "";
+    cargar();
+  });
+  document.querySelector(".seg").addEventListener("click", function (e) {
+    var b = e.target.closest("[data-d]"); if (!b) return;
+    dias = +b.getAttribute("data-d");
+    document.querySelectorAll(".seg [data-d]").forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+    cargar();
+  });
+  $("salir").addEventListener("click", function () { ls(CLAVE_LS, null); clave = null; mostrarLogin(""); });
+  $("no-medir").checked = ls("radar-no-medir") === "1";
+  $("no-medir").addEventListener("change", function (e) { ls("radar-no-medir", e.target.checked ? "1" : null); });
+  var rz; window.addEventListener("resize", function () { clearTimeout(rz); rz = setTimeout(function () { if (ultimo && !$("panel").hidden) grafico(ultimo.por_dia || []); }, 150); });
+
+  if (clave) cargar(); else mostrarLogin("");
+})();
+</script>
+</body>
+</html>
