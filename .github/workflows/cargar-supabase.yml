@@ -1,0 +1,30 @@
+name: Cargar radar en Supabase
+
+on:
+  push:
+    branches: [main]
+    paths: [data/oportunidades.json, .github/workflows/cargar-supabase.yml]
+  schedule:
+    - cron: "15 11 * * *" # 8:15 hora de Córdoba, después de la sincronización diaria de las 7:41
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cargar-supabase
+  cancel-in-progress: false
+
+jobs:
+  cargar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Cargar data/oportunidades.json en Supabase
+        env:
+          FUNCION: https://mkagnkpipgcuhxwqkcfd.supabase.co/functions/v1/radar-sync
+        run: |
+          resp=$(curl -sS --retry 3 --retry-delay 20 --retry-all-errors -X POST "$FUNCION" \
+            -H "Content-Type: application/json" -d "{\"commit\":\"$GITHUB_SHA\"}")
+          echo "$resp"
+          echo "$resp" | grep -q '"ok":true' || { echo "::error::La carga en Supabase falló"; exit 1; }
