@@ -31,7 +31,7 @@
     ],
     "extracted": false,
     "product": "cooperacion",
-    "verifiedAt": "2026-12-11",
+    "verifiedAt": "2026-12-16",
     "dateNote": "La ficha corresponde al ejercicio 2026. La CONABIP no fija un día límite para adherirse.",
     "sub": {
       "eje": 2,
@@ -2601,7 +2601,7 @@
     ],
     "scores": {
       "s": 2,
-      "o": 3,
+      "o": 2,
       "e": 2.5
     },
     "estimated": {
@@ -2613,7 +2613,7 @@
     "verifiedAt": "2026-12-11",
     "sub": {
       "eje": 2,
-      "urg": 2,
+      "urg": 1,
       "part": 1,
       "tipo": 1,
       "contra": 1,
@@ -2647,7 +2647,7 @@
     ],
     "scores": {
       "s": 2,
-      "o": 3,
+      "o": 2,
       "e": 2.5
     },
     "estimated": {
@@ -2659,7 +2659,7 @@
     "verifiedAt": "2026-12-11",
     "sub": {
       "eje": 2,
-      "urg": 2,
+      "urg": 1,
       "part": 1,
       "tipo": 1,
       "contra": 1,
@@ -3082,7 +3082,7 @@
       "e": false
     },
     "extracted": true,
-    "verifiedAt": "2026-12-10",
+    "verifiedAt": "2026-12-16",
     "sub": {
       "eje": 4,
       "urg": 1,
@@ -3095,7 +3095,7 @@
   },
   {
     "extracted": true,
-    "verifiedAt": "2026-12-10",
+    "verifiedAt": "2026-12-16",
     "addedAt": "2026-11-25",
     "id": "alemania-microproyectos-2027",
     "title": "Microproyectos 2027 · Fondo anual de la Embajada de Alemania",
@@ -3242,7 +3242,7 @@
   },
   {
     "extracted": true,
-    "verifiedAt": "2026-12-10",
+    "verifiedAt": "2026-12-16",
     "addedAt": "2026-11-25",
     "id": "tinker-institucional-2027",
     "title": "Subvenciones Institucionales 2027 · Gobernanza democrática y educación",
@@ -3330,57 +3330,6 @@
     "sub": {
       "eje": 2,
       "urg": 2,
-      "part": 1,
-      "tipo": 1,
-      "contra": 0.5,
-      "ticket": 1
-    },
-    "subEst": [
-      "contra"
-    ]
-  },
-  {
-    "extracted": true,
-    "verifiedAt": "2026-12-13",
-    "addedAt": "2026-11-25",
-    "id": "biswas-fast-grants-2026-c2",
-    "title": "Fast Grants · Inteligencia artificial y salud (ciclo 2)",
-    "org": "Biswas Family Foundation",
-    "state": "Abierta",
-    "deadline": "2026-12-15",
-    "deadlineAt": "2026-12-16T07:59:00Z",
-    "dateText": "15/12/2026, 23:59 (hora del Pacífico)",
-    "dateNote": "Decisión cerca del 1/1/2027 y desembolso cerca del 1/2/2027. Las solicitudes posteriores pasan al ciclo siguiente.",
-    "types": [
-      "Financiera"
-    ],
-    "themes": [
-      "Ciencia, tecnología e innovación",
-      "Salud"
-    ],
-    "amount": "20 subvenciones de USD 25.000, 10 de USD 50.000 y 5 de USD 100.000 (hasta USD 3 millones por año).",
-    "objective": "Financiar con rapidez investigación exploratoria que use IA o datos para acelerar avances en salud: modelos, datos, herramientas y pilotos.",
-    "eligibility": "Investigadores de cualquier país con afiliación institucional, en todas las etapas de carrera. Estudiantes de grado solo en el tramo de USD 25.000 y con aval docente.",
-    "requirements": "Solicitud breve en formato de viñetas. Costos indirectos limitados al 15 %. Proyectos de 12 meses con pago único. Las instituciones fuera de EE. UU. necesitan determinación de equivalencia vigente o recibir los fondos mediante una entidad 501(c)(3); no pueden postular empresas con fines de lucro ni personas a título individual.",
-    "scores": {
-      "s": 4,
-      "o": 1,
-      "e": 2.5
-    },
-    "estimated": {
-      "s": false,
-      "o": false,
-      "e": true
-    },
-    "links": [
-      "https://www.biswasfamilyfoundation.org/",
-      "https://research.ucalgary.ca/opportunity/2026-fast-grants-program"
-    ],
-    "product": "cooperacion",
-    "reviewNote": "La página de la fundación confirma la ventana del 15/11 al 15/12/2026; la hora de cierre (23:59 del Pacífico) sale del listado de la Universidad de Calgary.",
-    "sub": {
-      "eje": 4,
-      "urg": 0,
       "part": 1,
       "tipo": 1,
       "contra": 0.5,
@@ -3493,7 +3442,7 @@
   },
   {
     "extracted": true,
-    "verifiedAt": "2026-12-10",
+    "verifiedAt": "2026-12-16",
     "addedAt": "2026-11-26",
     "estimated": {
       "s": false,
@@ -3593,102 +3542,6 @@
       "ticket"
     ],
     "deadlineAt": "2027-03-15T14:00:00Z"
-  },
-  {
-    "extracted": true,
-    "verifiedAt": "2026-12-13",
-    "addedAt": "2026-11-27",
-    "estimated": {
-      "s": false,
-      "o": false,
-      "e": false
-    },
-    "scores": {
-      "s": 2,
-      "o": 0.5,
-      "e": 3
-    },
-    "id": "noha-erasmus-mundus-2027",
-    "title": "Beca Erasmus Mundus NOHA · Máster conjunto en Acción Humanitaria Internacional 2027–2029",
-    "org": "Red NOHA de universidades europeas (coordina la Universidad de Deusto), con financiamiento de la Unión Europea",
-    "state": "Abierta",
-    "deadline": "2026-12-15",
-    "deadlineAt": "2026-12-15T23:59:00Z",
-    "dateText": "15/12/2026, 23:59 GMT (beca Erasmus Mundus)",
-    "dateNote": "Postulación abierta desde el 1/10/2026. Resultados de becas en marzo de 2027. Sin beca: 1/4/2027 (y 1/7/2027 para quienes no tienen ciudadanía o residencia en la UE).",
-    "types": [
-      "Financiera"
-    ],
-    "themes": [
-      "Educación",
-      "Desarrollo sostenible"
-    ],
-    "amount": "EUR 1.400 por mes hasta 24 meses (hasta EUR 33.600) para viaje, visa, instalación y manutención. Los costos de participación son EUR 4.000 por semestre.",
-    "objective": "Formar profesionales para la acción humanitaria con un máster de dos años (120 ECTS) y movilidad obligatoria entre universidades europeas de la red.",
-    "eligibility": "Personas de cualquier país con título de grado (mínimo 180 ECTS) en un área relacionada, obtenido antes del 15/12/2026. No pueden haber recibido antes una beca Erasmus Mundus.",
-    "requirements": "Postulación en línea en apply.nohanet.org con documentación académica, CV, certificado de idioma (inglés C1; francés C1 para Aix-Marseille o español B2 para Deusto), dos cartas de referencia y prueba de residencia emitida dentro de los 12 meses previos al cierre.",
-    "links": [
-      "https://apply.nohanet.org/",
-      "https://www.nohanet.org/masters"
-    ],
-    "product": "becas",
-    "sub": {
-      "eje": 2,
-      "urg": 0,
-      "part": 0.5,
-      "tipo": 1,
-      "contra": 1,
-      "ticket": 1
-    },
-    "subEst": []
-  },
-  {
-    "id": "wfpa-2027-eds-ciudades",
-    "title": "World Future Policy Award 2027 · Educación para el desarrollo sostenible en ciudades",
-    "org": "World Future Council, UNESCO UIL y Unión Interparlamentaria",
-    "product": "premios",
-    "state": "Abierta",
-    "deadline": "2026-12-15",
-    "dateText": "15/12/2026",
-    "dateNote": "La convocatoria no indica hora de cierre. Finalistas en mayo–junio de 2027; entrega en la Conferencia Internacional de Ciudades del Aprendizaje 2027.",
-    "types": [
-      "Técnica"
-    ],
-    "themes": [
-      "Educación",
-      "Desarrollo sostenible",
-      "Ambiente y Economía Circular"
-    ],
-    "amount": "Reconocimiento internacional y difusión de la política premiada; la convocatoria no menciona premio en dinero.",
-    "objective": "Distinguir políticas locales o subnacionales que usan la educación y el aprendizaje comunitario para ciudades más verdes, inclusivas y participativas.",
-    "eligibility": "Políticas vigentes (leyes, programas o marcos) de cualquier nivel de gobierno, incluidas provincias y municipios. Pueden nominar gobiernos, parlamentos, organismos internacionales, universidades, ONG y comunidades.",
-    "requirements": "Nominación por formulario en línea. La política debe abordar ciudades verdes, inclusión digital o participación cívica (con foco en presupuesto participativo), alinearse con los principios de justicia futura del World Future Council y mostrar resultados replicables.",
-    "scores": {
-      "s": 2,
-      "o": 1,
-      "e": 1
-    },
-    "estimated": {
-      "s": false,
-      "o": false,
-      "e": false
-    },
-    "links": [
-      "https://www.worldfuturecouncil.org/call-for-nominations-wfpa-2027-esd-in-cities/"
-    ],
-    "extracted": true,
-    "verifiedAt": "2026-12-13",
-    "addedAt": "2026-11-28",
-    "sub": {
-      "eje": 2,
-      "urg": 0,
-      "part": 1,
-      "tipo": 0,
-      "contra": 1,
-      "ticket": 0
-    },
-    "subEst": [],
-    "reviewNote": "La página enlaza dos formularios de nominación distintos; conviene confirmar cuál corresponde escribiendo al contacto indicado en la convocatoria."
   },
   {
     "id": "wef-technology-pioneers-2027",
@@ -4292,7 +4145,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-03",
-    "verifiedAt": "2026-12-10",
+    "verifiedAt": "2026-12-16",
     "sub": {
       "part": 1,
       "tipo": 1,
@@ -4485,7 +4338,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-03",
-    "verifiedAt": "2026-12-09",
+    "verifiedAt": "2026-12-16",
     "sub": {
       "part": 1,
       "tipo": 1,
@@ -4533,7 +4386,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-03",
-    "verifiedAt": "2026-12-09",
+    "verifiedAt": "2026-12-16",
     "sub": {
       "part": 1,
       "tipo": 1,
@@ -4579,7 +4432,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-03",
-    "verifiedAt": "2026-12-09",
+    "verifiedAt": "2026-12-16",
     "sub": {
       "part": 0.5,
       "tipo": 1,
@@ -4627,7 +4480,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-03",
-    "verifiedAt": "2026-12-09",
+    "verifiedAt": "2026-12-16",
     "sub": {
       "part": 0.5,
       "tipo": 0.5,
@@ -4647,55 +4500,6 @@
       "o": false,
       "e": false
     }
-  },
-  {
-    "id": "mopga-2027",
-    "title": "MOPGA 2027 · estancias posdoctorales sobre clima en Francia",
-    "org": "Campus France / Gobierno de Francia",
-    "product": "becas",
-    "state": "Abierta",
-    "deadline": "2026-12-15",
-    "dateText": "15/12/2026, 23:59 (CET)",
-    "dateNote": "Cierre el 15/12/2026 a las 23:59 de París (19:59 en Córdoba). Resultados previstos para mayo-junio de 2027; la estancia de 12 meses empieza entre septiembre y diciembre de 2027.",
-    "types": [
-      "Financiera"
-    ],
-    "themes": [
-      "Ambiente y Economía Circular",
-      "Ciencia, tecnología e innovación",
-      "Desarrollo sostenible"
-    ],
-    "amount": "EUR 2.500 por mes durante 12 meses más EUR 500 de instalación y cobertura de salud (aprox. USD 35.000 en total); no cubre el pasaje internacional.",
-    "objective": "Fortalecer la investigación sobre cambio climático y transición ambiental mediante estancias de un año de jóvenes doctores en laboratorios franceses.",
-    "eligibility": "Doctores de cualquier nacionalidad excepto francesa (Argentina incluida) que hayan defendido la tesis entre diciembre de 2021 y diciembre de 2026, que no vivan ni trabajen en Francia al postular y no hayan tenido antes esta beca. La ventana de fecha de doctorado se extiende 18 meses por hijo o por la duración de la licencia de maternidad, con constancias.",
-    "requirements": "Proyecto en ciencias del sistema terrestre, cambio climático, transición energética, desafíos sociales ambientales o Una Salud, con laboratorio francés anfitrión; carta de apoyo del supervisor avalada por la dirección del laboratorio, CV, título y 1-3 recomendaciones.",
-    "links": [
-      "https://www.campusfrance.org/en/mopga-2027",
-      "https://campusfrance.smapply.io/prog/mopga_2027/"
-    ],
-    "extracted": true,
-    "addedAt": "2026-12-03",
-    "verifiedAt": "2026-12-13",
-    "sub": {
-      "part": 0.5,
-      "tipo": 1,
-      "contra": 1,
-      "ticket": 0.5,
-      "eje": 4,
-      "urg": 0
-    },
-    "subEst": [],
-    "scores": {
-      "s": 4,
-      "o": 0.5,
-      "e": 2.5
-    },
-    "estimated": {
-      "s": false,
-      "o": false,
-      "e": false
-    },
-    "deadlineAt": "2026-12-15T22:59:00Z"
   },
   {
     "id": "mbzuai-aspire-phd-fellowship",
@@ -4722,7 +4526,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-03",
-    "verifiedAt": "2026-12-09",
+    "verifiedAt": "2026-12-16",
     "sub": {
       "part": 1,
       "tipo": 1,
@@ -4806,7 +4610,7 @@
       "Educación",
       "Ciencia, tecnología e innovación"
     ],
-    "amount": "EUR 1.200 por mes para maestría (aprox. USD 1.380) y EUR 2.000 por mes para doctorado (aprox. USD 2.300), más pasaje internacional, seguro de salud, ayuda con el alojamiento y exención de matrícula en instituciones públicas.",
+    "amount": "EUR 1.200 por mes para maestría (aprox. USD 1.380) y EUR 2.000 por mes para doctorado (aprox. USD 2.300), más pasaje internacional, seguro de salud, ayuda con el alojamiento y, en algunas instituciones públicas, exención de los derechos de inscripción para diplomas nacionales (la beca no cubre aranceles de matrícula).",
     "objective": "Que las instituciones francesas de educación superior capten a estudiantes extranjeros destacados para maestrías y doctorados en áreas prioritarias.",
     "eligibility": "Estudiantes extranjeros (Argentina incluida) presentados por una institución francesa: hasta 29 años para maestría y hasta 35 para doctorado. No se puede postular de forma individual.",
     "requirements": "Ser admitido o preseleccionado por una maestría o doctorado francés en ciencias y tecnología o en humanidades y ciencias sociales, que presente el expediente ante Campus France. La beca dura hasta 24 meses en maestría (36 para diploma de ingeniero) y 12-36 meses en doctorado.",
@@ -4817,7 +4621,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-03",
-    "verifiedAt": "2026-12-09",
+    "verifiedAt": "2026-12-16",
     "sub": {
       "part": 0.5,
       "tipo": 1,
@@ -5260,19 +5064,19 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-09",
-    "verifiedAt": "2026-12-09",
+    "verifiedAt": "2026-12-16",
     "sub": {
       "part": 1,
       "tipo": 1,
       "contra": 1,
       "ticket": 0.5,
       "eje": 4,
-      "urg": 2
+      "urg": 1
     },
     "subEst": [],
     "scores": {
       "s": 4,
-      "o": 3,
+      "o": 2,
       "e": 2.5
     },
     "estimated": {
@@ -5310,7 +5114,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-09",
-    "verifiedAt": "2026-12-09",
+    "verifiedAt": "2026-12-16",
     "sub": {
       "part": 0.5,
       "tipo": 0,
@@ -5518,6 +5322,55 @@
       "s": 2,
       "o": 2,
       "e": 1
+    },
+    "estimated": {
+      "s": false,
+      "o": false,
+      "e": false
+    }
+  },
+  {
+    "id": "world-food-prize-2027",
+    "title": "World Food Prize 2027 · Premio mundial a contribuciones en seguridad alimentaria",
+    "org": "World Food Prize Foundation",
+    "product": "premios",
+    "state": "Abierta",
+    "deadline": "2027-05-01",
+    "dateText": "01/05/2027",
+    "dateNote": "Las nominaciones para la edición 2027 se reciben hasta el 1 de mayo de 2027; la fuente oficial no indica hora ni huso horario. Conviene enviar con anticipación y reconfirmar en el formulario oficial.",
+    "types": [
+      "Financiera"
+    ],
+    "themes": [
+      "Desarrollo productivo",
+      "Ciencia, tecnología e innovación",
+      "Desarrollo sostenible"
+    ],
+    "amount": "USD 500.000 (premio en dinero al laureado).",
+    "objective": "Distinguir a una persona cuyo aporte haya mejorado de forma significativa la cantidad, calidad o disponibilidad de alimentos en el mundo.",
+    "eligibility": "Cualquier universidad, organismo público o privado o unidad de gobierno (incluidas instituciones de Córdoba) puede presentar una nominación; el candidato es una persona de cualquier nacionalidad, incluida la argentina, con contribuciones en cualquier eslabón del sistema alimentario.",
+    "requirements": "La postulación la realiza un tercero institucional mediante el formulario oficial, con fundamentación del aporte y cartas de respaldo. El premio es individual (nominaciones conjuntas solo excepcionalmente) y el nominado debe poder asistir a la ceremonia.",
+    "links": [
+      "https://www.worldfoodprize.org/index.cfm/87428/49415/nominations_open_for_2027_world_food_prize__honoring_global_leaders_in_food_and_agriculture",
+      "https://www.worldfoodprize.org/wfpnominationform",
+      "https://www.worldfoodprize.org/en/nominations/world_food_prize/world_food_prize_nomination__selection_procedure/"
+    ],
+    "extracted": true,
+    "addedAt": "2026-12-16",
+    "verifiedAt": "2026-12-16",
+    "sub": {
+      "part": 0.5,
+      "tipo": 1,
+      "contra": 1,
+      "ticket": 1,
+      "eje": 4,
+      "urg": 2
+    },
+    "subEst": [],
+    "scores": {
+      "s": 4,
+      "o": 2.5,
+      "e": 3
     },
     "estimated": {
       "s": false,
