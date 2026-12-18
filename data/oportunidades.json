@@ -995,7 +995,7 @@
       "contra"
     ],
     "deadlineAt": "2027-01-05T16:00:00Z",
-    "verifiedAt": "2026-12-11",
+    "verifiedAt": "2026-12-18",
     "reviewNote": "El tópico abierto hoy (centros europeos de startups y scaleups) exige hubs de Estados miembros o países asociados: actores argentinos no pueden integrarlo directamente. Conviene mirar los tópicos de la convocatoria 2027.1 (junio de 2027)."
   },
   {
@@ -1946,7 +1946,7 @@
       "e": true
     },
     "extracted": true,
-    "verifiedAt": "2026-12-11",
+    "verifiedAt": "2026-12-18",
     "deadlineAt": "2027-01-01T06:59:00Z",
     "sub": {
       "eje": 4,
@@ -2324,7 +2324,7 @@
       "e": true
     },
     "extracted": true,
-    "verifiedAt": "2026-12-11",
+    "verifiedAt": "2026-12-18",
     "deadlineAt": "2027-01-12T10:59:00Z",
     "sub": {
       "eje": 2,
@@ -2390,8 +2390,8 @@
     "org": "Fundación Díaz Vélez",
     "state": "Abierta",
     "product": "cooperacion",
-    "deadline": "2026-12-21",
-    "dateText": "21/12/2026",
+    "deadline": "2026-12-30",
+    "dateText": "30/12/2026",
     "types": [
       "Financiera"
     ],
@@ -2409,7 +2409,7 @@
     ],
     "scores": {
       "s": 4,
-      "o": 1,
+      "o": 2,
       "e": 2.0
     },
     "estimated": {
@@ -2418,10 +2418,10 @@
       "e": true
     },
     "extracted": true,
-    "verifiedAt": "2026-12-13",
+    "verifiedAt": "2026-12-18",
     "sub": {
       "eje": 4,
-      "urg": 0,
+      "urg": 1,
       "part": 1,
       "tipo": 1,
       "contra": 0.5,
@@ -2431,7 +2431,7 @@
       "contra",
       "ticket"
     ],
-    "dateNote": "Las bases fijan el fin de la Etapa 1 el 21/12/2026; la página web indica el 30/12/2026, así que conviene inscribirse antes del 21/12. La Etapa 2, solo para escuelas notificadas, va del 1/2 al 31/3/2027; los montos 2027 se publican desde el 1/2/2027."
+    "dateNote": "La página oficial indica que la Etapa 1 va del 26/10/2026 al 30/12/2026, aunque el PDF de bases todavía menciona el 21/12/2026; conviene postular antes del 21/12 por las dudas. La Etapa 2 corre del 01/02 al 31/03/2027 y los montos 2027 se publican desde el 01/02/2027."
   },
   {
     "id": "cfh-conservacion-alimentos-salud-dic-2026",
@@ -2468,7 +2468,7 @@
       "e": true
     },
     "extracted": true,
-    "verifiedAt": "2026-12-13",
+    "verifiedAt": "2026-12-18",
     "sub": {
       "eje": 2,
       "urg": 0,
@@ -2610,7 +2610,7 @@
       "e": false
     },
     "extracted": true,
-    "verifiedAt": "2026-12-11",
+    "verifiedAt": "2026-12-18",
     "sub": {
       "eje": 2,
       "urg": 1,
@@ -2656,7 +2656,7 @@
       "e": false
     },
     "extracted": true,
-    "verifiedAt": "2026-12-11",
+    "verifiedAt": "2026-12-18",
     "sub": {
       "eje": 2,
       "urg": 1,
@@ -2702,7 +2702,7 @@
       "e": true
     },
     "extracted": true,
-    "verifiedAt": "2026-12-11",
+    "verifiedAt": "2026-12-18",
     "sub": {
       "eje": 4,
       "urg": 2,
@@ -2797,7 +2797,7 @@
       "e": false
     },
     "extracted": true,
-    "verifiedAt": "2026-12-11",
+    "verifiedAt": "2026-12-18",
     "dateNote": "Inscripción hasta el 10/01/2027. Los equipos registrados pueden entregar la propuesta hasta el 31/01/2027.",
     "sub": {
       "eje": 2,
@@ -2834,7 +2834,7 @@
     ],
     "scores": {
       "s": 4,
-      "o": 3,
+      "o": 2,
       "e": 1
     },
     "estimated": {
@@ -2843,10 +2843,10 @@
       "e": false
     },
     "extracted": true,
-    "verifiedAt": "2026-12-11",
+    "verifiedAt": "2026-12-18",
     "sub": {
       "eje": 4,
-      "urg": 2,
+      "urg": 1,
       "part": 1,
       "tipo": 0,
       "contra": 1,
@@ -2887,7 +2887,7 @@
       "e": false
     },
     "extracted": true,
-    "verifiedAt": "2026-12-11",
+    "verifiedAt": "2026-12-18",
     "dateNote": "Cierra el 1 de febrero a las 23:59 UTC−12, el 2 de febrero a las 08:59 en Córdoba.",
     "deadlineAt": "2027-02-02T11:59:00Z",
     "sub": {
@@ -3193,7 +3193,7 @@
   },
   {
     "extracted": true,
-    "verifiedAt": "2026-12-13",
+    "verifiedAt": "2026-12-18",
     "addedAt": "2026-11-25",
     "id": "oneness-revival-2026",
     "title": "Subvenciones SEED y THRIVE 2026 para ONG",
@@ -3569,7 +3569,7 @@
       "https://initiatives.weforum.org/technology-pioneers/criteria"
     ],
     "extracted": true,
-    "verifiedAt": "2026-12-11",
+    "verifiedAt": "2026-12-18",
     "addedAt": "2026-11-29",
     "sub": {
       "eje": 4,
@@ -3627,7 +3627,7 @@
       "e": false
     },
     "extracted": true,
-    "verifiedAt": "2026-12-11",
+    "verifiedAt": "2026-12-18",
     "addedAt": "2026-11-29",
     "sub": {
       "eje": 2,
@@ -4816,7 +4816,7 @@
     ],
     "product": "premios",
     "extracted": false,
-    "verifiedAt": "2026-12-10",
+    "verifiedAt": "2026-12-18",
     "addedAt": "2026-12-04",
     "sub": {
       "eje": 2,
@@ -4869,7 +4869,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-05",
-    "verifiedAt": "2026-12-11",
+    "verifiedAt": "2026-12-18",
     "sub": {
       "part": 0,
       "tipo": 1,
@@ -4920,7 +4920,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-05",
-    "verifiedAt": "2026-12-10",
+    "verifiedAt": "2026-12-18",
     "sub": {
       "part": 1,
       "tipo": 1,
@@ -5371,6 +5371,106 @@
       "s": 4,
       "o": 2.5,
       "e": 3
+    },
+    "estimated": {
+      "s": false,
+      "o": false,
+      "e": false
+    }
+  },
+  {
+    "id": "emprende-conciencia-invap-2027",
+    "title": "Emprendé ConCiencia 2027 · Programa de aceleración para proyectos de base científico-tecnológica con impacto socioambiental",
+    "org": "Fundación INVAP",
+    "product": "cooperacion",
+    "state": "Abierta",
+    "deadline": "2027-03-29",
+    "dateText": "29/03/2027",
+    "dateNote": "Abrió el 17/11/2026 y cierra el 29/03/2027 a las 23:59 (UTC-3). Los finalistas reciben aviso el 19/04/2027 y las entrevistas virtuales son del 20 al 23/04/2027. Hasta 15 proyectos se seleccionan a fines de abril de 2027 (las bases dicen 29/04/2026, un error evidente por 2027).",
+    "types": [
+      "Técnica"
+    ],
+    "themes": [
+      "Ciencia, tecnología e innovación",
+      "Emprendedurismo",
+      "Ambiente y Economía Circular",
+      "Desarrollo sostenible"
+    ],
+    "amount": "No hay premio en efectivo. Ofrece beneficios en especie: una semana intensiva en Bariloche con vuelos, alojamiento, traslados y comidas cubiertos, mentorías técnicas y de modelo de negocio, y tres meses de acompañamiento con un asesor.",
+    "objective": "Acelerar hasta 15 proyectos latinoamericanos basados en ciencia o tecnología que resuelvan problemas sociales o ambientales concretos.",
+    "eligibility": "Mayores de 18 años con residencia legal, o personas jurídicas registradas, en Argentina, Bolivia, Brasil, Chile, Colombia, México, Paraguay, Perú o Uruguay, que hablen español. Pueden postular equipos de investigación, emprendedores y grupos sin empresa constituida, así que sirve para investigadores y emprendedores de Córdoba.",
+    "requirements": "El proyecto debe tener a la ciencia o la tecnología como eje y encuadrarse en uno de seis sectores, entre ellos agtech, energía, salud, industria, digital y tecnología social. La postulación se hace en línea en emprendeconciencia.org.ar. Si el proyecto surge de una institución académica, al ser seleccionado debe presentar una nota de aval de esa institución.",
+    "links": [
+      "https://fundacioninvap.org.ar/files/files/f52e942f-a232-4fe2-8481-1540aa79f81a.pdf",
+      "https://www.emprendeconciencia.org.ar",
+      "https://fundacioninvap.org.ar/postular/postulacion/nueva/118f2142-aabb-40a5-b532-a340399d97ec"
+    ],
+    "deadlineAt": "2027-03-30T02:59:00Z",
+    "extracted": true,
+    "addedAt": "2026-12-18",
+    "verifiedAt": "2026-12-18",
+    "sub": {
+      "part": 1,
+      "tipo": 1,
+      "contra": 1,
+      "ticket": 0.5,
+      "eje": 4,
+      "urg": 2
+    },
+    "subEst": [],
+    "scores": {
+      "s": 4,
+      "o": 3,
+      "e": 2.5
+    },
+    "estimated": {
+      "s": false,
+      "o": false,
+      "e": false
+    }
+  },
+  {
+    "id": "wtm-latam-turismo-responsable-2027",
+    "title": "Premio de Turismo Responsable WTM Latin America 2027 · Reconocimiento a iniciativas latinoamericanas de turismo sostenible",
+    "org": "WTM Latin America (RX Global)",
+    "product": "premios",
+    "state": "Abierta",
+    "deadline": "2027-01-29",
+    "dateText": "29/01/2027",
+    "dateNote": "La inscripción va del 03/12/2026 al 29/01/2027, y la página no indica hora ni huso. Los premios se entregan el 14/04/2027 durante WTM Latin America (13 al 15/04/2027, Expo Center Norte, São Paulo).",
+    "types": [
+      "Técnica"
+    ],
+    "themes": [
+      "Turismo",
+      "Desarrollo sostenible",
+      "Cultura",
+      "Ambiente y Economía Circular"
+    ],
+    "amount": "Sin premio en dinero. Ofrece reconocimiento, visibilidad en el mercado y difusión en medios durante WTM Latin America. Inscribirse no tiene costo.",
+    "objective": "Reconocer iniciativas de turismo en América Latina que generen impactos positivos en los destinos, las comunidades y el ambiente.",
+    "eligibility": "Iniciativas latinoamericanas impulsadas por empresas, prestadores turísticos, gestores de destinos y organizaciones comunitarias. Argentina queda incluida por pertenecer a la región y ya tuvo postulantes en ediciones anteriores. Pueden presentarse municipios, empresas y ONG turísticas de Córdoba.",
+    "requirements": "Completar el formulario en línea del sitio oficial dentro de una de las seis categorías 2027: valor compartido y biodiversidad; equidad, diversidad e inclusión; impacto socioeconómico y construcción de paz; trabajo en red; turismo indígena o comunitario; y memoria y patrimonio histórico. Hay que mostrar resultados concretos de la iniciativa.",
+    "links": [
+      "https://www.wtm.com/latin-america/en-gb/whats-on/responsable-tourism-awards.html",
+      "https://wtm.com/latin-america/en-gb/forms/responsible-tourism-awards-application-form.html"
+    ],
+    "extracted": true,
+    "addedAt": "2026-12-18",
+    "verifiedAt": "2026-12-18",
+    "sub": {
+      "part": 1,
+      "tipo": 0,
+      "contra": 1,
+      "ticket": 0,
+      "eje": 2,
+      "urg": 2
+    },
+    "subEst": [],
+    "scores": {
+      "s": 2,
+      "o": 3,
+      "e": 1
     },
     "estimated": {
       "s": false,
