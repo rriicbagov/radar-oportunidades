@@ -79,7 +79,7 @@
     ],
     "extracted": false,
     "product": "cooperacion",
-    "verifiedAt": "2026-12-12",
+    "verifiedAt": "2026-12-19",
     "sub": {
       "eje": 2,
       "urg": 2,
@@ -168,7 +168,7 @@
     ],
     "extracted": false,
     "product": "cooperacion",
-    "verifiedAt": "2026-12-12",
+    "verifiedAt": "2026-12-19",
     "sub": {
       "eje": 2,
       "urg": 2,
@@ -262,7 +262,7 @@
     ],
     "extracted": true,
     "product": "becas",
-    "verifiedAt": "2026-12-12",
+    "verifiedAt": "2026-12-19",
     "sub": {
       "eje": 4,
       "urg": 2,
@@ -309,7 +309,7 @@
     "extracted": true,
     "product": "cooperacion",
     "dateNote": "Recepción continua durante todo el año.",
-    "verifiedAt": "2026-12-12",
+    "verifiedAt": "2026-12-19",
     "sub": {
       "eje": 4,
       "urg": 2,
@@ -548,7 +548,7 @@
     ],
     "extracted": false,
     "product": "cooperacion",
-    "verifiedAt": "2026-12-12",
+    "verifiedAt": "2026-12-19",
     "sub": {
       "eje": 2,
       "urg": 2,
@@ -648,7 +648,7 @@
     ],
     "extracted": true,
     "product": "cooperacion",
-    "verifiedAt": "2026-12-12",
+    "verifiedAt": "2026-12-19",
     "sub": {
       "eje": 4,
       "urg": 2,
@@ -1127,7 +1127,7 @@
     "extracted": true,
     "product": "cooperacion",
     "deadlineAt": "2029-12-31T23:00:00Z",
-    "verifiedAt": "2026-12-12",
+    "verifiedAt": "2026-12-19",
     "sub": {
       "eje": 4,
       "urg": 2,
@@ -1853,7 +1853,7 @@
       "e": true
     },
     "extracted": true,
-    "verifiedAt": "2026-12-12",
+    "verifiedAt": "2026-12-19",
     "sub": {
       "eje": 4,
       "urg": 2,
@@ -1901,7 +1901,7 @@
       "e": false
     },
     "extracted": true,
-    "verifiedAt": "2026-12-12",
+    "verifiedAt": "2026-12-19",
     "sub": {
       "eje": 4,
       "urg": 2,
@@ -1910,7 +1910,9 @@
       "contra": 1,
       "ticket": 0.5
     },
-    "subEst": []
+    "subEst": [],
+    "hidden": true,
+    "reviewNote": "19/12/2026: el Fondo de Respuesta a Crisis de CIVICUS, que comparte estas subvenciones, anuncia una pausa en nuevas solicitudes hasta principios de 2027. Reactivar cuando se confirme la reapertura."
   },
   {
     "id": "hawkwatch-global-raptor-grant-2026",
@@ -2092,7 +2094,7 @@
       "e": false
     },
     "extracted": true,
-    "verifiedAt": "2026-12-12",
+    "verifiedAt": "2026-12-19",
     "deadlineAt": "2027-02-22T02:59:59Z",
     "sub": {
       "eje": 4,
@@ -2562,7 +2564,7 @@
       "e": true
     },
     "extracted": true,
-    "verifiedAt": "2026-12-12",
+    "verifiedAt": "2026-12-19",
     "sub": {
       "eje": 4,
       "urg": 2,
@@ -3193,7 +3195,7 @@
   },
   {
     "extracted": true,
-    "verifiedAt": "2026-12-18",
+    "verifiedAt": "2026-12-19",
     "addedAt": "2026-11-25",
     "id": "oneness-revival-2026",
     "title": "Subvenciones SEED y THRIVE 2026 para ONG",
@@ -3293,7 +3295,7 @@
   },
   {
     "extracted": true,
-    "verifiedAt": "2026-12-12",
+    "verifiedAt": "2026-12-19",
     "addedAt": "2026-11-25",
     "id": "rainforest-trust-2027",
     "title": "Financiamiento para crear áreas protegidas o conservadas",
@@ -3393,7 +3395,7 @@
   },
   {
     "extracted": true,
-    "verifiedAt": "2026-12-12",
+    "verifiedAt": "2026-12-19",
     "addedAt": "2026-11-25",
     "id": "erasmus-cbhe-2027",
     "title": "Erasmus+ 2027 · Desarrollo de capacidades en educación superior (CBHE)",
@@ -3642,7 +3644,7 @@
   {
     "extracted": false,
     "addedAt": "2026-11-30",
-    "verifiedAt": "2026-12-12",
+    "verifiedAt": "2026-12-19",
     "id": "lincoln-simposio-suelo-2027",
     "title": "Simposio Latinoamericano de Política de Suelo 2027 · Propuestas de sesiones",
     "org": "Lincoln Institute of Land Policy",
@@ -3689,7 +3691,7 @@
   {
     "extracted": false,
     "addedAt": "2026-11-30",
-    "verifiedAt": "2026-12-12",
+    "verifiedAt": "2026-12-19",
     "id": "erasmus-jean-monnet-2027",
     "title": "Erasmus+ 2027 · Acciones Jean Monnet en educación superior",
     "org": "Comisión Europea · Erasmus+",
@@ -3737,7 +3739,7 @@
   {
     "extracted": false,
     "addedAt": "2026-11-30",
-    "verifiedAt": "2026-12-12",
+    "verifiedAt": "2026-12-19",
     "id": "rufford-small-grants",
     "title": "Rufford Small Grants · Proyectos de conservación de la naturaleza",
     "org": "The Rufford Foundation",
@@ -4990,55 +4992,6 @@
     "reviewNote": "La página habla de estudiantes de América Latina sin listar países; Argentina no figura excluida."
   },
   {
-    "id": "global-citizen-cisco-youth-2027",
-    "title": "Cisco Youth Leadership Award 2027 · Premio a jóvenes líderes que usan tecnología contra la pobreza",
-    "org": "Global Citizen / Cisco",
-    "product": "premios",
-    "state": "Abierta",
-    "deadline": "2026-12-18",
-    "deadlineAt": "2026-12-18T22:00:00Z",
-    "dateText": "18/12/2026",
-    "dateNote": "Las postulaciones abrieron el 11/11/2026 y cierran el 18/12/2026 a las 17:00, hora del este de EE. UU. (19:00 de Argentina). Se elegirán hasta cinco finalistas y tres ganadores durante 2027.",
-    "types": [
-      "Financiera"
-    ],
-    "themes": [
-      "Ciencia, tecnología e innovación",
-      "Desarrollo sostenible",
-      "Emprendedurismo"
-    ],
-    "amount": "USD 250.000 por ganador (USD 225.000 en efectivo más hasta USD 25.000 en productos Cisco); son tres ganadores",
-    "objective": "Premiar a jóvenes que lideran organizaciones que usan tecnología para reducir la pobreza extrema y la desigualdad.",
-    "eligibility": "Personas de 18 a 35 años al 31/12/2026 que dirijan una organización existente o trabajen en ella. Pueden postular desde cualquier país, salvo los sancionados por EE. UU. Argentina es elegible.",
-    "requirements": "Hay que completar un formulario en línea con un video de 1 a 2 minutos, respuestas sobre impacto, visión e innovación tecnológica, y comprobante de registro de la organización. Los ganadores deben informar el uso de los fondos durante tres años.",
-    "links": [
-      "https://www.globalcitizen.org/en/content/three-prizes-totaling-750k-how-to-apply-for-the-20/",
-      "https://globalcitizen.org/en/terms/cyla-27"
-    ],
-    "extracted": true,
-    "addedAt": "2026-12-09",
-    "verifiedAt": "2026-12-17",
-    "sub": {
-      "part": 1,
-      "tipo": 1,
-      "contra": 1,
-      "ticket": 1,
-      "eje": 4,
-      "urg": 0
-    },
-    "subEst": [],
-    "scores": {
-      "s": 4,
-      "o": 1,
-      "e": 3
-    },
-    "estimated": {
-      "s": false,
-      "o": false,
-      "e": false
-    }
-  },
-  {
     "id": "dlg-frontier-food-systems-2027",
     "title": "DLG Frontier Food Systems Award 2027 · Premio a startups de tecnología agroalimentaria",
     "org": "DLG (Sociedad Agrícola Alemana)",
@@ -5164,7 +5117,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-12",
-    "verifiedAt": "2026-12-12",
+    "verifiedAt": "2026-12-19",
     "sub": {
       "part": 1,
       "tipo": 0.5,
@@ -5212,7 +5165,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-12",
-    "verifiedAt": "2026-12-12",
+    "verifiedAt": "2026-12-19",
     "sub": {
       "part": 1,
       "tipo": 0,
@@ -5605,7 +5558,7 @@
     "addedAt": "2026-12-18",
     "verifiedAt": "2026-12-18",
     "sub": {
-      "eje": 4,
+      "eje": 2,
       "part": 1,
       "tipo": 1,
       "contra": 1,
@@ -5614,7 +5567,7 @@
     },
     "subEst": [],
     "scores": {
-      "s": 4,
+      "s": 2,
       "o": 1,
       "e": 2.5
     },
@@ -6092,7 +6045,7 @@
     "addedAt": "2026-12-18",
     "verifiedAt": "2026-12-18",
     "sub": {
-      "eje": 2,
+      "eje": 4,
       "part": 1,
       "tipo": 1,
       "contra": 1,
@@ -6103,7 +6056,7 @@
       "ticket"
     ],
     "scores": {
-      "s": 2,
+      "s": 4,
       "o": 3,
       "e": 2.5
     },
@@ -6111,6 +6064,105 @@
       "s": false,
       "o": false,
       "e": true
+    }
+  },
+  {
+    "id": "cartier-womens-initiative-2028",
+    "title": "Cartier Women's Initiative · premios para emprendedoras de impacto (llamado 2027)",
+    "org": "Cartier Women's Initiative (Cartier)",
+    "product": "premios",
+    "state": "Próxima apertura",
+    "deadline": "2027-06-15",
+    "dateText": "Apertura 15/04/2027 · cierre 15/06/2027",
+    "dateNote": "Según la web oficial, el próximo llamado estará abierto del 15 de abril al 15 de junio de 2027. No se publicó la hora de cierre. En la edición anterior el cierre fue a las 14:00 CEST. La FAQ lo presenta como el llamado de la 'edición 2028'.",
+    "types": [
+      "Mixta"
+    ],
+    "themes": [
+      "Emprendedurismo",
+      "Desarrollo sostenible"
+    ],
+    "amount": "Para la edición 2027, los premios regionales fueron de USD 100.000 para el 1.er puesto, USD 60.000 para el 2.º y USD 30.000 para el 3.º. Incluyen además un programa de acompañamiento de un año. Los montos de 2028 todavía no se confirmaron.",
+    "objective": "Premiar y acompañar a empresas lideradas por mujeres que generen un impacto social o ambiental positivo y sostenible.",
+    "eligibility": "Pueden postular empresas con fines de lucro de cualquier país y sector, lideradas por mujeres. Argentina entra en la región de premios América Latina y el Caribe.",
+    "requirements": "La empresa debe ser una persona jurídica independiente y no puede ser unipersonal. Debe facturar entre USD 50.000 y USD 5 millones al año, tener de 5 a 250 integrantes y no haber levantado más de USD 2 millones en capital. La postulante debe ocupar un cargo directivo principal y tener una participación igual o mayor que la de cada cofundador. La postulación es en inglés, con nivel B2 o superior.",
+    "links": [
+      "https://www.cartierwomensinitiative.com",
+      "https://www.cartierwomensinitiative.com/awards",
+      "https://www.cartierwomensinitiative.com/faq"
+    ],
+    "extracted": true,
+    "addedAt": "2026-12-19",
+    "verifiedAt": "2026-12-19",
+    "sub": {
+      "part": 1,
+      "tipo": 1,
+      "contra": 1,
+      "ticket": 1,
+      "eje": 2,
+      "urg": 2
+    },
+    "subEst": [
+      "ticket"
+    ],
+    "scores": {
+      "s": 2,
+      "o": 3,
+      "e": 3
+    },
+    "estimated": {
+      "s": false,
+      "o": false,
+      "e": true
+    }
+  },
+  {
+    "id": "wafa-water-air-food-2027",
+    "title": "Water Air Food Awards 2027 · reconocimiento a iniciativas comunitarias de clima",
+    "org": "Water Air Food Awards (WAFA), Copenhague, Dinamarca",
+    "product": "premios",
+    "state": "Abierta",
+    "deadline": "2027-02-28",
+    "dateText": "28/02/2027",
+    "dateNote": "Cierra el 28 de febrero de 2027 a las 10:00 (GMT+1), que equivale a las 06:00 de Argentina. Se postula en la plataforma Judgify.",
+    "types": [
+      "Técnica"
+    ],
+    "themes": [
+      "Ambiente y Economía Circular",
+      "Desarrollo sostenible"
+    ],
+    "amount": "Las páginas oficiales no informan un premio en dinero. El beneficio es visibilidad internacional, el ingreso a la comunidad WAFA Green Circle, talleres y recursos.",
+    "objective": "Dar visibilidad a soluciones comunitarias para el agua, el aire, la alimentación y la acción climática juvenil.",
+    "eligibility": "Pueden postular iniciativas de base y organizaciones comunitarias de todo el mundo. En la categoría Juventud, la iniciativa debe estar liderada por menores de 30 años. No se excluye a ningún país, por lo que se entiende que Argentina es elegible.",
+    "requirements": "Se postula en línea en una de cuatro categorías: Agua, Aire, Alimentación o Juventud. La iniciativa debe trabajar a nivel comunitario.",
+    "links": [
+      "https://www.wafaward.org",
+      "https://awards.judgify.me/wafa2027",
+      "https://www.wafaward.org/our-awards/"
+    ],
+    "deadlineAt": "2027-02-28T09:00:00Z",
+    "extracted": true,
+    "addedAt": "2026-12-19",
+    "verifiedAt": "2026-12-19",
+    "sub": {
+      "part": 1,
+      "tipo": 0,
+      "contra": 1,
+      "ticket": 0,
+      "eje": 2,
+      "urg": 2
+    },
+    "subEst": [],
+    "scores": {
+      "s": 2,
+      "o": 3,
+      "e": 1
+    },
+    "estimated": {
+      "s": false,
+      "o": false,
+      "e": false
     }
   }
 ]
