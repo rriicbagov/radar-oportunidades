@@ -226,7 +226,7 @@
       "contra"
     ],
     "reviewNote": "La página vigente de la Embajada (actualizada en 2026) describe el programa como permanente: primero se envía un resumen del proyecto y luego el formulario. Lista proyectos firmados entre 2021 y 2026.",
-    "verifiedAt": "2026-12-14"
+    "verifiedAt": "2026-12-20"
   },
   {
     "id": "suiza-jovenes",
@@ -500,7 +500,7 @@
     ],
     "extracted": true,
     "product": "cooperacion",
-    "verifiedAt": "2026-12-14",
+    "verifiedAt": "2026-12-20",
     "sub": {
       "eje": 2,
       "urg": 2,
@@ -1283,7 +1283,7 @@
     "subEst": [
       "contra"
     ],
-    "verifiedAt": "2026-12-15"
+    "verifiedAt": "2026-12-20"
   },
   {
     "id": "humboldt",
@@ -1319,7 +1319,7 @@
     ],
     "extracted": true,
     "product": "premios",
-    "verifiedAt": "2026-12-15",
+    "verifiedAt": "2026-12-20",
     "sub": {
       "eje": 4,
       "urg": 2,
@@ -1458,7 +1458,7 @@
     ],
     "extracted": false,
     "product": "becas",
-    "verifiedAt": "2026-12-14",
+    "verifiedAt": "2026-12-20",
     "sub": {
       "eje": 2,
       "urg": 1,
@@ -2045,7 +2045,7 @@
       "e": true
     },
     "extracted": true,
-    "verifiedAt": "2026-12-14",
+    "verifiedAt": "2026-12-20",
     "sub": {
       "eje": 2,
       "urg": 2,
@@ -2141,7 +2141,7 @@
       "e": false
     },
     "extracted": true,
-    "verifiedAt": "2026-12-15",
+    "verifiedAt": "2026-12-20",
     "sub": {
       "eje": 4,
       "urg": 2,
@@ -2281,7 +2281,7 @@
       "e": false
     },
     "extracted": true,
-    "verifiedAt": "2026-12-15",
+    "verifiedAt": "2026-12-20",
     "sub": {
       "eje": 2,
       "urg": 1,
@@ -2373,7 +2373,7 @@
       "e": true
     },
     "extracted": true,
-    "verifiedAt": "2026-12-14",
+    "verifiedAt": "2026-12-20",
     "sub": {
       "eje": 4,
       "urg": 2,
@@ -2517,7 +2517,7 @@
       "e": true
     },
     "extracted": true,
-    "verifiedAt": "2026-12-14",
+    "verifiedAt": "2026-12-20",
     "sub": {
       "eje": 4,
       "urg": 2,
@@ -2752,7 +2752,7 @@
       "e": true
     },
     "extracted": true,
-    "verifiedAt": "2026-12-14",
+    "verifiedAt": "2026-12-20",
     "sub": {
       "eje": 4,
       "urg": 2,
@@ -2937,7 +2937,7 @@
       "e": false
     },
     "extracted": true,
-    "verifiedAt": "2026-12-15",
+    "verifiedAt": "2026-12-20",
     "dateNote": "Cada curso tiene su propio plazo. El planificador ITEC (fechas provisorias) muestra cursos que empiezan entre el 18 y el 20/01/2027, como desarrollo de clústeres (EDI), administración tributaria y SIG para geociencias; algunos dan prioridad a ciertos países o aceptan delegaciones de un solo país. El calendario de Campus Argentina Global lista otros cursos con cierre propio. Para postulantes argentinos, el legajo debe llegar a la DNCIN de Cancillería con anticipación (unos 45 días antes del curso): conviene confirmar el plazo en becasinternacionales@mrecic.gov.ar.",
     "sub": {
       "eje": 4,
@@ -3146,7 +3146,7 @@
   },
   {
     "extracted": true,
-    "verifiedAt": "2026-12-14",
+    "verifiedAt": "2026-12-20",
     "addedAt": "2026-11-25",
     "id": "qffd-expresion-interes",
     "title": "Portal de Expresiones de Interés para socios",
@@ -3267,7 +3267,7 @@
     "requirements": "Carta de consulta en línea. No financia personas, lobby, matrículas, construcción, producciones audiovisuales ni escuelas privadas o proyectos en pocas escuelas sin ruta de escala.",
     "scores": {
       "s": 2,
-      "o": 3,
+      "o": 2,
       "e": 2.0
     },
     "estimated": {
@@ -3282,7 +3282,7 @@
     "product": "cooperacion",
     "sub": {
       "eje": 2,
-      "urg": 2,
+      "urg": 1,
       "part": 1,
       "tipo": 1,
       "contra": 0.5,
@@ -3494,7 +3494,7 @@
   },
   {
     "extracted": true,
-    "verifiedAt": "2026-12-15",
+    "verifiedAt": "2026-12-20",
     "addedAt": "2026-11-26",
     "estimated": {
       "s": false,
@@ -3819,7 +3819,7 @@
       "e": false
     },
     "extracted": true,
-    "verifiedAt": "2026-12-14",
+    "verifiedAt": "2026-12-20",
     "addedAt": "2026-12-01",
     "sub": {
       "eje": 2,
@@ -3854,7 +3854,7 @@
       "https://gijn.org/stories/submissions-open-gijc27-global-shining-light-awards/"
     ],
     "extracted": true,
-    "verifiedAt": "2026-12-14",
+    "verifiedAt": "2026-12-20",
     "addedAt": "2026-12-01",
     "sub": {
       "eje": 0,
@@ -3903,7 +3903,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-03",
-    "verifiedAt": "2026-12-15",
+    "verifiedAt": "2026-12-20",
     "sub": {
       "part": 1,
       "tipo": 0.5,
@@ -3952,19 +3952,19 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-03",
-    "verifiedAt": "2026-12-15",
+    "verifiedAt": "2026-12-20",
     "sub": {
       "part": 1,
       "tipo": 0,
       "contra": 1,
       "ticket": 0,
       "eje": 4,
-      "urg": 2
+      "urg": 1
     },
     "subEst": [],
     "scores": {
       "s": 4,
-      "o": 3,
+      "o": 2,
       "e": 1
     },
     "estimated": {
@@ -4000,7 +4000,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-03",
-    "verifiedAt": "2026-12-15",
+    "verifiedAt": "2026-12-20",
     "sub": {
       "part": 1,
       "tipo": 1,
@@ -4969,7 +4969,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-08",
-    "verifiedAt": "2026-12-14",
+    "verifiedAt": "2026-12-20",
     "sub": {
       "part": 0.5,
       "tipo": 0.5,
@@ -5214,7 +5214,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-13",
-    "verifiedAt": "2026-12-13",
+    "verifiedAt": "2026-12-20",
     "sub": {
       "part": 0.5,
       "tipo": 1,
@@ -6158,6 +6158,55 @@
       "s": 2,
       "o": 3,
       "e": 1
+    },
+    "estimated": {
+      "s": false,
+      "o": false,
+      "e": false
+    }
+  },
+  {
+    "id": "vbc-summer-school-2027",
+    "title": "VBC Summer School 2027 · pasantía de investigación en biociencias en Viena",
+    "org": "Vienna BioCenter (VBC)",
+    "product": "becas",
+    "state": "Abierta",
+    "deadline": "2027-01-11",
+    "dateText": "11/01/2027",
+    "dateNote": "Portal abierto desde el 17/11/2026; cierre el 11/01/2027 a las 23:00 hora de Europa central (19:00 hora de Argentina). Open Program del 01/07 al 31/08/2027.",
+    "types": [
+      "Mixta"
+    ],
+    "themes": [
+      "Ciencia, tecnología e innovación",
+      "Salud"
+    ],
+    "amount": "Estipendio de unos EUR 1.400 netos (aprox. USD 1.600) por el programa de nueve semanas, alojamiento gratuito y reintegro de pasajes (datos de la página de beneficios; el año no figura explícitamente)",
+    "objective": "Ofrecer a estudiantes de grado y máster una experiencia de investigación en laboratorios de ciencias de la vida en Viena.",
+    "eligibility": "Estudiantes universitarios de cualquier país (incluida Argentina, vía Open Program) con al menos dos años completos de carrera al 30/06/2027 y que sigan inscriptos al iniciar el programa.",
+    "requirements": "Carrera de ciencias de la vida o afín, sin doctorado iniciado ni finalizado, buen nivel de inglés y disponibilidad para todo el período.",
+    "links": [
+      "https://training.vbc.ac.at/how-to-apply/",
+      "https://training.vbc.ac.at/summer-school/housing/benefits/",
+      "https://www.training.vbc.ac.at/summer-school"
+    ],
+    "deadlineAt": "2027-01-11T22:00:00Z",
+    "extracted": true,
+    "addedAt": "2026-12-20",
+    "verifiedAt": "2026-12-20",
+    "sub": {
+      "part": 1,
+      "tipo": 1,
+      "contra": 1,
+      "ticket": 0.5,
+      "eje": 4,
+      "urg": 1
+    },
+    "subEst": [],
+    "scores": {
+      "s": 4,
+      "o": 2,
+      "e": 2.5
     },
     "estimated": {
       "s": false,
