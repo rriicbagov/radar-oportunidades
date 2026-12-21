@@ -31,7 +31,7 @@
     ],
     "extracted": false,
     "product": "cooperacion",
-    "verifiedAt": "2026-12-16",
+    "verifiedAt": "2026-12-21",
     "dateNote": "La ficha corresponde al ejercicio 2026. La CONABIP no fija un día límite para adherirse.",
     "sub": {
       "eje": 2,
@@ -366,7 +366,7 @@
       "contra",
       "ticket"
     ],
-    "verifiedAt": "2026-11-30"
+    "verifiedAt": "2026-12-21"
   },
   {
     "id": "dana",
@@ -416,7 +416,7 @@
     "subEst": [
       "contra"
     ],
-    "verifiedAt": "2026-11-30"
+    "verifiedAt": "2026-12-21"
   },
   {
     "id": "fau",
@@ -598,7 +598,7 @@
     "product": "cooperacion",
     "hidden": true,
     "reviewNote": "No tiene convocatorias abiertas. Solo acepta consultas previas, fuera del proceso formal de subvenciones.",
-    "verifiedAt": "2026-11-30",
+    "verifiedAt": "2026-12-21",
     "sub": {
       "eje": 2,
       "urg": 2,
@@ -1224,7 +1224,7 @@
     "product": "cooperacion",
     "hidden": true,
     "reviewNote": "La fuente actual solo admite operaciones en África, Europa, India y Estados Unidos; no proyectos desarrollados únicamente en Argentina.",
-    "verifiedAt": "2026-11-30",
+    "verifiedAt": "2026-12-21",
     "sub": {
       "eje": 4,
       "urg": 2,
@@ -1365,7 +1365,7 @@
     "product": "becas",
     "hidden": true,
     "reviewNote": "El llamado abierto verificado se publica como ficha del curso 7362 con sus bases y plazo.",
-    "verifiedAt": "2026-11-30",
+    "verifiedAt": "2026-12-21",
     "sub": {
       "eje": 2,
       "urg": 2,
@@ -1458,7 +1458,7 @@
     ],
     "extracted": false,
     "product": "becas",
-    "verifiedAt": "2026-12-20",
+    "verifiedAt": "2026-12-21",
     "sub": {
       "eje": 2,
       "urg": 1,
@@ -1558,7 +1558,7 @@
     "product": "cooperacion",
     "hidden": true,
     "reviewNote": "El portal oficial informa que ningún programa recibe propuestas en este momento.",
-    "verifiedAt": "2026-11-30",
+    "verifiedAt": "2026-12-21",
     "sub": {
       "eje": 4,
       "urg": 2,
@@ -1609,7 +1609,7 @@
     "product": "cooperacion",
     "hidden": true,
     "reviewNote": "El portal oficial informa que están suspendidas la revisión de propuestas y la financiación.",
-    "verifiedAt": "2026-11-30",
+    "verifiedAt": "2026-12-21",
     "sub": {
       "eje": 4,
       "urg": 2,
@@ -1662,7 +1662,7 @@
     "product": "becas",
     "hidden": true,
     "reviewNote": "La página argentina del programa enlaza el cuadro 2017–2018. La selección Agri-Net para ingreso 2027 cerró en noviembre. El boletín no identifica otro curso KCCP con inscripción argentina verificable al 24/11.",
-    "verifiedAt": "2026-11-30",
+    "verifiedAt": "2026-12-21",
     "sub": {
       "eje": 4,
       "urg": 2,
@@ -1901,7 +1901,7 @@
       "e": false
     },
     "extracted": true,
-    "verifiedAt": "2026-12-19",
+    "verifiedAt": "2026-12-21",
     "sub": {
       "eje": 4,
       "urg": 2,
@@ -1948,7 +1948,7 @@
       "e": true
     },
     "extracted": true,
-    "verifiedAt": "2026-12-18",
+    "verifiedAt": "2026-12-21",
     "deadlineAt": "2027-01-01T06:59:00Z",
     "sub": {
       "eje": 4,
@@ -2189,7 +2189,7 @@
       "e": false
     },
     "extracted": true,
-    "verifiedAt": "2026-11-30",
+    "verifiedAt": "2026-12-21",
     "hidden": true,
     "reviewNote": "Los tres cursos del boletín se publican como fichas individuales, con cierre oficial el 31/12/2026.",
     "sub": {
@@ -2236,7 +2236,7 @@
       "https://www.argentina.gob.ar/cultura/convocatorias/16797"
     ],
     "extracted": true,
-    "verifiedAt": "2026-12-17",
+    "verifiedAt": "2026-12-21",
     "sub": {
       "eje": 4,
       "urg": 1,
@@ -2281,7 +2281,7 @@
       "e": false
     },
     "extracted": true,
-    "verifiedAt": "2026-12-20",
+    "verifiedAt": "2026-12-21",
     "sub": {
       "eje": 2,
       "urg": 1,
@@ -2411,7 +2411,7 @@
     ],
     "scores": {
       "s": 4,
-      "o": 2,
+      "o": 1,
       "e": 2.0
     },
     "estimated": {
@@ -2420,10 +2420,10 @@
       "e": true
     },
     "extracted": true,
-    "verifiedAt": "2026-12-18",
+    "verifiedAt": "2026-12-21",
     "sub": {
       "eje": 4,
-      "urg": 1,
+      "urg": 0,
       "part": 1,
       "tipo": 1,
       "contra": 0.5,
@@ -2470,7 +2470,7 @@
       "e": true
     },
     "extracted": true,
-    "verifiedAt": "2026-12-18",
+    "verifiedAt": "2026-12-21",
     "sub": {
       "eje": 2,
       "urg": 0,
@@ -2985,7 +2985,7 @@
       "e": false
     },
     "extracted": true,
-    "verifiedAt": "2026-11-24",
+    "verifiedAt": "2026-12-21",
     "sub": {
       "eje": 4,
       "urg": 1,
@@ -2994,9 +2994,7 @@
       "contra": 1,
       "ticket": 0.5
     },
-    "subEst": [],
-    "hidden": true,
-    "reviewNote": "Oculta desde el 04/12/2026: el sitio de CAF no pudo consultarse durante más de una semana y no se confirmó la vigencia del curso en una fuente oficial."
+    "subEst": []
   },
   {
     "id": "caf-cadenas-clusteres-2026",
@@ -3034,7 +3032,7 @@
       "e": false
     },
     "extracted": true,
-    "verifiedAt": "2026-11-24",
+    "verifiedAt": "2026-12-21",
     "sub": {
       "eje": 4,
       "urg": 1,
@@ -3043,9 +3041,7 @@
       "contra": 1,
       "ticket": 0.5
     },
-    "subEst": [],
-    "hidden": true,
-    "reviewNote": "Oculta desde el 04/12/2026: el sitio de CAF no pudo consultarse durante más de una semana y no se confirmó la vigencia del curso en una fuente oficial."
+    "subEst": []
   },
   {
     "id": "caf-riesgos-ambientales-2026",
@@ -3084,7 +3080,7 @@
       "e": false
     },
     "extracted": true,
-    "verifiedAt": "2026-12-16",
+    "verifiedAt": "2026-12-21",
     "sub": {
       "eje": 4,
       "urg": 1,
@@ -3195,55 +3191,6 @@
   },
   {
     "extracted": true,
-    "verifiedAt": "2026-12-19",
-    "addedAt": "2026-11-25",
-    "id": "oneness-revival-2026",
-    "title": "Subvenciones SEED y THRIVE 2026 para ONG",
-    "org": "Oneness Revival Team (ORT)",
-    "state": "Abierta",
-    "deadline": "2026-12-20",
-    "dateText": "20/12/2026, 17:00 (hora local)",
-    "dateNote": "Cuarto ciclo anual. Postulación en línea en el portal de ORT.",
-    "types": [
-      "Financiera"
-    ],
-    "themes": [
-      "Desarrollo sostenible",
-      "Otras"
-    ],
-    "amount": "USD 25.000 a 50.000 por un año",
-    "objective": "Fortalecer ONG de base con impacto social, económico y ambiental medible, mediante apoyo a proyectos nuevos (SEED) o en curso (THRIVE).",
-    "eligibility": "ONG sin fines de lucro legalmente registradas, de cualquier país, con presupuesto operativo anual bajo (la página oficial menciona menos de USD 50.000 en los requisitos y USD 100.000 en la introducción; conviene confirmar con ORT).",
-    "requirements": "Formulario completo, propuesta con objetivos, actividades e impacto, presupuesto detallado, constancia de registro y estructura del equipo. THRIVE es para organizaciones ya financiadas por ORT.",
-    "scores": {
-      "s": 2,
-      "o": 1,
-      "e": 2.0
-    },
-    "estimated": {
-      "s": false,
-      "o": false,
-      "e": true
-    },
-    "links": [
-      "https://onenessrevivalteam.info/grant-application/"
-    ],
-    "product": "cooperacion",
-    "reviewNote": "El tope de presupuesto anual varía entre fuentes (USD 50.000 o 100.000). Confirmar en el portal oficial antes de postular.",
-    "sub": {
-      "eje": 2,
-      "urg": 0,
-      "part": 1,
-      "tipo": 1,
-      "contra": 0.5,
-      "ticket": 0.5
-    },
-    "subEst": [
-      "contra"
-    ]
-  },
-  {
-    "extracted": true,
     "verifiedAt": "2026-12-16",
     "addedAt": "2026-11-25",
     "id": "tinker-institucional-2027",
@@ -3343,7 +3290,7 @@
   },
   {
     "extracted": true,
-    "verifiedAt": "2026-11-30",
+    "verifiedAt": "2026-12-21",
     "addedAt": "2026-11-25",
     "id": "global-innovation-fund",
     "title": "Financiamiento para innovaciones de alto impacto en desarrollo",
@@ -4048,7 +3995,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-03",
-    "verifiedAt": "2026-12-15",
+    "verifiedAt": "2026-12-21",
     "sub": {
       "part": 1,
       "tipo": 1,
@@ -4096,7 +4043,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-03",
-    "verifiedAt": "2026-12-15",
+    "verifiedAt": "2026-12-21",
     "sub": {
       "part": 1,
       "tipo": 1,
@@ -4193,7 +4140,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-03",
-    "verifiedAt": "2026-12-15",
+    "verifiedAt": "2026-12-21",
     "sub": {
       "part": 1,
       "tipo": 1,
@@ -4244,7 +4191,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-03",
-    "verifiedAt": "2026-12-15",
+    "verifiedAt": "2026-12-21",
     "sub": {
       "part": 1,
       "tipo": 1,
@@ -4292,7 +4239,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-03",
-    "verifiedAt": "2026-12-15",
+    "verifiedAt": "2026-12-21",
     "sub": {
       "part": 1,
       "tipo": 1,
@@ -4434,7 +4381,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-03",
-    "verifiedAt": "2026-12-16",
+    "verifiedAt": "2026-12-21",
     "sub": {
       "part": 0.5,
       "tipo": 1,
@@ -4612,7 +4559,7 @@
       "Educación",
       "Ciencia, tecnología e innovación"
     ],
-    "amount": "EUR 1.200 por mes para maestría (aprox. USD 1.380) y EUR 2.000 por mes para doctorado (aprox. USD 2.300), más pasaje internacional, seguro de salud, ayuda con el alojamiento y, en algunas instituciones públicas, exención de los derechos de inscripción para diplomas nacionales (la beca no cubre aranceles de matrícula).",
+    "amount": "EUR 1.200 por mes para maestría (aprox. USD 1.380) y EUR 2.000 por mes para doctorado (aprox. USD 2.300), más reintegro parcial del pasaje de ida (hasta el 50 % de una tarifa de referencia) y transporte interno, seguro de salud, ayuda con el alojamiento y, en algunas instituciones públicas, exención de los derechos de inscripción para diplomas nacionales (la beca no cubre aranceles de matrícula).",
     "objective": "Que las instituciones francesas de educación superior capten a estudiantes extranjeros destacados para maestrías y doctorados en áreas prioritarias.",
     "eligibility": "Estudiantes extranjeros (Argentina incluida) presentados por una institución francesa: hasta 29 años para maestría y hasta 35 para doctorado. No se puede postular de forma individual.",
     "requirements": "Ser admitido o preseleccionado por una maestría o doctorado francés en ciencias y tecnología o en humanidades y ciencias sociales, que presente el expediente ante Campus France. La beca dura hasta 24 meses en maestría (36 para diploma de ingeniero) y 12-36 meses en doctorado.",
@@ -4623,7 +4570,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-03",
-    "verifiedAt": "2026-12-16",
+    "verifiedAt": "2026-12-21",
     "sub": {
       "part": 0.5,
       "tipo": 1,
@@ -5261,7 +5208,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-15",
-    "verifiedAt": "2026-12-15",
+    "verifiedAt": "2026-12-21",
     "sub": {
       "part": 1,
       "tipo": 0,
@@ -6206,6 +6153,52 @@
     "scores": {
       "s": 4,
       "o": 2,
+      "e": 2.5
+    },
+    "estimated": {
+      "s": false,
+      "o": false,
+      "e": false
+    }
+  },
+  {
+    "id": "jsps-postdoc-standard-2027",
+    "title": "Beca posdoctoral JSPS (Standard) 2027 · investigación en Japón",
+    "org": "Japan Society for the Promotion of Science (JSPS)",
+    "product": "becas",
+    "state": "Abierta",
+    "deadline": "2027-04-23",
+    "dateText": "23/04/2027",
+    "dateNote": "2.ª convocatoria FY2027: la institución anfitriona envía la postulación a JSPS hasta el 23/04/2027 a las 17:00 JST. El plazo interno de la institución puede ser un mes o más antes. Resultados a inicios de agosto de 2027; llegada entre el 1/09 y el 30/11/2027. La 1.ª convocatoria cerró el 28/08/2026.",
+    "types": [
+      "Financiera"
+    ],
+    "themes": [
+      "Ciencia, tecnología e innovación"
+    ],
+    "amount": "JPY 362.000 por mes (aprox. USD 2.300-2.400) durante 12 a 24 meses, más pasaje ida y vuelta, JPY 200.000 de instalación (aprox. USD 1.300) y seguro. El anfitrión puede pedir fondos de investigación aparte.",
+    "objective": "Que posdoctorales extranjeros jóvenes investiguen 12 a 24 meses junto a un grupo anfitrión en Japón.",
+    "eligibility": "Ciudadanos de países con relaciones diplomáticas con Japón (incluye Argentina) con doctorado obtenido desde el 2/04/2021 o antes del inicio de la beca. Postula el investigador anfitrión de una institución japonesa.",
+    "requirements": "Acordar el proyecto con un anfitrión en Japón, que carga la solicitud y la carta de recomendación en el sistema electrónico de JSPS a través de su institución. No pueden postular quienes ya fueron becarios [P] o [PU].",
+    "links": [
+      "https://www.jsps.go.jp/file/storage/j-fellow/j-fellow_14/application_requirements/2027/2027_applicationguideline_e.pdf"
+    ],
+    "deadlineAt": "2027-04-23T08:00:00Z",
+    "extracted": true,
+    "addedAt": "2026-12-21",
+    "verifiedAt": "2026-12-21",
+    "sub": {
+      "part": 0.5,
+      "tipo": 1,
+      "contra": 1,
+      "ticket": 0.5,
+      "eje": 4,
+      "urg": 2
+    },
+    "subEst": [],
+    "scores": {
+      "s": 4,
+      "o": 2.5,
       "e": 2.5
     },
     "estimated": {
