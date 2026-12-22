@@ -18,7 +18,7 @@
     "requirements": "Presentar la solicitud del ejercicio 2026 por TAD. Mantener la regularidad institucional y el alta de beneficiario, contar con las rendiciones 2025 aprobadas y tener al día las demás líneas. Las bibliotecas que ya presentaron la solicitud no deben repetirla.",
     "scores": {
       "s": 2,
-      "o": 2,
+      "o": 1,
       "e": 2.5
     },
     "estimated": {
@@ -35,7 +35,7 @@
     "dateNote": "La ficha corresponde al ejercicio 2026. La CONABIP no fija un día límite para adherirse.",
     "sub": {
       "eje": 2,
-      "urg": 1,
+      "urg": 0,
       "part": 1,
       "tipo": 1,
       "contra": 1,
@@ -390,7 +390,7 @@
     "requirements": "Registro legal, gestión financiera transparente, salvaguardas, teoría de cambio y sistemas de medición y aprendizaje.",
     "scores": {
       "s": 4,
-      "o": 2,
+      "o": 1,
       "e": 2.5
     },
     "estimated": {
@@ -407,7 +407,7 @@
     "reviewNote": "No pudo corroborarse una convocatoria actual en la página indicada (sin contenido). No afirmar abierta.",
     "sub": {
       "eje": 4,
-      "urg": 1,
+      "urg": 0,
       "part": 1,
       "tipo": 1,
       "contra": 0.5,
@@ -995,7 +995,7 @@
       "contra"
     ],
     "deadlineAt": "2027-01-05T16:00:00Z",
-    "verifiedAt": "2026-12-18",
+    "verifiedAt": "2026-12-22",
     "reviewNote": "El tópico abierto hoy (centros europeos de startups y scaleups) exige hubs de Estados miembros o países asociados: actores argentinos no pueden integrarlo directamente. Conviene mirar los tópicos de la convocatoria 2027.1 (junio de 2027)."
   },
   {
@@ -1444,7 +1444,7 @@
     "requirements": "Registro e inscripción en la plataforma de Santander Open Academy. Se cursa desde una computadora: no funciona en teléfonos ni tabletas.",
     "scores": {
       "s": 2,
-      "o": 2,
+      "o": 1,
       "e": 2
     },
     "estimated": {
@@ -1461,7 +1461,7 @@
     "verifiedAt": "2026-12-21",
     "sub": {
       "eje": 2,
-      "urg": 1,
+      "urg": 0,
       "part": 1,
       "tipo": 1,
       "contra": 1,
@@ -1939,7 +1939,7 @@
     ],
     "scores": {
       "s": 4,
-      "o": 2,
+      "o": 1,
       "e": 2.0
     },
     "estimated": {
@@ -1952,7 +1952,7 @@
     "deadlineAt": "2027-01-01T06:59:00Z",
     "sub": {
       "eje": 4,
-      "urg": 1,
+      "urg": 0,
       "part": 1,
       "tipo": 1,
       "contra": 0.5,
@@ -2224,7 +2224,7 @@
     "requirements": "Inscripción y documentación conforme a las bases oficiales enlazadas.",
     "scores": {
       "s": 4,
-      "o": 2,
+      "o": 1,
       "e": 1
     },
     "estimated": {
@@ -2239,7 +2239,7 @@
     "verifiedAt": "2026-12-21",
     "sub": {
       "eje": 4,
-      "urg": 1,
+      "urg": 0,
       "part": 1,
       "tipo": 0,
       "contra": 1,
@@ -2272,7 +2272,7 @@
     ],
     "scores": {
       "s": 2,
-      "o": 2,
+      "o": 1,
       "e": 2.5
     },
     "estimated": {
@@ -2284,7 +2284,7 @@
     "verifiedAt": "2026-12-21",
     "sub": {
       "eje": 2,
-      "urg": 1,
+      "urg": 0,
       "part": 1,
       "tipo": 1,
       "contra": 1,
@@ -2976,7 +2976,7 @@
     ],
     "scores": {
       "s": 4,
-      "o": 2,
+      "o": 1,
       "e": 2.5
     },
     "estimated": {
@@ -2988,7 +2988,7 @@
     "verifiedAt": "2026-12-21",
     "sub": {
       "eje": 4,
-      "urg": 1,
+      "urg": 0,
       "part": 1,
       "tipo": 1,
       "contra": 1,
@@ -3023,7 +3023,7 @@
     ],
     "scores": {
       "s": 4,
-      "o": 2,
+      "o": 1,
       "e": 2.5
     },
     "estimated": {
@@ -3035,7 +3035,7 @@
     "verifiedAt": "2026-12-21",
     "sub": {
       "eje": 4,
-      "urg": 1,
+      "urg": 0,
       "part": 1,
       "tipo": 1,
       "contra": 1,
@@ -3071,7 +3071,7 @@
     ],
     "scores": {
       "s": 4,
-      "o": 2,
+      "o": 1,
       "e": 2.5
     },
     "estimated": {
@@ -3083,7 +3083,7 @@
     "verifiedAt": "2026-12-21",
     "sub": {
       "eje": 4,
-      "urg": 1,
+      "urg": 0,
       "part": 1,
       "tipo": 1,
       "contra": 1,
@@ -3591,7 +3591,7 @@
   {
     "extracted": false,
     "addedAt": "2026-11-30",
-    "verifiedAt": "2026-12-19",
+    "verifiedAt": "2026-12-22",
     "id": "lincoln-simposio-suelo-2027",
     "title": "Simposio Latinoamericano de Política de Suelo 2027 · Propuestas de sesiones",
     "org": "Lincoln Institute of Land Policy",
@@ -3850,7 +3850,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-03",
-    "verifiedAt": "2026-12-20",
+    "verifiedAt": "2026-12-22",
     "sub": {
       "part": 1,
       "tipo": 0.5,
@@ -3947,7 +3947,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-03",
-    "verifiedAt": "2026-12-20",
+    "verifiedAt": "2026-12-22",
     "sub": {
       "part": 1,
       "tipo": 1,
@@ -4198,12 +4198,12 @@
       "contra": 1,
       "ticket": 1,
       "eje": 4,
-      "urg": 1
+      "urg": 0
     },
     "subEst": [],
     "scores": {
       "s": 4,
-      "o": 2,
+      "o": 1,
       "e": 3
     },
     "estimated": {
@@ -4388,12 +4388,12 @@
       "contra": 1,
       "ticket": 1,
       "eje": 4,
-      "urg": 1
+      "urg": 0
     },
     "subEst": [],
     "scores": {
       "s": 4,
-      "o": 1.5,
+      "o": 0.5,
       "e": 3
     },
     "estimated": {
@@ -4617,7 +4617,7 @@
       "https://www.ned.org/ned-opens-applications-for-2027-2028-democracy-fellowships/"
     ],
     "extracted": true,
-    "verifiedAt": "2026-12-17",
+    "verifiedAt": "2026-12-22",
     "addedAt": "2026-12-04",
     "sub": {
       "eje": 2,
@@ -5014,7 +5014,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-09",
-    "verifiedAt": "2026-12-16",
+    "verifiedAt": "2026-12-22",
     "sub": {
       "part": 0.5,
       "tipo": 0,
@@ -5757,12 +5757,12 @@
       "tipo": 1,
       "contra": 1,
       "ticket": 0.5,
-      "urg": 1
+      "urg": 0
     },
     "subEst": [],
     "scores": {
       "s": 4,
-      "o": 2,
+      "o": 1,
       "e": 2.5
     },
     "estimated": {
@@ -5807,12 +5807,12 @@
       "tipo": 1,
       "contra": 1,
       "ticket": 0.5,
-      "urg": 1
+      "urg": 0
     },
     "subEst": [],
     "scores": {
       "s": 4,
-      "o": 2,
+      "o": 1,
       "e": 2.5
     },
     "estimated": {
@@ -5893,7 +5893,7 @@
     "reviewNote": "La página oficial no lista países elegibles; Argentina no figura excluida.",
     "extracted": true,
     "addedAt": "2026-12-18",
-    "verifiedAt": "2026-12-18",
+    "verifiedAt": "2026-12-22",
     "sub": {
       "eje": 2,
       "part": 0.5,
@@ -6200,6 +6200,56 @@
       "s": 4,
       "o": 2.5,
       "e": 2.5
+    },
+    "estimated": {
+      "s": false,
+      "o": false,
+      "e": false
+    }
+  },
+  {
+    "id": "microsoft-imagine-cup-2027",
+    "title": "Imagine Cup 2027 · Competencia global de startups con IA",
+    "org": "Microsoft (Microsoft for Startups)",
+    "product": "premios",
+    "state": "Abierta",
+    "deadline": "2027-02-28",
+    "dateText": "28/02/2027",
+    "dateNote": "Las postulaciones se revisan de forma continua del 02/11/2026 al 28/02/2027 (23:59 CST, equivalente a 02:59 del 01/03 en Argentina). Luego vienen la evaluación de expertos (1 al 12/03/2027), las entrevistas (16 al 31/03), el juzgamiento final (abril) y el campeonato mundial (mayo-junio de 2027, fechas a confirmar).",
+    "types": [
+      "Mixta"
+    ],
+    "themes": [
+      "Ciencia, tecnología e innovación",
+      "Emprendedurismo"
+    ],
+    "amount": "Campeón: USD 250.000 en efectivo y USD 1.000.000 en créditos. 2.º puesto: USD 50.000 y USD 350.000 en créditos. 3.º puesto: USD 25.000 y USD 350.000 en créditos. Mejor startup estudiantil: USD 25.000 y USD 250.000 en créditos. Además, mentoría de ejecutivos de Microsoft y hasta USD 5.000 en créditos de Azure para quienes participan.",
+    "objective": "Premiar a startups tempranas que construyen soluciones basadas en la nube y la IA de Microsoft.",
+    "eligibility": "Personas de 18 años o más que integren startups constituidas legalmente a partir del 02/11/2024 y que no hayan levantado una Serie C o posterior. No hace falta ser estudiante, aunque existe una categoría estudiantil. Argentina es elegible porque no figura entre los países sancionados.",
+    "requirements": "Registrar el equipo (hasta 4 miembros) y postular por la plataforma Award Force. Quienes ya ganaron una edición anterior no pueden participar.",
+    "links": [
+      "https://imaginecup.microsoft.com/",
+      "https://imaginecup.microsoft.com/Support/faq",
+      "https://imaginecup.microsoft.com/en-us/category/34",
+      "https://www.microsoft.com/en-us/startups/imaginecup2027"
+    ],
+    "deadlineAt": "2027-03-01T05:59:00Z",
+    "extracted": true,
+    "addedAt": "2026-12-22",
+    "verifiedAt": "2026-12-22",
+    "sub": {
+      "part": 1,
+      "tipo": 1,
+      "contra": 1,
+      "ticket": 1,
+      "eje": 4,
+      "urg": 2
+    },
+    "subEst": [],
+    "scores": {
+      "s": 4,
+      "o": 3,
+      "e": 3
     },
     "estimated": {
       "s": false,
