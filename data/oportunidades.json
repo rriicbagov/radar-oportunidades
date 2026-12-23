@@ -2436,54 +2436,6 @@
     "dateNote": "La página oficial indica que la Etapa 1 va del 26/10/2026 al 30/12/2026, aunque el PDF de bases todavía menciona el 21/12/2026; conviene postular antes del 21/12 por las dudas. La Etapa 2 corre del 01/02 al 31/03/2027 y los montos 2027 se publican desde el 01/02/2027."
   },
   {
-    "id": "cfh-conservacion-alimentos-salud-dic-2026",
-    "title": "Apoyo a proyectos de conservación, alimentación y salud",
-    "org": "The Conservation, Food & Health Foundation",
-    "state": "Abierta",
-    "product": "cooperacion",
-    "deadline": "2026-12-22",
-    "dateText": "22/12/2026",
-    "types": [
-      "Financiera"
-    ],
-    "themes": [
-      "Ambiente y Economía Circular",
-      "Salud",
-      "Desarrollo sostenible"
-    ],
-    "amount": "La mayoría de las subvenciones se ubica entre USD 25.000 y 50.000 anuales.",
-    "objective": "Apoyar pilotos e investigación aplicada que mejoren la conservación, los sistemas alimentarios o la salud pública.",
-    "eligibility": "Pueden postular organizaciones locales sin fines de lucro y entidades académicas que trabajen en América Latina. Gobiernos y entidades religiosas pueden participar como socios.",
-    "requirements": "Presentar una sola nota conceptual por ciclo en el portal. La propuesta completa es por invitación.",
-    "links": [
-      "https://cfhfoundation.grantsmanagement08.com/?page_id=6",
-      "https://cfhfoundation.grantsmanagement08.com/"
-    ],
-    "scores": {
-      "s": 2,
-      "o": 1,
-      "e": 2.0
-    },
-    "estimated": {
-      "s": false,
-      "o": false,
-      "e": true
-    },
-    "extracted": true,
-    "verifiedAt": "2026-12-21",
-    "sub": {
-      "eje": 2,
-      "urg": 0,
-      "part": 1,
-      "tipo": 1,
-      "contra": 0.5,
-      "ticket": 0.5
-    },
-    "subEst": [
-      "contra"
-    ]
-  },
-  {
     "id": "founders-pledge-educacion-empleo",
     "title": "Expresiones de interés en educación y formación para el empleo",
     "org": "Founders Pledge",
@@ -3093,7 +3045,7 @@
   },
   {
     "extracted": true,
-    "verifiedAt": "2026-12-16",
+    "verifiedAt": "2026-12-23",
     "addedAt": "2026-11-25",
     "id": "alemania-microproyectos-2027",
     "title": "Microproyectos 2027 · Fondo anual de la Embajada de Alemania",
@@ -3191,7 +3143,7 @@
   },
   {
     "extracted": true,
-    "verifiedAt": "2026-12-16",
+    "verifiedAt": "2026-12-23",
     "addedAt": "2026-11-25",
     "id": "tinker-institucional-2027",
     "title": "Subvenciones Institucionales 2027 · Gobernanza democrática y educación",
@@ -3391,7 +3343,7 @@
   },
   {
     "extracted": true,
-    "verifiedAt": "2026-12-16",
+    "verifiedAt": "2026-12-23",
     "addedAt": "2026-11-26",
     "estimated": {
       "s": false,
@@ -4094,7 +4046,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-03",
-    "verifiedAt": "2026-12-16",
+    "verifiedAt": "2026-12-23",
     "sub": {
       "part": 1,
       "tipo": 1,
@@ -4287,7 +4239,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-03",
-    "verifiedAt": "2026-12-16",
+    "verifiedAt": "2026-12-23",
     "sub": {
       "part": 1,
       "tipo": 1,
@@ -4335,7 +4287,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-03",
-    "verifiedAt": "2026-12-16",
+    "verifiedAt": "2026-12-23",
     "sub": {
       "part": 1,
       "tipo": 1,
@@ -4429,7 +4381,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-03",
-    "verifiedAt": "2026-12-16",
+    "verifiedAt": "2026-12-23",
     "sub": {
       "part": 0.5,
       "tipo": 0.5,
@@ -4475,7 +4427,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-03",
-    "verifiedAt": "2026-12-16",
+    "verifiedAt": "2026-12-23",
     "sub": {
       "part": 1,
       "tipo": 1,
@@ -4964,7 +4916,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-09",
-    "verifiedAt": "2026-12-16",
+    "verifiedAt": "2026-12-23",
     "sub": {
       "part": 1,
       "tipo": 1,
@@ -6250,6 +6202,55 @@
       "s": 4,
       "o": 3,
       "e": 3
+    },
+    "estimated": {
+      "s": false,
+      "o": false,
+      "e": false
+    }
+  },
+  {
+    "id": "unesco-premio-ecm-2027",
+    "title": "Premio UNESCO de Educación para la Ciudadanía Mundial 2027 · reconocimiento a iniciativas educativas por la paz y la inclusión",
+    "org": "UNESCO",
+    "product": "premios",
+    "state": "Abierta",
+    "deadline": "2027-03-23",
+    "dateText": "23/03/2027",
+    "dateNote": "El 23/03/2027 es la fecha en que las nominaciones deben llegar a la Secretaría de UNESCO; la página no indica hora. Los postulantes tienen que enviar su candidatura a la entidad nominadora (Comisión Nacional o ONG socia) alrededor de un mes antes, es decir, hacia el 23/02/2027.",
+    "types": [
+      "Financiera"
+    ],
+    "themes": [
+      "Educación",
+      "Desarrollo sostenible"
+    ],
+    "amount": "USD 50.000 por ganador; hay dos ganadores, uno por categoría (organización liderada por jóvenes y categoría general)",
+    "objective": "Premiar iniciativas que lleven a la práctica la educación para la ciudadanía mundial y muestren impacto comprobable.",
+    "eligibility": "En la categoría general pueden participar personas, instituciones, ONG y otras entidades. La otra categoría es para organizaciones dirigidas por jóvenes de 18 a 30 años. Desde Argentina, la candidatura la presenta la Comisión Nacional ante UNESCO o una ONG en asociación oficial con UNESCO; cada nominador puede proponer hasta tres candidaturas.",
+    "requirements": "La iniciativa debe tener al menos un año de implementación con evidencia concreta. No puede estar afiliada a UNESCO ni recibir apoyo financiero o técnico de ella, y no puede haber ganado el premio antes. El formulario se carga en la plataforma de UNESCO y debe explicar en qué se usaría el dinero del premio.",
+    "links": [
+      "https://www.unesco.org/en/prizes/global-citizenship-education",
+      "https://www.unesco.org/sites/default/files/medias/fichiers/2026/12/gced-prize-faq-en.pdf",
+      "https://www.unesco.org/sites/default/files/medias/fichiers/2026/12/gced-prize-application-form-info_0.pdf",
+      "https://unesdoc.unesco.org/ark:/48223/pf0000391145"
+    ],
+    "extracted": true,
+    "addedAt": "2026-12-23",
+    "verifiedAt": "2026-12-23",
+    "sub": {
+      "part": 0.5,
+      "tipo": 1,
+      "contra": 1,
+      "ticket": 0.5,
+      "eje": 2,
+      "urg": 2
+    },
+    "subEst": [],
+    "scores": {
+      "s": 2,
+      "o": 2.5,
+      "e": 2.5
     },
     "estimated": {
       "s": false,
