@@ -132,7 +132,7 @@
       "ticket": 0.5
     },
     "subEst": [],
-    "verifiedAt": "2026-12-17"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "fna-refacciones",
@@ -463,7 +463,7 @@
     "subEst": [
       "contra"
     ],
-    "verifiedAt": "2026-12-17"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "global-children",
@@ -705,7 +705,7 @@
     "subEst": [
       "contra"
     ],
-    "verifiedAt": "2026-12-17",
+    "verifiedAt": "2026-12-24",
     "deadlineAt": "2027-02-17T16:00:00Z"
   },
   {
@@ -753,7 +753,7 @@
     "subEst": [
       "contra"
     ],
-    "verifiedAt": "2026-12-17",
+    "verifiedAt": "2026-12-24",
     "deadlineAt": "2027-05-04T15:00:00Z"
   },
   {
@@ -800,7 +800,7 @@
     "subEst": [
       "contra"
     ],
-    "verifiedAt": "2026-12-17",
+    "verifiedAt": "2026-12-24",
     "deadlineAt": "2027-11-04T16:00:00Z"
   },
   {
@@ -848,7 +848,7 @@
     "subEst": [
       "contra"
     ],
-    "verifiedAt": "2026-12-17",
+    "verifiedAt": "2026-12-24",
     "deadlineAt": "2027-02-02T16:00:00Z"
   },
   {
@@ -896,7 +896,7 @@
     "subEst": [
       "contra"
     ],
-    "verifiedAt": "2026-12-17",
+    "verifiedAt": "2026-12-24",
     "deadlineAt": "2027-03-04T16:00:00Z"
   },
   {
@@ -945,7 +945,7 @@
     "subEst": [
       "contra"
     ],
-    "verifiedAt": "2026-12-17",
+    "verifiedAt": "2026-12-24",
     "deadlineAt": "2027-04-08T15:00:00Z"
   },
   {
@@ -1003,8 +1003,8 @@
     "title": "Horizonte Europa 2026–2027 · WIDERA",
     "org": "Comisión Europea",
     "state": "Abierta",
-    "deadline": null,
-    "dateText": "No especificado",
+    "deadline": "2027-03-04",
+    "dateText": "04/03/2027",
     "dateNote": "El programa contiene múltiples tópicos con cierres diferenciados. Próximo cierre conocido: Excellence Hubs (HORIZON-WIDERA-2027-04), 04/03/2027. Además, la convocatoria HORIZON-WIDERA-2027-05 (fortalecimiento del sistema europeo de I+D) abrió el 08/12/2026 y cierra el 11/03/2027.",
     "types": [
       "Financiera"
@@ -1043,7 +1043,8 @@
     "subEst": [
       "contra"
     ],
-    "verifiedAt": "2026-12-17"
+    "verifiedAt": "2026-12-24",
+    "deadlineAt": "2027-03-04T16:00:00Z"
   },
   {
     "id": "gcf-sap",
@@ -1090,7 +1091,7 @@
     "subEst": [
       "contra"
     ],
-    "verifiedAt": "2026-12-17"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "eureka-network",
@@ -1185,7 +1186,7 @@
       "ticket": 1
     },
     "subEst": [],
-    "verifiedAt": "2026-12-17"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "drk",
@@ -1422,7 +1423,7 @@
     "subEst": [
       "tipo"
     ],
-    "verifiedAt": "2026-12-17"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "santander",
@@ -1719,7 +1720,7 @@
       "ticket": 0.5
     },
     "subEst": [],
-    "verifiedAt": "2026-12-17"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "learning-for-nature-genero-biodiversidad",
@@ -1766,7 +1767,7 @@
       "ticket": 0.5
     },
     "subEst": [],
-    "verifiedAt": "2026-12-17"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "euraxess-researchers-motion",
@@ -1815,7 +1816,7 @@
       "contra",
       "ticket"
     ],
-    "verifiedAt": "2026-12-17"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "fid-proyectos-innovacion-desarrollo",
@@ -1998,7 +1999,7 @@
       "e": true
     },
     "extracted": true,
-    "verifiedAt": "2026-12-17",
+    "verifiedAt": "2026-12-24",
     "sub": {
       "eje": 4,
       "urg": 2,
@@ -4615,7 +4616,7 @@
       "https://www.leekuanyewworldcityprize.gov.sg/faq/"
     ],
     "extracted": true,
-    "verifiedAt": "2026-12-17",
+    "verifiedAt": "2026-12-24",
     "addedAt": "2026-12-04",
     "sub": {
       "eje": 2,
@@ -4666,7 +4667,7 @@
     ],
     "product": "premios",
     "extracted": false,
-    "verifiedAt": "2026-12-17",
+    "verifiedAt": "2026-12-24",
     "addedAt": "2026-12-04",
     "sub": {
       "eje": 2,
@@ -6251,6 +6252,102 @@
       "s": 2,
       "o": 2.5,
       "e": 2.5
+    },
+    "estimated": {
+      "s": false,
+      "o": false,
+      "e": false
+    }
+  },
+  {
+    "id": "auip-magallanes-2027",
+    "title": "Programa Magallanes de Movilidad AUIP 2027 · Pasajes para estancias académicas de posgrado en Iberoamérica",
+    "org": "Asociación Universitaria Iberoamericana de Postgrado (AUIP)",
+    "product": "becas",
+    "state": "Abierta",
+    "deadline": "2027-04-19",
+    "dateText": "19/04/2027",
+    "dateNote": "Segundo plazo, para viajes que empiecen entre el 01/07/2027 y el 30/11/2027: cierra el 19/04/2027 a las 23:59, hora de Madrid (UTC+2). El primer plazo, para viajes de febrero a junio de 2027, cerró el 09/11/2026.",
+    "types": [
+      "Financiera"
+    ],
+    "themes": [
+      "Educación",
+      "Ciencia, tecnología e innovación"
+    ],
+    "amount": "Hasta EUR 1.300 (unos USD 1.500) para el pasaje internacional entre dos países iberoamericanos, emitido por la agencia de viajes de la AUIP. Para tramos entre España y Portugal, hasta EUR 700.",
+    "objective": "Pagar el pasaje internacional de estancias cortas de docencia, investigación o gestión de posgrado entre universidades de la AUIP.",
+    "eligibility": "Docentes, investigadores, gestores de posgrado e internacionalización y estudiantes de posgrado de universidades asociadas a la AUIP con la cuota al día. La de origen y la de destino deben ser miembros y estar en países distintos. En Córdoba: UNC, UNRC y UBP.",
+    "requirements": "La estancia debe durar entre 20 días y 3 meses, con un plan de trabajo acordado con la institución de destino. Hay que presentar aval del rector de la universidad de origen, carta de aceptación de la de destino, declaración jurada y CV. La solicitud se carga en línea en solicitudes.auip.org y no hay instancia para subsanar errores.",
+    "links": [
+      "https://auip.org/es/becasauip",
+      "https://auip.org/images/stories/DATOS/PDF/2027/Becas_AUIP/bases_movilidad_magallanes_2027.pdf",
+      "https://www.argentina.gob.ar/node/320332"
+    ],
+    "deadlineAt": "2027-04-19T21:59:00Z",
+    "extracted": true,
+    "addedAt": "2026-12-24",
+    "verifiedAt": "2026-12-24",
+    "sub": {
+      "part": 0.5,
+      "tipo": 0.5,
+      "contra": 1,
+      "ticket": 0.5,
+      "eje": 4,
+      "urg": 2
+    },
+    "subEst": [],
+    "scores": {
+      "s": 4,
+      "o": 2.5,
+      "e": 2.0
+    },
+    "estimated": {
+      "s": false,
+      "o": false,
+      "e": false
+    }
+  },
+  {
+    "id": "tyler-prize-2028",
+    "title": "Premio Tyler 2028 · Reconocimiento internacional a logros ambientales de impacto global",
+    "org": "Tyler Prize for Environmental Achievement (administrado por la University of Southern California)",
+    "product": "premios",
+    "state": "Próxima apertura",
+    "deadline": null,
+    "dateText": "Apertura: febrero de 2027",
+    "dateNote": "El formulario de nominación para la edición 2028 se habilita en febrero de 2027, sin día exacto ni cierre publicados. En el ciclo anterior el cierre fue a mediados de mayo, dato sin confirmar para 2028.",
+    "types": [
+      "Financiera"
+    ],
+    "themes": [
+      "Ambiente y Economía Circular",
+      "Ciencia, tecnología e innovación"
+    ],
+    "amount": "USD 250.000 más una medalla",
+    "objective": "Distinguir a personas o instituciones cuyo trabajo ambiental tuvo impacto a escala global.",
+    "eligibility": "Personas e instituciones de cualquier país, incluida Argentina, propuestas por terceros. No aplica a grupos con alcance solo local o regional, a organizadores de conferencias, a campañas de concientización ni a candidatos fallecidos.",
+    "requirements": "La nominación la presenta un tercero (no se admite autopostulación), en inglés, y cada nominador puede enviar una sola.",
+    "links": [
+      "https://www.tylerprize.org/nominate",
+      "https://www.tylerprize.org"
+    ],
+    "extracted": true,
+    "addedAt": "2026-12-24",
+    "verifiedAt": "2026-12-24",
+    "sub": {
+      "part": 0.5,
+      "tipo": 1,
+      "contra": 1,
+      "ticket": 1,
+      "eje": 4,
+      "urg": 2
+    },
+    "subEst": [],
+    "scores": {
+      "s": 4,
+      "o": 2.5,
+      "e": 3
     },
     "estimated": {
       "s": false,
