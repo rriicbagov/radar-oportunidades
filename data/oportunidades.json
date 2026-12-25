@@ -2327,7 +2327,7 @@
       "e": true
     },
     "extracted": true,
-    "verifiedAt": "2026-12-18",
+    "verifiedAt": "2026-12-25",
     "deadlineAt": "2027-01-12T10:59:00Z",
     "sub": {
       "eje": 2,
@@ -2565,7 +2565,7 @@
       "e": false
     },
     "extracted": true,
-    "verifiedAt": "2026-12-18",
+    "verifiedAt": "2026-12-25",
     "sub": {
       "eje": 2,
       "urg": 1,
@@ -2611,7 +2611,7 @@
       "e": false
     },
     "extracted": true,
-    "verifiedAt": "2026-12-18",
+    "verifiedAt": "2026-12-25",
     "sub": {
       "eje": 2,
       "urg": 1,
@@ -2657,7 +2657,7 @@
       "e": true
     },
     "extracted": true,
-    "verifiedAt": "2026-12-18",
+    "verifiedAt": "2026-12-25",
     "sub": {
       "eje": 4,
       "urg": 2,
@@ -2752,7 +2752,7 @@
       "e": false
     },
     "extracted": true,
-    "verifiedAt": "2026-12-18",
+    "verifiedAt": "2026-12-25",
     "dateNote": "Inscripción hasta el 10/01/2027. Los equipos registrados pueden entregar la propuesta hasta el 31/01/2027.",
     "sub": {
       "eje": 2,
@@ -2798,7 +2798,7 @@
       "e": false
     },
     "extracted": true,
-    "verifiedAt": "2026-12-18",
+    "verifiedAt": "2026-12-25",
     "sub": {
       "eje": 4,
       "urg": 1,
@@ -2842,7 +2842,7 @@
       "e": false
     },
     "extracted": true,
-    "verifiedAt": "2026-12-18",
+    "verifiedAt": "2026-12-25",
     "dateNote": "Cierra el 1 de febrero a las 23:59 UTC−12, el 2 de febrero a las 08:59 en Córdoba.",
     "deadlineAt": "2027-02-02T11:59:00Z",
     "sub": {
@@ -3471,7 +3471,7 @@
       "https://initiatives.weforum.org/technology-pioneers/criteria"
     ],
     "extracted": true,
-    "verifiedAt": "2026-12-18",
+    "verifiedAt": "2026-12-25",
     "addedAt": "2026-11-29",
     "sub": {
       "eje": 4,
@@ -3529,7 +3529,7 @@
       "e": false
     },
     "extracted": true,
-    "verifiedAt": "2026-12-18",
+    "verifiedAt": "2026-12-25",
     "addedAt": "2026-11-29",
     "sub": {
       "eje": 2,
@@ -4671,7 +4671,7 @@
     "addedAt": "2026-12-04",
     "sub": {
       "eje": 2,
-      "urg": 2,
+      "urg": 1,
       "part": 1,
       "tipo": 0.5,
       "contra": 1,
@@ -4683,7 +4683,7 @@
     ],
     "scores": {
       "s": 2,
-      "o": 3,
+      "o": 2,
       "e": 2.0
     },
     "estimated": {
@@ -4718,7 +4718,7 @@
     ],
     "product": "premios",
     "extracted": false,
-    "verifiedAt": "2026-12-18",
+    "verifiedAt": "2026-12-25",
     "addedAt": "2026-12-04",
     "sub": {
       "eje": 2,
@@ -4771,7 +4771,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-05",
-    "verifiedAt": "2026-12-18",
+    "verifiedAt": "2026-12-25",
     "sub": {
       "part": 0,
       "tipo": 1,
@@ -4822,7 +4822,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-05",
-    "verifiedAt": "2026-12-18",
+    "verifiedAt": "2026-12-25",
     "sub": {
       "part": 1,
       "tipo": 1,
@@ -5261,7 +5261,7 @@
     "deadlineAt": "2027-03-30T02:59:00Z",
     "extracted": true,
     "addedAt": "2026-12-18",
-    "verifiedAt": "2026-12-18",
+    "verifiedAt": "2026-12-25",
     "sub": {
       "part": 1,
       "tipo": 1,
@@ -5310,7 +5310,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-18",
-    "verifiedAt": "2026-12-18",
+    "verifiedAt": "2026-12-25",
     "sub": {
       "part": 1,
       "tipo": 0,
@@ -5324,349 +5324,6 @@
       "s": 2,
       "o": 3,
       "e": 1
-    },
-    "estimated": {
-      "s": false,
-      "o": false,
-      "e": false
-    }
-  },
-  {
-    "id": "itec-edtech-sur-global-2027",
-    "title": "ITEC · Ed-Tech Connect: tecnología educativa para el Sur Global · febrero 2027",
-    "org": "Gobierno de la India (ITEC) · Centro Interuniversitario de Formación Docente",
-    "product": "becas",
-    "state": "Abierta",
-    "deadline": "2026-12-24",
-    "dateText": "24/12/2026",
-    "dateNote": "El curso se dicta en la India del 08/02 al 14/02/2027. El boletín de becas de la Provincia de Buenos Aires fija el 28/12/2026 como cierre para sus postulantes. Desde Córdoba se postula por el punto focal provincial o directo ante la DNCIN, y el instructivo ITEC 2026 pide que el legajo llegue a más tardar 45 días antes del inicio (25/12, feriado), así que conviene enviarlo hasta el 24/12/2026. Confirmar el plazo en becasinternacionales@mrecic.gov.ar.",
-    "types": [
-      "Mixta"
-    ],
-    "themes": [
-      "Educación",
-      "Ciencia, tecnología e innovación"
-    ],
-    "amount": "Curso, pasaje Ezeiza–India ida y vuelta, traslados internos, alojamiento, comidas, estipendio para gastos y atención médica de urgencia en hospitales públicos indios (se recomienda sumar un seguro de viaje).",
-    "objective": "Capacitar en el uso de tecnologías educativas en la educación superior: marcos pedagógicos, clases digitales con herramientas abiertas, inclusión y accesibilidad, evaluación con herramientas digitales y liderazgo en la era digital.",
-    "eligibility": "Profesionales argentinos de 25 a 45 años (salvo que el curso fije otra edad), con experiencia laboral en el tema, inglés práctico y aptitud médica. Dirigido a docentes, autoridades académicas y coordinadores TIC de instituciones de educación superior.",
-    "requirements": "Enviar en un solo PDF a becasinternacionales@mrecic.gov.ar y becasbilaterales@mrecic.gov.ar (o por el punto focal provincial): nota de solicitud DNCIN 2026; aval de la institución donde trabaja (o dos cartas de autoridades académicas); formulario ITEC en línea, en inglés, impreso y con el informe médico firmado; pasaporte vigente hasta 6 meses después del curso; títulos; certificado de inglés; CV en inglés y certificado de vacuna contra la fiebre amarilla. No se puede postular a dos cursos a la vez.",
-    "links": [
-      "https://www.argentina.gob.ar/educacion/campusargentinaglobal/becas-extranjero/itec-india",
-      "https://www.cancilleria.gob.ar/userfiles/ut/instructivo_itec_-_2026.pdf",
-      "https://www.itecgoi.in/applicant-country?salt3=OaAZLGUkKfh+M6Qub164dO9PWQFMql/NOcDGwU7dwXg=&salt=c6lWeeWUa6ig4OxRkVShlA==&salt2=rJUjI/WhZ/x2umxO2e1Yuw=="
-    ],
-    "reviewNote": "Datos del curso tomados del boletín provincial del 17/12/2026; el portal ITEC no pudo abrirse para confirmarlos. El plazo sale del instructivo ITEC 2026 de Cancillería.",
-    "extracted": true,
-    "addedAt": "2026-12-18",
-    "verifiedAt": "2026-12-18",
-    "sub": {
-      "eje": 4,
-      "part": 1,
-      "tipo": 1,
-      "contra": 1,
-      "ticket": 0.5,
-      "urg": 0
-    },
-    "subEst": [],
-    "scores": {
-      "s": 4,
-      "o": 1,
-      "e": 2.5
-    },
-    "estimated": {
-      "s": false,
-      "o": false,
-      "e": false
-    }
-  },
-  {
-    "id": "itec-gobernanza-digital-ia-2027",
-    "title": "ITEC · Gobernanza digital, big data y automatización con IA · febrero 2027",
-    "org": "Gobierno de la India (ITEC) · Instituto Nacional de Gestión Financiera Arun Jaitley",
-    "product": "becas",
-    "state": "Abierta",
-    "deadline": "2026-12-24",
-    "dateText": "24/12/2026",
-    "dateNote": "El curso se dicta en la India del 08/02 al 19/02/2027. El boletín de becas de la Provincia de Buenos Aires fija el 28/12/2026 como cierre para sus postulantes. Desde Córdoba se postula por el punto focal provincial o directo ante la DNCIN, y el instructivo ITEC 2026 pide que el legajo llegue a más tardar 45 días antes del inicio (25/12, feriado), así que conviene enviarlo hasta el 24/12/2026. Confirmar el plazo en becasinternacionales@mrecic.gov.ar.",
-    "types": [
-      "Mixta"
-    ],
-    "themes": [
-      "Ciencia, tecnología e innovación",
-      "Cooperación internacional"
-    ],
-    "amount": "Curso, pasaje Ezeiza–India ida y vuelta, traslados internos, alojamiento, comidas, estipendio para gastos y atención médica de urgencia en hospitales públicos indios (se recomienda sumar un seguro de viaje).",
-    "objective": "Formar en gobernanza digital, uso de grandes volúmenes de datos y automatización de procesos públicos con inteligencia artificial.",
-    "eligibility": "Profesionales argentinos de 25 a 45 años (salvo que el curso fije otra edad), con experiencia laboral en el tema, inglés práctico y aptitud médica. Dirigido a profesionales vinculados con la temática, en especial de la gestión pública.",
-    "requirements": "Enviar en un solo PDF a becasinternacionales@mrecic.gov.ar y becasbilaterales@mrecic.gov.ar (o por el punto focal provincial): nota de solicitud DNCIN 2026; aval de la institución donde trabaja (o dos cartas de autoridades académicas); formulario ITEC en línea, en inglés, impreso y con el informe médico firmado; pasaporte vigente hasta 6 meses después del curso; títulos; certificado de inglés; CV en inglés y certificado de vacuna contra la fiebre amarilla. No se puede postular a dos cursos a la vez.",
-    "links": [
-      "https://www.argentina.gob.ar/educacion/campusargentinaglobal/becas-extranjero/itec-india",
-      "https://www.cancilleria.gob.ar/userfiles/ut/instructivo_itec_-_2026.pdf",
-      "https://www.itecgoi.in/applicant-country?salt3=kbQG0tlrCCRhiQ2aUo6gEkrjnItyq2E7QoOeCvWDcWI=&salt=VrsxXubJqn3zKoZaPKMomg==&salt2=rZgGG0OpxcJ7hjE2ubZcRg=="
-    ],
-    "reviewNote": "Datos del curso tomados del boletín provincial del 17/12/2026; el portal ITEC no pudo abrirse para confirmarlos. El plazo sale del instructivo ITEC 2026 de Cancillería.",
-    "extracted": true,
-    "addedAt": "2026-12-18",
-    "verifiedAt": "2026-12-18",
-    "sub": {
-      "eje": 4,
-      "part": 1,
-      "tipo": 1,
-      "contra": 1,
-      "ticket": 0.5,
-      "urg": 0
-    },
-    "subEst": [],
-    "scores": {
-      "s": 4,
-      "o": 1,
-      "e": 2.5
-    },
-    "estimated": {
-      "s": false,
-      "o": false,
-      "e": false
-    }
-  },
-  {
-    "id": "itec-liderazgo-salud-2027",
-    "title": "ITEC · Liderazgo transformacional para fortalecer el sistema de salud · febrero 2027",
-    "org": "Gobierno de la India (ITEC) · Universidad IIHMR, Jaipur",
-    "product": "becas",
-    "state": "Abierta",
-    "deadline": "2026-12-24",
-    "dateText": "24/12/2026",
-    "dateNote": "El curso se dicta en la India del 08/02 al 19/02/2027. El boletín de becas de la Provincia de Buenos Aires fija el 28/12/2026 como cierre para sus postulantes. Desde Córdoba se postula por el punto focal provincial o directo ante la DNCIN, y el instructivo ITEC 2026 pide que el legajo llegue a más tardar 45 días antes del inicio (25/12, feriado), así que conviene enviarlo hasta el 24/12/2026. Confirmar el plazo en becasinternacionales@mrecic.gov.ar.",
-    "types": [
-      "Mixta"
-    ],
-    "themes": [
-      "Salud"
-    ],
-    "amount": "Curso, pasaje Ezeiza–India ida y vuelta, traslados internos, alojamiento, comidas, estipendio para gastos y atención médica de urgencia en hospitales públicos indios (se recomienda sumar un seguro de viaje).",
-    "objective": "Desarrollar capacidades de liderazgo y gestión para fortalecer los sistemas de salud.",
-    "eligibility": "Profesionales argentinos de 25 a 45 años (salvo que el curso fije otra edad), con experiencia laboral en el tema, inglés práctico y aptitud médica. Dirigido a profesionales vinculados con la gestión sanitaria.",
-    "requirements": "Enviar en un solo PDF a becasinternacionales@mrecic.gov.ar y becasbilaterales@mrecic.gov.ar (o por el punto focal provincial): nota de solicitud DNCIN 2026; aval de la institución donde trabaja (o dos cartas de autoridades académicas); formulario ITEC en línea, en inglés, impreso y con el informe médico firmado; pasaporte vigente hasta 6 meses después del curso; títulos; certificado de inglés; CV en inglés y certificado de vacuna contra la fiebre amarilla. No se puede postular a dos cursos a la vez.",
-    "links": [
-      "https://www.argentina.gob.ar/educacion/campusargentinaglobal/becas-extranjero/itec-india",
-      "https://www.cancilleria.gob.ar/userfiles/ut/instructivo_itec_-_2026.pdf",
-      "https://www.itecgoi.in/applicant-country?salt3=xgPiM4AS5A/5+lk6HDFDNjWrdjip3fD1D4SJlj2VAqo=&salt=6emhbszfL7WrBH4nP6wloQ==&salt2=eimTnMRL24gcKc5nErS8hg=="
-    ],
-    "reviewNote": "Datos del curso tomados del boletín provincial del 17/12/2026; el portal ITEC no pudo abrirse para confirmarlos. El plazo sale del instructivo ITEC 2026 de Cancillería.",
-    "extracted": true,
-    "addedAt": "2026-12-18",
-    "verifiedAt": "2026-12-18",
-    "sub": {
-      "eje": 2,
-      "part": 1,
-      "tipo": 1,
-      "contra": 1,
-      "ticket": 0.5,
-      "urg": 0
-    },
-    "subEst": [],
-    "scores": {
-      "s": 2,
-      "o": 1,
-      "e": 2.5
-    },
-    "estimated": {
-      "s": false,
-      "o": false,
-      "e": false
-    }
-  },
-  {
-    "id": "itec-agrostartups-2027",
-    "title": "ITEC · Startups agrícolas para mejorar la cadena de valor agropecuaria · febrero 2027",
-    "org": "Gobierno de la India (ITEC) · Instituto Nacional de Gestión de Extensión Agrícola (MANAGE)",
-    "product": "becas",
-    "state": "Abierta",
-    "deadline": "2026-12-24",
-    "dateText": "24/12/2026",
-    "dateNote": "El curso se dicta en la India del 10/02 al 23/02/2027. El boletín de becas de la Provincia de Buenos Aires fija el 28/12/2026 como cierre para sus postulantes. Desde Córdoba se postula por el punto focal provincial o directo ante la DNCIN, y el instructivo ITEC 2026 pide que el legajo llegue a más tardar 45 días antes del inicio (27/12, domingo, con feriado el 25/12), así que conviene enviarlo hasta el 24/12/2026. Confirmar el plazo en becasinternacionales@mrecic.gov.ar.",
-    "types": [
-      "Mixta"
-    ],
-    "themes": [
-      "Desarrollo productivo",
-      "Emprendedurismo",
-      "Ciencia, tecnología e innovación"
-    ],
-    "amount": "Curso, pasaje Ezeiza–India ida y vuelta, traslados internos, alojamiento, comidas, estipendio para gastos y atención médica de urgencia en hospitales públicos indios (se recomienda sumar un seguro de viaje).",
-    "objective": "Conocer el ecosistema de startups agrícolas de la India y sus tecnologías, analizar brechas de adopción en el país de origen y elaborar ideas de startups y un plan de implementación para la cadena agrícola local.",
-    "eligibility": "Profesionales argentinos de 25 a 45 años (salvo que el curso fije otra edad), con experiencia laboral en el tema, inglés práctico y aptitud médica. Requiere experiencia directa en agronegocios o agricultura (sector público, privado o sociedad civil).",
-    "requirements": "Enviar en un solo PDF a becasinternacionales@mrecic.gov.ar y becasbilaterales@mrecic.gov.ar (o por el punto focal provincial): nota de solicitud DNCIN 2026; aval de la institución donde trabaja (o dos cartas de autoridades académicas); formulario ITEC en línea, en inglés, impreso y con el informe médico firmado; pasaporte vigente hasta 6 meses después del curso; títulos; certificado de inglés; CV en inglés y certificado de vacuna contra la fiebre amarilla. No se puede postular a dos cursos a la vez.",
-    "links": [
-      "https://www.argentina.gob.ar/educacion/campusargentinaglobal/becas-extranjero/itec-india",
-      "https://www.cancilleria.gob.ar/userfiles/ut/instructivo_itec_-_2026.pdf",
-      "https://www.itecgoi.in/applicant-country?salt3=S3mrxUvTrJjXZHWePF8JsKbsfK+UH8Jf8/0Ey9opCoc=&salt=eyTHv+rJ88wot3yLRKmzTQ==&salt2=oog9S3SUUSZ4NBvAMql+tw=="
-    ],
-    "reviewNote": "Datos del curso tomados del boletín provincial del 17/12/2026; el portal ITEC no pudo abrirse para confirmarlos. El plazo sale del instructivo ITEC 2026 de Cancillería.",
-    "extracted": true,
-    "addedAt": "2026-12-18",
-    "verifiedAt": "2026-12-18",
-    "sub": {
-      "eje": 4,
-      "part": 1,
-      "tipo": 1,
-      "contra": 1,
-      "ticket": 0.5,
-      "urg": 0
-    },
-    "subEst": [],
-    "scores": {
-      "s": 4,
-      "o": 1,
-      "e": 2.5
-    },
-    "estimated": {
-      "s": false,
-      "o": false,
-      "e": false
-    }
-  },
-  {
-    "id": "itec-iot-agricultura-2027",
-    "title": "ITEC · Internet de las cosas aplicado a la agricultura · febrero 2027",
-    "org": "Gobierno de la India (ITEC) · Centro para el Desarrollo de la Computación Avanzada (C-DAC), Mohali",
-    "product": "becas",
-    "state": "Abierta",
-    "deadline": "2026-12-24",
-    "dateText": "24/12/2026",
-    "dateNote": "El curso se dicta en la India del 10/02 al 23/02/2027. El boletín de becas de la Provincia de Buenos Aires fija el 28/12/2026 como cierre para sus postulantes. Desde Córdoba se postula por el punto focal provincial o directo ante la DNCIN, y el instructivo ITEC 2026 pide que el legajo llegue a más tardar 45 días antes del inicio (27/12, domingo, con feriado el 25/12), así que conviene enviarlo hasta el 24/12/2026. Confirmar el plazo en becasinternacionales@mrecic.gov.ar.",
-    "types": [
-      "Mixta"
-    ],
-    "themes": [
-      "Desarrollo productivo",
-      "Ciencia, tecnología e innovación"
-    ],
-    "amount": "Curso, pasaje Ezeiza–India ida y vuelta, traslados internos, alojamiento, comidas, estipendio para gastos y atención médica de urgencia en hospitales públicos indios (se recomienda sumar un seguro de viaje).",
-    "objective": "Formación teórica y práctica en automatización agrícola con internet de las cosas (IoT): fundamentos, programación de interfaces y casos aplicados para mejorar la producción.",
-    "eligibility": "Profesionales argentinos de 25 a 45 años (salvo que el curso fije otra edad), con experiencia laboral en el tema, inglés práctico y aptitud médica. Dirigido a profesionales vinculados con la temática.",
-    "requirements": "Enviar en un solo PDF a becasinternacionales@mrecic.gov.ar y becasbilaterales@mrecic.gov.ar (o por el punto focal provincial): nota de solicitud DNCIN 2026; aval de la institución donde trabaja (o dos cartas de autoridades académicas); formulario ITEC en línea, en inglés, impreso y con el informe médico firmado; pasaporte vigente hasta 6 meses después del curso; títulos; certificado de inglés; CV en inglés y certificado de vacuna contra la fiebre amarilla. No se puede postular a dos cursos a la vez.",
-    "links": [
-      "https://www.argentina.gob.ar/educacion/campusargentinaglobal/becas-extranjero/itec-india",
-      "https://www.cancilleria.gob.ar/userfiles/ut/instructivo_itec_-_2026.pdf",
-      "https://www.itecgoi.in/applicant-country?salt3=tcdlG9yJNZRUO7gV9pXn9ZfjRMWjFprQAoS4Y7536bs=&salt=DAjGJ0MdqdJNE/nyv07s6Q==&salt2=DSxP2g5Vwgfh2oTeA7CumQ=="
-    ],
-    "reviewNote": "Datos del curso tomados del boletín provincial del 17/12/2026; el portal ITEC no pudo abrirse para confirmarlos. El plazo sale del instructivo ITEC 2026 de Cancillería.",
-    "extracted": true,
-    "addedAt": "2026-12-18",
-    "verifiedAt": "2026-12-18",
-    "sub": {
-      "eje": 4,
-      "part": 1,
-      "tipo": 1,
-      "contra": 1,
-      "ticket": 0.5,
-      "urg": 0
-    },
-    "subEst": [],
-    "scores": {
-      "s": 4,
-      "o": 1,
-      "e": 2.5
-    },
-    "estimated": {
-      "s": false,
-      "o": false,
-      "e": false
-    }
-  },
-  {
-    "id": "itec-comunicacion-responsable-2027",
-    "title": "ITEC · Comunicación socialmente responsable · febrero 2027",
-    "org": "Gobierno de la India (ITEC) · Instituto Tata de Ciencias Sociales, Mumbai",
-    "product": "becas",
-    "state": "Abierta",
-    "deadline": "2026-12-24",
-    "dateText": "24/12/2026",
-    "dateNote": "El curso se dicta en la India del 10/02 al 23/02/2027. El boletín de becas de la Provincia de Buenos Aires fija el 28/12/2026 como cierre para sus postulantes. Desde Córdoba se postula por el punto focal provincial o directo ante la DNCIN, y el instructivo ITEC 2026 pide que el legajo llegue a más tardar 45 días antes del inicio (27/12, domingo, con feriado el 25/12), así que conviene enviarlo hasta el 24/12/2026. Confirmar el plazo en becasinternacionales@mrecic.gov.ar.",
-    "types": [
-      "Mixta"
-    ],
-    "themes": [
-      "Otras",
-      "Educación"
-    ],
-    "amount": "Curso, pasaje Ezeiza–India ida y vuelta, traslados internos, alojamiento, comidas, estipendio para gastos y atención médica de urgencia en hospitales públicos indios (se recomienda sumar un seguro de viaje).",
-    "objective": "Dar herramientas conceptuales, éticas y normativas para diseñar y gestionar mensajes responsables en medios y redes sociales, y analizar su efecto en la opinión pública.",
-    "eligibility": "Profesionales argentinos de 25 a 45 años (salvo que el curso fije otra edad), con experiencia laboral en el tema, inglés práctico y aptitud médica. Dirigido a profesionales de comunicación, prensa, marketing, relaciones públicas y redes sociales.",
-    "requirements": "Enviar en un solo PDF a becasinternacionales@mrecic.gov.ar y becasbilaterales@mrecic.gov.ar (o por el punto focal provincial): nota de solicitud DNCIN 2026; aval de la institución donde trabaja (o dos cartas de autoridades académicas); formulario ITEC en línea, en inglés, impreso y con el informe médico firmado; pasaporte vigente hasta 6 meses después del curso; títulos; certificado de inglés; CV en inglés y certificado de vacuna contra la fiebre amarilla. No se puede postular a dos cursos a la vez.",
-    "links": [
-      "https://www.argentina.gob.ar/educacion/campusargentinaglobal/becas-extranjero/itec-india",
-      "https://www.cancilleria.gob.ar/userfiles/ut/instructivo_itec_-_2026.pdf",
-      "https://www.itecgoi.in/applicant-country?salt3=1e3SZs1ZoAYmRBPXau8o8nzLh78qSKh4M5kh0U7bZp4=&salt=tHyFx3Ni9l4ScsxhoVyoQg==&salt2=EJNqxJsAxlquDbfI5X1GyA=="
-    ],
-    "reviewNote": "Datos del curso tomados del boletín provincial del 17/12/2026; el portal ITEC no pudo abrirse para confirmarlos. El plazo sale del instructivo ITEC 2026 de Cancillería.",
-    "extracted": true,
-    "addedAt": "2026-12-18",
-    "verifiedAt": "2026-12-18",
-    "sub": {
-      "eje": 2,
-      "part": 1,
-      "tipo": 1,
-      "contra": 1,
-      "ticket": 0.5,
-      "urg": 0
-    },
-    "subEst": [],
-    "scores": {
-      "s": 2,
-      "o": 1,
-      "e": 2.5
-    },
-    "estimated": {
-      "s": false,
-      "o": false,
-      "e": false
-    }
-  },
-  {
-    "id": "itec-geoespacial-2027",
-    "title": "ITEC · Tecnologías geoespaciales y marco de políticas para el desarrollo · febrero 2027",
-    "org": "Gobierno de la India (ITEC) · Instituto Nacional de Ciencia y Tecnología Geoinformática, Hyderabad",
-    "product": "becas",
-    "state": "Abierta",
-    "deadline": "2026-12-24",
-    "dateText": "24/12/2026",
-    "dateNote": "El curso se dicta en la India del 10/02 al 23/02/2027. El boletín de becas de la Provincia de Buenos Aires fija el 28/12/2026 como cierre para sus postulantes. Desde Córdoba se postula por el punto focal provincial o directo ante la DNCIN, y el instructivo ITEC 2026 pide que el legajo llegue a más tardar 45 días antes del inicio (27/12, domingo, con feriado el 25/12), así que conviene enviarlo hasta el 24/12/2026. Confirmar el plazo en becasinternacionales@mrecic.gov.ar.",
-    "types": [
-      "Mixta"
-    ],
-    "themes": [
-      "Ciencia, tecnología e innovación",
-      "Desarrollo sostenible"
-    ],
-    "amount": "Curso, pasaje Ezeiza–India ida y vuelta, traslados internos, alojamiento, comidas, estipendio para gastos y atención médica de urgencia en hospitales públicos indios (se recomienda sumar un seguro de viaje).",
-    "objective": "Conocer la política geoespacial de la India, las principales tecnologías geoespaciales y la estructuración, interoperabilidad e intercambio de datos geográficos.",
-    "eligibility": "Profesionales argentinos de 25 a 45 años (salvo que el curso fije otra edad), con experiencia laboral en el tema, inglés práctico y aptitud médica. Dirigido a profesionales vinculados con la temática (catastro, planificación, ambiente, estadística).",
-    "requirements": "Enviar en un solo PDF a becasinternacionales@mrecic.gov.ar y becasbilaterales@mrecic.gov.ar (o por el punto focal provincial): nota de solicitud DNCIN 2026; aval de la institución donde trabaja (o dos cartas de autoridades académicas); formulario ITEC en línea, en inglés, impreso y con el informe médico firmado; pasaporte vigente hasta 6 meses después del curso; títulos; certificado de inglés; CV en inglés y certificado de vacuna contra la fiebre amarilla. No se puede postular a dos cursos a la vez.",
-    "links": [
-      "https://www.argentina.gob.ar/educacion/campusargentinaglobal/becas-extranjero/itec-india",
-      "https://www.cancilleria.gob.ar/userfiles/ut/instructivo_itec_-_2026.pdf",
-      "https://www.itecgoi.in/applicant-country?salt3=Irn4aK9+zmjl+PFmcwR7r54zwH6/RZPdf4aKc7uzR1M=&salt=QQNmc0Csa753FiptRA3f5Q==&salt2=6mU9PPEDbXN0oOA3NkOJcA=="
-    ],
-    "reviewNote": "Datos del curso tomados del boletín provincial del 17/12/2026; el portal ITEC no pudo abrirse para confirmarlos. El plazo sale del instructivo ITEC 2026 de Cancillería.",
-    "extracted": true,
-    "addedAt": "2026-12-18",
-    "verifiedAt": "2026-12-18",
-    "sub": {
-      "eje": 4,
-      "part": 1,
-      "tipo": 1,
-      "contra": 1,
-      "ticket": 0.5,
-      "urg": 0
-    },
-    "subEst": [],
-    "scores": {
-      "s": 4,
-      "o": 1,
-      "e": 2.5
     },
     "estimated": {
       "s": false,
@@ -5799,7 +5456,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-18",
-    "verifiedAt": "2026-12-18",
+    "verifiedAt": "2026-12-25",
     "sub": {
       "eje": 4,
       "part": 0.5,
@@ -5895,7 +5552,7 @@
     "reviewNote": "Argentina no es miembro de la OCDE: la elegibilidad depende de cada puesto.",
     "extracted": true,
     "addedAt": "2026-12-18",
-    "verifiedAt": "2026-12-18",
+    "verifiedAt": "2026-12-25",
     "sub": {
       "eje": 2,
       "part": 1,
@@ -5943,7 +5600,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-18",
-    "verifiedAt": "2026-12-18",
+    "verifiedAt": "2026-12-25",
     "sub": {
       "eje": 4,
       "part": 1,
@@ -6347,6 +6004,153 @@
     "scores": {
       "s": 4,
       "o": 2.5,
+      "e": 3
+    },
+    "estimated": {
+      "s": false,
+      "o": false,
+      "e": false
+    }
+  },
+  {
+    "id": "gasa-arquitectura-sostenible-2028",
+    "title": "Global Award for Sustainable Architecture 2028 · reconocimiento internacional a la arquitectura sostenible",
+    "org": "Global Award for Sustainable Architecture (Cité de l'architecture et du patrimoine / LOCUS, con aval de la UIA)",
+    "product": "premios",
+    "state": "Abierta",
+    "deadline": "2027-01-29",
+    "dateText": "29/01/2027",
+    "dateNote": "Convocatoria abierta desde el 05/10/2026. Las consultas cerraron el 20/11/2026. Las propuestas se reciben hasta el 29/01/2027 (la página no indica hora ni huso). El jurado se reúne el 03/05/2027 y los ganadores se anuncian en el primer semestre de 2028.",
+    "types": [
+      "Técnica"
+    ],
+    "themes": [
+      "Ambiente y Economía Circular",
+      "Desarrollo sostenible",
+      "Cultura"
+    ],
+    "amount": "Sin premio en dinero: los galardonados reciben un diploma, una invitación al simposio anual con viaje y alojamiento cubiertos, y el ingreso a la comunidad del premio.",
+    "objective": "Distinguir a arquitectos y diseñadores cuyo trabajo construido, proyectado o de investigación aporta a la circularidad y la sostenibilidad del hábitat.",
+    "eligibility": "Arquitectos, diseñadores, urbanistas y paisajistas de cualquier país, incluida Argentina. Quedan excluidos los integrantes del jurado y del comité organizador y sus allegados.",
+    "requirements": "Presentar en inglés, a través del portal oficial, obras construidas o en proyecto, o trabajos de investigación, escritura o experimentación vinculados al tema de la edición. No se menciona arancel de inscripción.",
+    "links": [
+      "https://globalawardforsustainablearchitecture.com/how-to-apply/",
+      "https://submissions.globalawardforsustainablearchitecture.com/",
+      "https://www.uia-architectes.org/?p=39145"
+    ],
+    "extracted": true,
+    "addedAt": "2026-12-25",
+    "verifiedAt": "2026-12-25",
+    "sub": {
+      "part": 1,
+      "tipo": 0.5,
+      "contra": 1,
+      "ticket": 0,
+      "eje": 2,
+      "urg": 2
+    },
+    "subEst": [],
+    "scores": {
+      "s": 2,
+      "o": 3,
+      "e": 1.5
+    },
+    "estimated": {
+      "s": false,
+      "o": false,
+      "e": false
+    }
+  },
+  {
+    "id": "fao-innovation-award-2027",
+    "title": "Premio FAO a la Innovación 2027 · innovaciones agroalimentarias con impacto en la cadena de valor",
+    "org": "Organización de las Naciones Unidas para la Alimentación y la Agricultura (FAO)",
+    "product": "premios",
+    "state": "Abierta",
+    "deadline": "2027-01-15",
+    "dateText": "15/01/2027",
+    "dateNote": "La convocatoria abrió en noviembre de 2026. El cierre se extendió al 15/01/2027 a las 23:59 CET (19:59 hora de Córdoba). La entrega del premio está prevista en el 185.º período de sesiones del Consejo de la FAO, en diciembre de 2027.",
+    "types": [
+      "Financiera"
+    ],
+    "themes": [
+      "Desarrollo productivo",
+      "Ciencia, tecnología e innovación",
+      "Desarrollo sostenible"
+    ],
+    "amount": "USD 10.000 en efectivo, más un diploma.",
+    "objective": "Premiar una innovación agroalimentaria que fortalezca varios eslabones de la cadena, desde pequeños productores hasta consumidores.",
+    "eligibility": "Gobiernos de países miembros, instituciones, personas mayores de 18 años, organismos regionales o internacionales, universidades y centros de investigación, organizaciones de la sociedad civil y empresas privadas. Argentina es miembro de la FAO, por lo que los actores de Córdoba pueden postular.",
+    "requirements": "Completar el formulario de nominación con un resumen ejecutivo y responder las preguntas sobre impacto, escalabilidad, costos, inclusión de jóvenes y mujeres y uso del premio. Se debe adjuntar el aval de la Representación de la FAO (en este caso, FAO Argentina); sin ese aval la postulación no es válida.",
+    "links": [
+      "https://www.fao.org/fao-awards/innovation/apply-now/en",
+      "https://www.fao.org/fao-awards/innovation/about/"
+    ],
+    "deadlineAt": "2027-01-15T22:59:00Z",
+    "extracted": true,
+    "addedAt": "2026-12-25",
+    "verifiedAt": "2026-12-25",
+    "sub": {
+      "part": 0.5,
+      "tipo": 1,
+      "contra": 1,
+      "ticket": 0.5,
+      "eje": 4,
+      "urg": 1
+    },
+    "subEst": [],
+    "scores": {
+      "s": 4,
+      "o": 1.5,
+      "e": 2.5
+    },
+    "estimated": {
+      "s": false,
+      "o": false,
+      "e": false
+    }
+  },
+  {
+    "id": "mit-climate-energy-prize-2027",
+    "title": "MIT Climate & Energy Prize 2026-2027 · competencia para startups universitarias de clima y energía",
+    "org": "MIT Climate & Energy Prize (Massachusetts Institute of Technology)",
+    "product": "premios",
+    "state": "Abierta",
+    "deadline": "2027-01-04",
+    "dateText": "04/01/2027",
+    "dateNote": "El cierre anticipado fue el 11/12/2026 y el regular es el 04/01/2027 (la página no indica hora ni huso). Cuartos de final: 1 al 5/02/2027. Semifinales en Boston (18-19/02), Múnich (4-5/03) y Singapur (11-12/03). Final: 15-16/04/2027.",
+    "types": [
+      "Mixta"
+    ],
+    "themes": [
+      "Emprendedurismo",
+      "Ciencia, tecnología e innovación",
+      "Ambiente y Economía Circular"
+    ],
+    "amount": "Gran premio de USD 100.000. En total se reparten más de USD 100.000 en premios no dilutivos, sujetos a lo que se recaude cada año, además de mentorías.",
+    "objective": "Impulsar startups lideradas por estudiantes universitarios que desarrollen tecnologías de clima y energía.",
+    "eligibility": "Equipos de al menos dos personas en los que la mitad o más de los fundadores sean estudiantes o posdoctorandos de cualquier universidad del mundo. Incluye universidades de Córdoba y del resto de Argentina. Los equipos constituidos fuera de EE. UU. pueden tener cargos al cobrar el premio.",
+    "requirements": "Los miembros que cuentan para el requisito deben estar inscriptos desde el semestre de otoño boreal de 2026 y egresar en diciembre de 2026 o después. La startup debe haber recaudado menos de USD 100.000 en capital dilutivo. La postulación se hace con el formulario en línea.",
+    "links": [
+      "https://cep.mit.edu/apply",
+      "https://cep.mit.edu/eligibility",
+      "https://cep.mit.edu/competition"
+    ],
+    "extracted": true,
+    "addedAt": "2026-12-25",
+    "verifiedAt": "2026-12-25",
+    "sub": {
+      "part": 1,
+      "tipo": 1,
+      "contra": 1,
+      "ticket": 1,
+      "eje": 4,
+      "urg": 1
+    },
+    "subEst": [],
+    "scores": {
+      "s": 4,
+      "o": 2,
       "e": 3
     },
     "estimated": {
