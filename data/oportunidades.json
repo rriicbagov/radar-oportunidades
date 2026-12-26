@@ -79,7 +79,7 @@
     ],
     "extracted": false,
     "product": "cooperacion",
-    "verifiedAt": "2026-12-19",
+    "verifiedAt": "2026-12-26",
     "sub": {
       "eje": 2,
       "urg": 2,
@@ -168,7 +168,7 @@
     ],
     "extracted": false,
     "product": "cooperacion",
-    "verifiedAt": "2026-12-19",
+    "verifiedAt": "2026-12-26",
     "sub": {
       "eje": 2,
       "urg": 2,
@@ -262,7 +262,7 @@
     ],
     "extracted": true,
     "product": "becas",
-    "verifiedAt": "2026-12-19",
+    "verifiedAt": "2026-12-26",
     "sub": {
       "eje": 4,
       "urg": 2,
@@ -309,7 +309,7 @@
     "extracted": true,
     "product": "cooperacion",
     "dateNote": "Recepción continua durante todo el año.",
-    "verifiedAt": "2026-12-19",
+    "verifiedAt": "2026-12-26",
     "sub": {
       "eje": 4,
       "urg": 2,
@@ -548,7 +548,7 @@
     ],
     "extracted": false,
     "product": "cooperacion",
-    "verifiedAt": "2026-12-19",
+    "verifiedAt": "2026-12-26",
     "sub": {
       "eje": 2,
       "urg": 2,
@@ -648,7 +648,7 @@
     ],
     "extracted": true,
     "product": "cooperacion",
-    "verifiedAt": "2026-12-19",
+    "verifiedAt": "2026-12-26",
     "sub": {
       "eje": 4,
       "urg": 2,
@@ -1128,7 +1128,7 @@
     "extracted": true,
     "product": "cooperacion",
     "deadlineAt": "2029-12-31T23:00:00Z",
-    "verifiedAt": "2026-12-19",
+    "verifiedAt": "2026-12-26",
     "sub": {
       "eje": 4,
       "urg": 2,
@@ -1854,7 +1854,7 @@
       "e": true
     },
     "extracted": true,
-    "verifiedAt": "2026-12-19",
+    "verifiedAt": "2026-12-26",
     "sub": {
       "eje": 4,
       "urg": 2,
@@ -2095,7 +2095,7 @@
       "e": false
     },
     "extracted": true,
-    "verifiedAt": "2026-12-19",
+    "verifiedAt": "2026-12-26",
     "deadlineAt": "2027-02-22T02:59:59Z",
     "sub": {
       "eje": 4,
@@ -2517,7 +2517,7 @@
       "e": true
     },
     "extracted": true,
-    "verifiedAt": "2026-12-19",
+    "verifiedAt": "2026-12-26",
     "sub": {
       "eje": 4,
       "urg": 2,
@@ -3195,7 +3195,7 @@
   },
   {
     "extracted": true,
-    "verifiedAt": "2026-12-19",
+    "verifiedAt": "2026-12-26",
     "addedAt": "2026-11-25",
     "id": "rainforest-trust-2027",
     "title": "Financiamiento para crear áreas protegidas o conservadas",
@@ -3295,7 +3295,7 @@
   },
   {
     "extracted": true,
-    "verifiedAt": "2026-12-19",
+    "verifiedAt": "2026-12-26",
     "addedAt": "2026-11-25",
     "id": "erasmus-cbhe-2027",
     "title": "Erasmus+ 2027 · Desarrollo de capacidades en educación superior (CBHE)",
@@ -3591,7 +3591,7 @@
   {
     "extracted": false,
     "addedAt": "2026-11-30",
-    "verifiedAt": "2026-12-19",
+    "verifiedAt": "2026-12-26",
     "id": "erasmus-jean-monnet-2027",
     "title": "Erasmus+ 2027 · Acciones Jean Monnet en educación superior",
     "org": "Comisión Europea · Erasmus+",
@@ -3639,7 +3639,7 @@
   {
     "extracted": false,
     "addedAt": "2026-11-30",
-    "verifiedAt": "2026-12-19",
+    "verifiedAt": "2026-12-26",
     "id": "rufford-small-grants",
     "title": "Rufford Small Grants · Proyectos de conservación de la naturaleza",
     "org": "The Rufford Foundation",
@@ -4199,12 +4199,12 @@
       "contra": 1,
       "ticket": 0.5,
       "eje": 2,
-      "urg": 2
+      "urg": 1
     },
     "subEst": [],
     "scores": {
       "s": 2,
-      "o": 3,
+      "o": 2,
       "e": 2.5
     },
     "estimated": {
@@ -5017,7 +5017,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-12",
-    "verifiedAt": "2026-12-19",
+    "verifiedAt": "2026-12-26",
     "sub": {
       "part": 1,
       "tipo": 0.5,
@@ -5065,7 +5065,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-12",
-    "verifiedAt": "2026-12-19",
+    "verifiedAt": "2026-12-26",
     "sub": {
       "part": 1,
       "tipo": 0,
@@ -5650,7 +5650,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-19",
-    "verifiedAt": "2026-12-19",
+    "verifiedAt": "2026-12-26",
     "sub": {
       "part": 1,
       "tipo": 1,
@@ -5701,7 +5701,7 @@
     "deadlineAt": "2027-02-28T09:00:00Z",
     "extracted": true,
     "addedAt": "2026-12-19",
-    "verifiedAt": "2026-12-19",
+    "verifiedAt": "2026-12-26",
     "sub": {
       "part": 1,
       "tipo": 0,
@@ -6145,12 +6145,12 @@
       "contra": 1,
       "ticket": 1,
       "eje": 4,
-      "urg": 1
+      "urg": 0
     },
     "subEst": [],
     "scores": {
       "s": 4,
-      "o": 2,
+      "o": 1,
       "e": 3
     },
     "estimated": {
