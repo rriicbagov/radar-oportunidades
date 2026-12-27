@@ -226,7 +226,7 @@
       "contra"
     ],
     "reviewNote": "La página vigente de la Embajada (actualizada en 2026) describe el programa como permanente: primero se envía un resumen del proyecto y luego el formulario. Lista proyectos firmados entre 2021 y 2026.",
-    "verifiedAt": "2026-12-20"
+    "verifiedAt": "2026-12-27"
   },
   {
     "id": "suiza-jovenes",
@@ -500,7 +500,7 @@
     ],
     "extracted": true,
     "product": "cooperacion",
-    "verifiedAt": "2026-12-20",
+    "verifiedAt": "2026-12-27",
     "sub": {
       "eje": 2,
       "urg": 2,
@@ -970,7 +970,7 @@
     "requirements": "Red de al menos 10 hubs de 10 Estados miembros o países asociados, con al menos 2 en países de ampliación (widening), y carta de intención que acredite el 50 % de cofinanciación.",
     "scores": {
       "s": 4,
-      "o": 1,
+      "o": 0,
       "e": 2.5
     },
     "estimated": {
@@ -985,7 +985,7 @@
     "product": "cooperacion",
     "sub": {
       "eje": 4,
-      "urg": 1,
+      "urg": 0,
       "part": 0,
       "tipo": 1,
       "contra": 0.5,
@@ -1284,7 +1284,7 @@
     "subEst": [
       "contra"
     ],
-    "verifiedAt": "2026-12-20"
+    "verifiedAt": "2026-12-27"
   },
   {
     "id": "humboldt",
@@ -1320,7 +1320,7 @@
     ],
     "extracted": true,
     "product": "premios",
-    "verifiedAt": "2026-12-20",
+    "verifiedAt": "2026-12-27",
     "sub": {
       "eje": 4,
       "urg": 2,
@@ -2046,7 +2046,7 @@
       "e": true
     },
     "extracted": true,
-    "verifiedAt": "2026-12-20",
+    "verifiedAt": "2026-12-27",
     "sub": {
       "eje": 2,
       "urg": 2,
@@ -2142,7 +2142,7 @@
       "e": false
     },
     "extracted": true,
-    "verifiedAt": "2026-12-20",
+    "verifiedAt": "2026-12-27",
     "sub": {
       "eje": 4,
       "urg": 2,
@@ -2374,7 +2374,7 @@
       "e": true
     },
     "extracted": true,
-    "verifiedAt": "2026-12-20",
+    "verifiedAt": "2026-12-27",
     "sub": {
       "eje": 4,
       "urg": 2,
@@ -2470,7 +2470,7 @@
       "e": true
     },
     "extracted": true,
-    "verifiedAt": "2026-12-20",
+    "verifiedAt": "2026-12-27",
     "sub": {
       "eje": 4,
       "urg": 2,
@@ -2705,7 +2705,7 @@
       "e": true
     },
     "extracted": true,
-    "verifiedAt": "2026-12-20",
+    "verifiedAt": "2026-12-27",
     "sub": {
       "eje": 4,
       "urg": 2,
@@ -2890,7 +2890,7 @@
       "e": false
     },
     "extracted": true,
-    "verifiedAt": "2026-12-20",
+    "verifiedAt": "2026-12-27",
     "dateNote": "Cada curso tiene su propio plazo. El planificador ITEC (fechas provisorias) muestra cursos que empiezan entre el 18 y el 20/01/2027, como desarrollo de clústeres (EDI), administración tributaria y SIG para geociencias; algunos dan prioridad a ciertos países o aceptan delegaciones de un solo país. El calendario de Campus Argentina Global lista otros cursos con cierre propio. Para postulantes argentinos, el legajo debe llegar a la DNCIN de Cancillería con anticipación (unos 45 días antes del curso): conviene confirmar el plazo en becasinternacionales@mrecic.gov.ar.",
     "sub": {
       "eje": 4,
@@ -3095,7 +3095,7 @@
   },
   {
     "extracted": true,
-    "verifiedAt": "2026-12-20",
+    "verifiedAt": "2026-12-27",
     "addedAt": "2026-11-25",
     "id": "qffd-expresion-interes",
     "title": "Portal de Expresiones de Interés para socios",
@@ -3112,14 +3112,14 @@
       "Salud",
       "Desarrollo sostenible"
     ],
-    "amount": "No especificado",
+    "amount": "Proyectos desde USD 1,5 millones (presupuesto en dólares). Si no hay respuesta en tres meses, la propuesta se considera no seleccionada.",
     "objective": "Identificar socios para proyectos de ayuda exterior y desarrollo alineados con las prioridades estratégicas de QFFD y los ODS.",
     "eligibility": "Organismos internacionales, ONG locales e internacionales con trayectoria, agencias multilaterales, instituciones públicas y empresas con capacidad de ejecución. No admite personas.",
     "requirements": "Crear cuenta en el portal EOI, completar el perfil y presentar la expresión de interés. Seguimiento del estado desde la cuenta. Los temas elegibles se eligen por país en el portal. La expresión de interés va en inglés y los proyectos de infraestructura no reciben donaciones. Proyecto mínimo de USD 1,5 millones, presupuesto en USD y cofinanciación propia o de terceros de al menos 50 %. Sin respuesta en tres meses, la propuesta se considera no seleccionada.",
     "scores": {
       "s": 2,
       "o": 3,
-      "e": 1.5
+      "e": 2
     },
     "estimated": {
       "s": false,
@@ -3136,7 +3136,7 @@
       "part": 1,
       "tipo": 1,
       "contra": 0,
-      "ticket": 0.5
+      "ticket": 1
     },
     "subEst": [
       "ticket"
@@ -3394,7 +3394,7 @@
   },
   {
     "extracted": true,
-    "verifiedAt": "2026-12-20",
+    "verifiedAt": "2026-12-27",
     "addedAt": "2026-11-26",
     "estimated": {
       "s": false,
@@ -3719,7 +3719,7 @@
       "e": false
     },
     "extracted": true,
-    "verifiedAt": "2026-12-20",
+    "verifiedAt": "2026-12-27",
     "addedAt": "2026-12-01",
     "sub": {
       "eje": 2,
@@ -3754,7 +3754,7 @@
       "https://gijn.org/stories/submissions-open-gijc27-global-shining-light-awards/"
     ],
     "extracted": true,
-    "verifiedAt": "2026-12-20",
+    "verifiedAt": "2026-12-27",
     "addedAt": "2026-12-01",
     "sub": {
       "eje": 0,
@@ -3810,14 +3810,14 @@
       "contra": 1,
       "ticket": 0.5,
       "eje": 2,
-      "urg": 1
+      "urg": 0
     },
     "subEst": [
       "tipo"
     ],
     "scores": {
       "s": 2,
-      "o": 2,
+      "o": 1,
       "e": 2.0
     },
     "estimated": {
@@ -3852,7 +3852,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-03",
-    "verifiedAt": "2026-12-20",
+    "verifiedAt": "2026-12-27",
     "sub": {
       "part": 1,
       "tipo": 0,
@@ -4574,7 +4574,7 @@
     "addedAt": "2026-12-04",
     "sub": {
       "eje": 2,
-      "urg": 1,
+      "urg": 0,
       "part": 1,
       "tipo": 1,
       "contra": 1,
@@ -4583,7 +4583,7 @@
     "subEst": [],
     "scores": {
       "s": 2,
-      "o": 2,
+      "o": 1,
       "e": 2.5
     },
     "estimated": {
@@ -4869,7 +4869,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-08",
-    "verifiedAt": "2026-12-20",
+    "verifiedAt": "2026-12-27",
     "sub": {
       "part": 0.5,
       "tipo": 0.5,
@@ -5114,7 +5114,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-13",
-    "verifiedAt": "2026-12-20",
+    "verifiedAt": "2026-12-27",
     "sub": {
       "part": 0.5,
       "tipo": 1,
@@ -5750,7 +5750,7 @@
     "deadlineAt": "2027-01-11T22:00:00Z",
     "extracted": true,
     "addedAt": "2026-12-20",
-    "verifiedAt": "2026-12-20",
+    "verifiedAt": "2026-12-27",
     "sub": {
       "part": 1,
       "tipo": 1,
