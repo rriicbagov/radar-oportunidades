@@ -31,7 +31,7 @@
     ],
     "extracted": false,
     "product": "cooperacion",
-    "verifiedAt": "2026-12-21",
+    "verifiedAt": "2026-12-28",
     "dateNote": "La ficha corresponde al ejercicio 2026. La CONABIP no fija un día límite para adherirse.",
     "sub": {
       "eje": 2,
@@ -366,7 +366,7 @@
       "contra",
       "ticket"
     ],
-    "verifiedAt": "2026-12-21"
+    "verifiedAt": "2026-12-28"
   },
   {
     "id": "dana",
@@ -416,7 +416,7 @@
     "subEst": [
       "contra"
     ],
-    "verifiedAt": "2026-12-21"
+    "verifiedAt": "2026-12-28"
   },
   {
     "id": "fau",
@@ -598,7 +598,7 @@
     "product": "cooperacion",
     "hidden": true,
     "reviewNote": "No tiene convocatorias abiertas. Solo acepta consultas previas, fuera del proceso formal de subvenciones.",
-    "verifiedAt": "2026-12-21",
+    "verifiedAt": "2026-12-28",
     "sub": {
       "eje": 2,
       "urg": 2,
@@ -1225,7 +1225,7 @@
     "product": "cooperacion",
     "hidden": true,
     "reviewNote": "La fuente actual solo admite operaciones en África, Europa, India y Estados Unidos; no proyectos desarrollados únicamente en Argentina.",
-    "verifiedAt": "2026-12-21",
+    "verifiedAt": "2026-12-28",
     "sub": {
       "eje": 4,
       "urg": 2,
@@ -1366,7 +1366,7 @@
     "product": "becas",
     "hidden": true,
     "reviewNote": "El llamado abierto verificado se publica como ficha del curso 7362 con sus bases y plazo.",
-    "verifiedAt": "2026-12-21",
+    "verifiedAt": "2026-12-28",
     "sub": {
       "eje": 2,
       "urg": 2,
@@ -1459,7 +1459,7 @@
     ],
     "extracted": false,
     "product": "becas",
-    "verifiedAt": "2026-12-21",
+    "verifiedAt": "2026-12-28",
     "sub": {
       "eje": 2,
       "urg": 0,
@@ -1519,7 +1519,7 @@
     "subEst": [
       "contra"
     ],
-    "verifiedAt": "2026-12-17"
+    "verifiedAt": "2026-12-28"
   },
   {
     "id": "roddenberry-catalyst",
@@ -1559,7 +1559,7 @@
     "product": "cooperacion",
     "hidden": true,
     "reviewNote": "El portal oficial informa que ningún programa recibe propuestas en este momento.",
-    "verifiedAt": "2026-12-21",
+    "verifiedAt": "2026-12-28",
     "sub": {
       "eje": 4,
       "urg": 2,
@@ -1610,7 +1610,7 @@
     "product": "cooperacion",
     "hidden": true,
     "reviewNote": "El portal oficial informa que están suspendidas la revisión de propuestas y la financiación.",
-    "verifiedAt": "2026-12-21",
+    "verifiedAt": "2026-12-28",
     "sub": {
       "eje": 4,
       "urg": 2,
@@ -1663,7 +1663,7 @@
     "product": "becas",
     "hidden": true,
     "reviewNote": "La página argentina del programa enlaza el cuadro 2017–2018. La selección Agri-Net para ingreso 2027 cerró en noviembre. El boletín no identifica otro curso KCCP con inscripción argentina verificable al 24/11.",
-    "verifiedAt": "2026-12-21",
+    "verifiedAt": "2026-12-28",
     "sub": {
       "eje": 4,
       "urg": 2,
@@ -1902,7 +1902,7 @@
       "e": false
     },
     "extracted": true,
-    "verifiedAt": "2026-12-21",
+    "verifiedAt": "2026-12-28",
     "sub": {
       "eje": 4,
       "urg": 2,
@@ -1949,7 +1949,7 @@
       "e": true
     },
     "extracted": true,
-    "verifiedAt": "2026-12-21",
+    "verifiedAt": "2026-12-28",
     "deadlineAt": "2027-01-01T06:59:00Z",
     "sub": {
       "eje": 4,
@@ -2190,7 +2190,7 @@
       "e": false
     },
     "extracted": true,
-    "verifiedAt": "2026-12-21",
+    "verifiedAt": "2026-12-28",
     "hidden": true,
     "reviewNote": "Los tres cursos del boletín se publican como fichas individuales, con cierre oficial el 31/12/2026.",
     "sub": {
@@ -2237,7 +2237,7 @@
       "https://www.argentina.gob.ar/cultura/convocatorias/16797"
     ],
     "extracted": true,
-    "verifiedAt": "2026-12-21",
+    "verifiedAt": "2026-12-28",
     "sub": {
       "eje": 4,
       "urg": 0,
@@ -2282,7 +2282,7 @@
       "e": false
     },
     "extracted": true,
-    "verifiedAt": "2026-12-21",
+    "verifiedAt": "2026-12-28",
     "sub": {
       "eje": 2,
       "urg": 0,
@@ -2421,7 +2421,7 @@
       "e": true
     },
     "extracted": true,
-    "verifiedAt": "2026-12-21",
+    "verifiedAt": "2026-12-28",
     "sub": {
       "eje": 4,
       "urg": 0,
@@ -2938,7 +2938,7 @@
       "e": false
     },
     "extracted": true,
-    "verifiedAt": "2026-12-21",
+    "verifiedAt": "2026-12-28",
     "sub": {
       "eje": 4,
       "urg": 0,
@@ -2985,7 +2985,7 @@
       "e": false
     },
     "extracted": true,
-    "verifiedAt": "2026-12-21",
+    "verifiedAt": "2026-12-28",
     "sub": {
       "eje": 4,
       "urg": 0,
@@ -3033,7 +3033,7 @@
       "e": false
     },
     "extracted": true,
-    "verifiedAt": "2026-12-21",
+    "verifiedAt": "2026-12-28",
     "sub": {
       "eje": 4,
       "urg": 0,
@@ -3243,7 +3243,7 @@
   },
   {
     "extracted": true,
-    "verifiedAt": "2026-12-21",
+    "verifiedAt": "2026-12-28",
     "addedAt": "2026-11-25",
     "id": "global-innovation-fund",
     "title": "Financiamiento para innovaciones de alto impacto en desarrollo",
@@ -3948,7 +3948,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-03",
-    "verifiedAt": "2026-12-21",
+    "verifiedAt": "2026-12-28",
     "sub": {
       "part": 1,
       "tipo": 1,
@@ -3996,7 +3996,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-03",
-    "verifiedAt": "2026-12-21",
+    "verifiedAt": "2026-12-28",
     "sub": {
       "part": 1,
       "tipo": 1,
@@ -4093,7 +4093,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-03",
-    "verifiedAt": "2026-12-21",
+    "verifiedAt": "2026-12-28",
     "sub": {
       "part": 1,
       "tipo": 1,
@@ -4144,7 +4144,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-03",
-    "verifiedAt": "2026-12-21",
+    "verifiedAt": "2026-12-28",
     "sub": {
       "part": 1,
       "tipo": 1,
@@ -4192,7 +4192,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-03",
-    "verifiedAt": "2026-12-21",
+    "verifiedAt": "2026-12-28",
     "sub": {
       "part": 1,
       "tipo": 1,
@@ -4334,7 +4334,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-03",
-    "verifiedAt": "2026-12-21",
+    "verifiedAt": "2026-12-28",
     "sub": {
       "part": 0.5,
       "tipo": 1,
@@ -4523,19 +4523,19 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-03",
-    "verifiedAt": "2026-12-21",
+    "verifiedAt": "2026-12-28",
     "sub": {
       "part": 0.5,
       "tipo": 1,
       "contra": 1,
       "ticket": 0.5,
       "eje": 4,
-      "urg": 1
+      "urg": 0
     },
     "subEst": [],
     "scores": {
       "s": 4,
-      "o": 1.5,
+      "o": 0.5,
       "e": 2.5
     },
     "estimated": {
@@ -5161,7 +5161,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-15",
-    "verifiedAt": "2026-12-21",
+    "verifiedAt": "2026-12-28",
     "sub": {
       "part": 1,
       "tipo": 0,
@@ -5510,12 +5510,12 @@
       "tipo": 1,
       "contra": 1,
       "ticket": 1,
-      "urg": 1
+      "urg": 0
     },
     "subEst": [],
     "scores": {
       "s": 2,
-      "o": 1.5,
+      "o": 0.5,
       "e": 3
     },
     "estimated": {
@@ -5796,7 +5796,7 @@
     "deadlineAt": "2027-04-23T08:00:00Z",
     "extracted": true,
     "addedAt": "2026-12-21",
-    "verifiedAt": "2026-12-21",
+    "verifiedAt": "2026-12-28",
     "sub": {
       "part": 0.5,
       "tipo": 1,
@@ -6152,6 +6152,102 @@
       "s": 4,
       "o": 1,
       "e": 3
+    },
+    "estimated": {
+      "s": false,
+      "o": false,
+      "e": false
+    }
+  },
+  {
+    "id": "wpi-fellowship-2027",
+    "title": "World Press Institute Fellowship 2027 · programa de nueve semanas en EE. UU. para periodistas",
+    "org": "World Press Institute (WPI)",
+    "product": "becas",
+    "state": "Abierta",
+    "deadline": "2027-02-15",
+    "dateText": "15/02/2027",
+    "dateNote": "Postulación habilitada desde el 1 de diciembre de 2026 hasta el 15 de febrero de 2027 (la página no indica hora ni huso). La selección se comunica en mayo de 2027 y el programa transcurre entre agosto y noviembre de 2027, con inicio y cierre en Minneapolis-St. Paul.",
+    "types": [
+      "Mixta"
+    ],
+    "themes": [
+      "Cultura",
+      "Educación"
+    ],
+    "amount": "Beca con gastos cubiertos: pasaje aéreo de ida y vuelta a EE. UU., traslados internos del programa, alojamiento y una asignación diaria para comida; no se informa monto en dinero (equivalente estimado no publicado).",
+    "objective": "Ofrecer a periodistas de otros países un recorrido profesional de nueve semanas por Estados Unidos para conocer su sociedad, política y medios.",
+    "eligibility": "Periodistas en actividad que no sean de medios estadounidenses y trabajen fuera de EE. UU., con al menos cinco años de trabajo periodístico a tiempo completo; Argentina es elegible al no haber restricción por país.",
+    "requirements": "Acreditar cinco años de experiencia profesional en prensa, radio, TV o medios digitales (no cuenta periodismo universitario ni relaciones públicas), dominio oral y escrito del inglés y potencial de liderazgo. La solicitud se completa en inglés en el portal de WPI e incluye referencias y muestras de trabajo.",
+    "links": [
+      "https://apply.worldpressinstitute.org/2027",
+      "https://worldpressinstitute.org/fellowships/",
+      "https://apply.worldpressinstitute.org/faq",
+      "https://worldpressinstitute.org/how-to-apply/"
+    ],
+    "extracted": true,
+    "addedAt": "2026-12-28",
+    "verifiedAt": "2026-12-28",
+    "sub": {
+      "part": 1,
+      "tipo": 1,
+      "contra": 1,
+      "ticket": 0.5,
+      "eje": 2,
+      "urg": 2
+    },
+    "subEst": [],
+    "scores": {
+      "s": 2,
+      "o": 3,
+      "e": 2.5
+    },
+    "estimated": {
+      "s": false,
+      "o": false,
+      "e": false
+    }
+  },
+  {
+    "id": "au-premio-ensayo-ddhh-2027",
+    "title": "Premio de Ensayo en Derechos Humanos 2027 · beca de matrícula para abogados autores de artículos jurídicos",
+    "org": "Academy on Human Rights and Humanitarian Law, American University Washington College of Law",
+    "product": "premios",
+    "state": "Abierta",
+    "deadline": "2027-02-03",
+    "dateText": "03/02/2027",
+    "dateNote": "Cierre el 3 de febrero de 2027 a las 23:59 (hora del Este de EE. UU., UTC-5); fechas declaradas inamovibles. Los ganadores se anuncian a más tardar el 1 de abril de 2027. Tema 2027: democracia, derechos humanos y participación.",
+    "types": [
+      "Técnica"
+    ],
+    "themes": [
+      "Educación",
+      "Otras"
+    ],
+    "amount": "Dos premios (mejor ensayo en inglés y mejor en español): beca total de matrícula para el Programa de Estudios Avanzados en Derechos Humanos y Derecho Internacional Humanitario; no incluye pasajes, alojamiento ni viáticos. Posible publicación en la American University International Law Review. Monto en USD no publicado.",
+    "objective": "Premiar artículos jurídicos académicos sobre el tema anual de derechos humanos con formación de posgrado en la Academia.",
+    "eligibility": "Abogados con matrícula habilitante en su jurisdicción y título de grado o posgrado en Derecho, de cualquier nacionalidad (abogados argentinos elegibles); no pueden participar estudiantes sin graduarse.",
+    "requirements": "Presentar un artículo jurídico académico inédito con citas y referencias, en inglés o español, centrado en el tema 2027, y acreditar título y experiencia o interés en derecho internacional de los derechos humanos.",
+    "links": [
+      "https://www.american.edu/wcl/impact/initiatives-programs/hracademy/academia/noticias/ya-está-abierta-la-convocatoria-para-el-premio-de-ensayo-en-derechos-humanos-2027.cfm"
+    ],
+    "deadlineAt": "2027-02-04T04:59:00Z",
+    "extracted": true,
+    "addedAt": "2026-12-28",
+    "verifiedAt": "2026-12-28",
+    "sub": {
+      "part": 1,
+      "tipo": 0.5,
+      "contra": 1,
+      "ticket": 0.5,
+      "eje": 2,
+      "urg": 2
+    },
+    "subEst": [],
+    "scores": {
+      "s": 2,
+      "o": 3,
+      "e": 2.0
     },
     "estimated": {
       "s": false,
