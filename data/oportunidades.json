@@ -995,7 +995,7 @@
       "contra"
     ],
     "deadlineAt": "2027-01-05T16:00:00Z",
-    "verifiedAt": "2026-12-22",
+    "verifiedAt": "2026-12-29",
     "reviewNote": "El tópico abierto hoy (centros europeos de startups y scaleups) exige hubs de Estados miembros o países asociados: actores argentinos no pueden integrarlo directamente. Conviene mirar los tópicos de la convocatoria 2027.1 (junio de 2027)."
   },
   {
@@ -3544,7 +3544,7 @@
   {
     "extracted": false,
     "addedAt": "2026-11-30",
-    "verifiedAt": "2026-12-22",
+    "verifiedAt": "2026-12-29",
     "id": "lincoln-simposio-suelo-2027",
     "title": "Simposio Latinoamericano de Política de Suelo 2027 · Propuestas de sesiones",
     "org": "Lincoln Institute of Land Policy",
@@ -3570,7 +3570,7 @@
     "dateNote": "Resultados a fines de enero de 2027. El simposio será del 6 al 8/04/2027 en una ciudad latinoamericana por confirmar.",
     "sub": {
       "eje": 2,
-      "urg": 1,
+      "urg": 0,
       "part": 1,
       "tipo": 0.5,
       "contra": 1,
@@ -3579,7 +3579,7 @@
     "subEst": [],
     "scores": {
       "s": 2,
-      "o": 2,
+      "o": 1,
       "e": 1.5
     },
     "estimated": {
@@ -3783,9 +3783,9 @@
     "org": "World Photography Organisation (Creo), con Sony",
     "product": "premios",
     "state": "Abierta",
-    "deadline": "2027-01-05",
-    "deadlineAt": "2027-01-05T16:00:00Z",
-    "dateText": "05/01/2027",
+    "deadline": "2027-01-12",
+    "deadlineAt": "2027-01-12T16:00:00Z",
+    "dateText": "12/01/2027 (Series) · 05/01/2027 (Single Image y Youth)",
     "dateNote": "Single Image y Youth cierran el 05/01/2027 y Series el 12/01/2027, a las 13:00 de Córdoba. El concurso Student ya cerró.",
     "types": [
       "Mixta"
@@ -3803,21 +3803,21 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-03",
-    "verifiedAt": "2026-12-22",
+    "verifiedAt": "2026-12-29",
     "sub": {
       "part": 1,
       "tipo": 0.5,
       "contra": 1,
       "ticket": 0.5,
       "eje": 2,
-      "urg": 0
+      "urg": 1
     },
     "subEst": [
       "tipo"
     ],
     "scores": {
       "s": 2,
-      "o": 1,
+      "o": 2,
       "e": 2.0
     },
     "estimated": {
@@ -3900,7 +3900,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-03",
-    "verifiedAt": "2026-12-22",
+    "verifiedAt": "2026-12-29",
     "sub": {
       "part": 1,
       "tipo": 1,
@@ -4570,7 +4570,7 @@
       "https://www.ned.org/ned-opens-applications-for-2027-2028-democracy-fellowships/"
     ],
     "extracted": true,
-    "verifiedAt": "2026-12-22",
+    "verifiedAt": "2026-12-29",
     "addedAt": "2026-12-04",
     "sub": {
       "eje": 2,
@@ -4967,7 +4967,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-09",
-    "verifiedAt": "2026-12-22",
+    "verifiedAt": "2026-12-29",
     "sub": {
       "part": 0.5,
       "tipo": 0,
@@ -5503,7 +5503,7 @@
     "reviewNote": "La página oficial no lista países elegibles; Argentina no figura excluida.",
     "extracted": true,
     "addedAt": "2026-12-18",
-    "verifiedAt": "2026-12-22",
+    "verifiedAt": "2026-12-29",
     "sub": {
       "eje": 2,
       "part": 0.5,
@@ -5846,7 +5846,7 @@
     "deadlineAt": "2027-03-01T05:59:00Z",
     "extracted": true,
     "addedAt": "2026-12-22",
-    "verifiedAt": "2026-12-22",
+    "verifiedAt": "2026-12-29",
     "sub": {
       "part": 1,
       "tipo": 1,
