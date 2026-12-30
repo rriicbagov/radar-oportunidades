@@ -3046,7 +3046,7 @@
   },
   {
     "extracted": true,
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-30",
     "addedAt": "2026-11-25",
     "id": "alemania-microproyectos-2027",
     "title": "Microproyectos 2027 · Fondo anual de la Embajada de Alemania",
@@ -3144,7 +3144,7 @@
   },
   {
     "extracted": true,
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-30",
     "addedAt": "2026-11-25",
     "id": "tinker-institucional-2027",
     "title": "Subvenciones Institucionales 2027 · Gobernanza democrática y educación",
@@ -3344,7 +3344,7 @@
   },
   {
     "extracted": true,
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-30",
     "addedAt": "2026-11-26",
     "estimated": {
       "s": false,
@@ -3907,12 +3907,12 @@
       "contra": 1,
       "ticket": 1,
       "eje": 2,
-      "urg": 1
+      "urg": 0
     },
     "subEst": [],
     "scores": {
       "s": 2,
-      "o": 2,
+      "o": 1,
       "e": 3
     },
     "estimated": {
@@ -4047,7 +4047,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-03",
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-30",
     "sub": {
       "part": 1,
       "tipo": 1,
@@ -4240,7 +4240,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-03",
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-30",
     "sub": {
       "part": 1,
       "tipo": 1,
@@ -4288,7 +4288,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-03",
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-30",
     "sub": {
       "part": 1,
       "tipo": 1,
@@ -4382,7 +4382,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-03",
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-30",
     "sub": {
       "part": 0.5,
       "tipo": 0.5,
@@ -4428,7 +4428,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-03",
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-30",
     "sub": {
       "part": 1,
       "tipo": 1,
@@ -4917,7 +4917,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-09",
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-30",
     "sub": {
       "part": 1,
       "tipo": 1,
@@ -4974,12 +4974,12 @@
       "contra": 1,
       "ticket": 0,
       "eje": 2,
-      "urg": 1
+      "urg": 0
     },
     "subEst": [],
     "scores": {
       "s": 2,
-      "o": 1.5,
+      "o": 0.5,
       "e": 1
     },
     "estimated": {
@@ -5317,12 +5317,12 @@
       "contra": 1,
       "ticket": 0,
       "eje": 2,
-      "urg": 2
+      "urg": 1
     },
     "subEst": [],
     "scores": {
       "s": 2,
-      "o": 3,
+      "o": 2,
       "e": 1
     },
     "estimated": {
@@ -5895,7 +5895,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-23",
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-30",
     "sub": {
       "part": 0.5,
       "tipo": 1,
@@ -6047,12 +6047,12 @@
       "contra": 1,
       "ticket": 0,
       "eje": 2,
-      "urg": 2
+      "urg": 1
     },
     "subEst": [],
     "scores": {
       "s": 2,
-      "o": 3,
+      "o": 2,
       "e": 1.5
     },
     "estimated": {
@@ -6253,6 +6253,56 @@
       "s": false,
       "o": false,
       "e": false
+    }
+  },
+  {
+    "id": "hpa-global-innovation-challenge-2027",
+    "title": "HPA Global Innovation Challenge 2027 · capital semilla para innovación en salud",
+    "org": "Hospital Partnerships Alliance (HPA), con fondos del BMZ de Alemania y contratos administrados por la GIZ",
+    "product": "cooperacion",
+    "state": "Abierta",
+    "deadline": "2027-01-17",
+    "dateText": "17/01/2027",
+    "dateNote": "La fase de ideas va del 10/11/2026 al 17/01/2027 (23:59 CET, que son las 19:59 en Argentina). Después siguen la evaluación y el desarrollo del proyecto (enero a junio de 2027), la implementación (julio de 2027 a septiembre de 2028) y el escalamiento desde 2028. La oficina de HPA no atiende entre el 19/12/2026 y el 03/01/2027.",
+    "types": [
+      "Financiera"
+    ],
+    "themes": [
+      "Salud",
+      "Ciencia, tecnología e innovación"
+    ],
+    "amount": "Bolsa total de hasta EUR 1,5 millones (unos USD 1,75 millones) que se reparte entre todos los proyectos elegidos; no hay un monto fijo por proyecto y cada uno dura hasta 15 meses.",
+    "objective": "Dar capital semilla a ideas innovadoras que mejoren de forma medible la salud o los sistemas de salud en países de ingreso bajo y medio.",
+    "eligibility": "En la fase de ideas puede postular cualquiera, en todo el mundo: personas, equipos, consorcios o instituciones, sin necesidad de afiliación. Para recibir fondos, los socios contratantes tienen que ser instituciones públicas o sin fines de lucro (hospitales, universidades, ONG, asociaciones profesionales). Las empresas solo pueden sumarse como socias sin financiamiento. Actores de Córdoba pueden postular, porque Argentina es un país de ingreso medio.",
+    "requirements": "Se presenta un Idea Brief en inglés en el portal hpa.grantplatform.com. Desde la fase de desarrollo se necesitan socios de al menos tres países, y quien lidere el proyecto debe ser miembro de HPA (la membresía es gratis). También hay que armar una estrategia de cofinanciamiento, aunque no se exige un porcentaje fijo.",
+    "links": [
+      "https://hpa-international.org/challenge/",
+      "https://hpa.grantplatform.com/"
+    ],
+    "deadlineAt": "2027-01-17T22:59:00Z",
+    "extracted": true,
+    "addedAt": "2026-12-30",
+    "verifiedAt": "2026-12-30",
+    "sub": {
+      "part": 0,
+      "tipo": 1,
+      "contra": 1,
+      "ticket": 0.5,
+      "eje": 4,
+      "urg": 1
+    },
+    "subEst": [
+      "ticket"
+    ],
+    "scores": {
+      "s": 4,
+      "o": 1,
+      "e": 2.5
+    },
+    "estimated": {
+      "s": false,
+      "o": false,
+      "e": true
     }
   }
 ]
