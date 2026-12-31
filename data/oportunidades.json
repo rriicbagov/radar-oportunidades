@@ -132,7 +132,7 @@
       "ticket": 0.5
     },
     "subEst": [],
-    "verifiedAt": "2026-12-24"
+    "verifiedAt": "2026-12-31"
   },
   {
     "id": "fna-refacciones",
@@ -463,7 +463,7 @@
     "subEst": [
       "contra"
     ],
-    "verifiedAt": "2026-12-24"
+    "verifiedAt": "2026-12-31"
   },
   {
     "id": "global-children",
@@ -705,7 +705,7 @@
     "subEst": [
       "contra"
     ],
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-31",
     "deadlineAt": "2027-02-17T16:00:00Z"
   },
   {
@@ -753,7 +753,7 @@
     "subEst": [
       "contra"
     ],
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-31",
     "deadlineAt": "2027-05-04T15:00:00Z"
   },
   {
@@ -800,7 +800,7 @@
     "subEst": [
       "contra"
     ],
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-31",
     "deadlineAt": "2027-11-04T16:00:00Z"
   },
   {
@@ -848,7 +848,7 @@
     "subEst": [
       "contra"
     ],
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-31",
     "deadlineAt": "2027-02-02T16:00:00Z"
   },
   {
@@ -896,7 +896,7 @@
     "subEst": [
       "contra"
     ],
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-31",
     "deadlineAt": "2027-03-04T16:00:00Z"
   },
   {
@@ -945,7 +945,7 @@
     "subEst": [
       "contra"
     ],
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-31",
     "deadlineAt": "2027-04-08T15:00:00Z"
   },
   {
@@ -1043,7 +1043,7 @@
     "subEst": [
       "contra"
     ],
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-31",
     "deadlineAt": "2027-03-04T16:00:00Z"
   },
   {
@@ -1091,7 +1091,7 @@
     "subEst": [
       "contra"
     ],
-    "verifiedAt": "2026-12-24"
+    "verifiedAt": "2026-12-31"
   },
   {
     "id": "eureka-network",
@@ -1186,7 +1186,7 @@
       "ticket": 1
     },
     "subEst": [],
-    "verifiedAt": "2026-12-24"
+    "verifiedAt": "2026-12-31"
   },
   {
     "id": "drk",
@@ -1423,7 +1423,7 @@
     "subEst": [
       "tipo"
     ],
-    "verifiedAt": "2026-12-24"
+    "verifiedAt": "2026-12-31"
   },
   {
     "id": "santander",
@@ -1720,7 +1720,7 @@
       "ticket": 0.5
     },
     "subEst": [],
-    "verifiedAt": "2026-12-24"
+    "verifiedAt": "2026-12-31"
   },
   {
     "id": "learning-for-nature-genero-biodiversidad",
@@ -1767,7 +1767,7 @@
       "ticket": 0.5
     },
     "subEst": [],
-    "verifiedAt": "2026-12-24"
+    "verifiedAt": "2026-12-31"
   },
   {
     "id": "euraxess-researchers-motion",
@@ -1816,7 +1816,7 @@
       "contra",
       "ticket"
     ],
-    "verifiedAt": "2026-12-24"
+    "verifiedAt": "2026-12-31"
   },
   {
     "id": "fid-proyectos-innovacion-desarrollo",
@@ -1999,7 +1999,7 @@
       "e": true
     },
     "extracted": true,
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-31",
     "sub": {
       "eje": 4,
       "urg": 2,
@@ -2386,55 +2386,6 @@
     "subEst": [
       "contra"
     ]
-  },
-  {
-    "id": "diaz-velez-escuelas-2027",
-    "title": "Fortalecimiento de Escuelas Agropecuarias y Rurales 2027",
-    "org": "Fundación Díaz Vélez",
-    "state": "Abierta",
-    "product": "cooperacion",
-    "deadline": "2026-12-30",
-    "dateText": "30/12/2026",
-    "types": [
-      "Financiera"
-    ],
-    "themes": [
-      "Educación",
-      "Desarrollo productivo"
-    ],
-    "amount": "Financiamiento para equipamiento, infraestructura o servicios esenciales. Montos 2027 pendientes de publicación.",
-    "objective": "Apoyar proyectos de enseñanza y producción o mejorar conectividad, agua, energías renovables e instalaciones de escuelas rurales.",
-    "eligibility": "Escuelas rurales o agropecuarias argentinas de gestión pública o privada y de nivel inicial, primario o secundario.",
-    "requirements": "Inscripción institucional en la primera etapa, con cuenta bancaria a nombre de la escuela, la cooperadora escolar o una ONG referente (no se aceptan personas físicas). Las escuelas preseleccionadas presentan un proyecto del 01/02 al 31/03/2027.",
-    "links": [
-      "https://www.fundaciondiazvelez.org.ar/fortalecimiento-escuelas",
-      "https://www.fundaciondiazvelez.org.ar/_files/ugd/ef9f98_eee8ca53812341faa1df9468ed056e2d.pdf"
-    ],
-    "scores": {
-      "s": 4,
-      "o": 1,
-      "e": 2.0
-    },
-    "estimated": {
-      "s": false,
-      "o": false,
-      "e": true
-    },
-    "extracted": true,
-    "verifiedAt": "2026-12-28",
-    "sub": {
-      "eje": 4,
-      "urg": 0,
-      "part": 1,
-      "tipo": 1,
-      "contra": 0.5,
-      "ticket": 0.5
-    },
-    "subEst": [
-      "contra",
-      "ticket"
-    ],
-    "dateNote": "La página oficial indica que la Etapa 1 va del 26/10/2026 al 30/12/2026, aunque el PDF de bases todavía menciona el 21/12/2026; conviene postular antes del 21/12 por las dudas. La Etapa 2 corre del 01/02 al 31/03/2027 y los montos 2027 se publican desde el 01/02/2027."
   },
   {
     "id": "founders-pledge-educacion-empleo",
@@ -4616,7 +4567,7 @@
       "https://www.leekuanyewworldcityprize.gov.sg/faq/"
     ],
     "extracted": true,
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-31",
     "addedAt": "2026-12-04",
     "sub": {
       "eje": 2,
@@ -4667,7 +4618,7 @@
     ],
     "product": "premios",
     "extracted": false,
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-31",
     "addedAt": "2026-12-04",
     "sub": {
       "eje": 2,
@@ -5944,7 +5895,7 @@
     "deadlineAt": "2027-04-19T21:59:00Z",
     "extracted": true,
     "addedAt": "2026-12-24",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-31",
     "sub": {
       "part": 0.5,
       "tipo": 0.5,
@@ -5991,7 +5942,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-24",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-31",
     "sub": {
       "part": 0.5,
       "tipo": 1,
@@ -6010,7 +5961,9 @@
       "s": false,
       "o": false,
       "e": false
-    }
+    },
+    "hidden": true,
+    "reviewNote": "31/12/2026: la página oficial no confirma la apertura en febrero de 2027; solo indica que el próximo ciclo abrirá a mediados de la primavera boreal, sin fecha. Reactivar cuando se publique la apertura."
   },
   {
     "id": "gasa-arquitectura-sostenible-2028",
@@ -6297,6 +6250,150 @@
     "scores": {
       "s": 4,
       "o": 1,
+      "e": 2.5
+    },
+    "estimated": {
+      "s": false,
+      "o": false,
+      "e": true
+    }
+  },
+  {
+    "id": "prince-claus-seed-awards-2027",
+    "title": "Prince Claus Seed Awards 2027 · Apoyo a artistas y gestores culturales emergentes",
+    "org": "Prince Claus Fund (Países Bajos)",
+    "product": "premios",
+    "state": "Abierta",
+    "deadline": "2027-01-11",
+    "dateText": "11/01/2027",
+    "dateNote": "Cierra el lunes 11/01/2027 a las 17:00 hora de Ámsterdam (CET), que son las 13:00 en Córdoba. La convocatoria puede cerrarse antes si se reciben 2.000 postulaciones. Los resultados se esperan para mediados de julio de 2027.",
+    "types": [
+      "Financiera"
+    ],
+    "themes": [
+      "Cultura"
+    ],
+    "amount": "EUR 5.000 por persona seleccionada (aprox. USD 5.800). Se otorgan alrededor de 100 por año.",
+    "objective": "Entregar fondos de libre uso, basados en la confianza, a artistas y gestores culturales que recién empiezan y cuya práctica aborda temas sociales o políticos de su entorno.",
+    "eligibility": "Personas que trabajan en arte o cultura, con entre 1 y 5 años de práctica profesional (sin contar los años de estudio) y con poco o ningún apoyo institucional. Deben ser de un país elegible, vivir y trabajar en él. Argentina está en la lista. No hay límite de edad. Quienes ya recibieron el premio no pueden volver a postular.",
+    "requirements": "Se postula en línea en la plataforma del fondo. Hay que presentar muestras de trabajo, CV, una carta de referencia firmada y un pitch en video o audio de hasta 3 minutos. No financia becas académicas ni investigación académica.",
+    "links": [
+      "https://princeclausfund.nl/awards-and-programmes/seed-award/2027-call-for-applications",
+      "https://princeclausfund.nl/awards-and-programmes/eligible-countries",
+      "https://princeclausfund.awardsplatform.com"
+    ],
+    "deadlineAt": "2027-01-11T16:00:00Z",
+    "extracted": true,
+    "addedAt": "2026-12-31",
+    "verifiedAt": "2026-12-31",
+    "sub": {
+      "part": 1,
+      "tipo": 1,
+      "contra": 1,
+      "ticket": 0.5,
+      "eje": 2,
+      "urg": 1
+    },
+    "subEst": [],
+    "scores": {
+      "s": 2,
+      "o": 2,
+      "e": 2.5
+    },
+    "estimated": {
+      "s": false,
+      "o": false,
+      "e": false
+    }
+  },
+  {
+    "id": "iese-public-sector-awards-2027",
+    "title": "Premios iESE a la Transformación del Sector Público 2027 · Reconocimiento a la innovación en gobiernos",
+    "org": "iESE (Improvement & Efficiency Social Enterprise), Reino Unido",
+    "product": "premios",
+    "state": "Abierta",
+    "deadline": "2027-01-15",
+    "dateText": "15/01/2027",
+    "dateNote": "Cierra el viernes 15/01/2027 a las 17:00. La página no indica el huso, aunque es presumiblemente hora del Reino Unido (GMT), es decir, las 14:00 en Córdoba. Los finalistas se notifican alrededor del 01/02/2027 y la ceremonia es el 03/03/2027.",
+    "types": [
+      "Técnica"
+    ],
+    "themes": [
+      "Otras"
+    ],
+    "amount": "Sin premio en dinero: medallas de oro, plata o bronce, dos entradas gratis a la ceremonia para los finalistas y certificados de excelencia",
+    "objective": "Destacar iniciativas de organismos públicos que transformaron y mejoraron sus servicios.",
+    "eligibility": "Organismos del sector público del Reino Unido y de otros países, como gobiernos locales y otras entidades públicas. El gobierno de Córdoba y sus municipios pueden postular con el formulario internacional. Algunas categorías son solo para el Reino Unido.",
+    "requirements": "Completar el formulario de nominación internacional con una descripción de la iniciativa y evidencia de su innovación y su impacto. Se pueden enviar varias nominaciones.",
+    "links": [
+      "https://iese.org.uk/awards/",
+      "https://landing.iese.org.uk/form/iese-awards-2027-international-nomination-form.html"
+    ],
+    "extracted": true,
+    "addedAt": "2026-12-31",
+    "verifiedAt": "2026-12-31",
+    "sub": {
+      "part": 1,
+      "tipo": 0,
+      "contra": 1,
+      "ticket": 0,
+      "eje": 0,
+      "urg": 1
+    },
+    "subEst": [],
+    "scores": {
+      "s": 0,
+      "o": 2,
+      "e": 1
+    },
+    "estimated": {
+      "s": false,
+      "o": false,
+      "e": false
+    }
+  },
+  {
+    "id": "mpiwg-first-research-article-2027",
+    "title": "Becas \"First Research Article\" del MPIWG 2027 · Estadía en Berlín para doctorandos en historia de la ciencia",
+    "org": "Max Planck Institute for the History of Science (MPIWG), Berlín",
+    "product": "becas",
+    "state": "Abierta",
+    "deadline": "2027-01-15",
+    "dateText": "15/01/2027",
+    "dateNote": "Cierra el 15/01/2027 a las 23:59 CET, que son las 19:59 en Córdoba. La beca dura seis meses, del 01/09/2027 al 28/02/2028.",
+    "types": [
+      "Financiera"
+    ],
+    "themes": [
+      "Ciencia, tecnología e innovación",
+      "Educación"
+    ],
+    "amount": "Estipendio mensual durante 6 meses según la escala de la Sociedad Max Planck. El aviso no publica el monto.",
+    "objective": "Que doctorandos del Sur Global preparen en Berlín su primer artículo científico individual en inglés.",
+    "eligibility": "Doctorandos inscriptos en instituciones de Asia, África o América Latina, por ejemplo de universidades argentinas, que ya hayan terminado la investigación de archivo de su tesis. Deben seguir inscriptos durante toda la beca.",
+    "requirements": "La investigación debe ser en historia de la ciencia, la tecnología o la medicina, o en estudios CTS. Se presenta en línea y en inglés: carta, constancia de inscripción, resumen de la tesis, CV, propuesta de artículo, muestra de escritura y una carta de recomendación del director.",
+    "links": [
+      "https://www.mpg.de/27012389/first-research-article-fellowship-program",
+      "https://www.mpiwg-berlin.mpg.de/job-position/first-research-article-fellowship-program"
+    ],
+    "deadlineAt": "2027-01-15T22:59:00Z",
+    "extracted": true,
+    "addedAt": "2026-12-31",
+    "verifiedAt": "2026-12-31",
+    "sub": {
+      "part": 1,
+      "tipo": 1,
+      "contra": 1,
+      "ticket": 0.5,
+      "eje": 4,
+      "urg": 1
+    },
+    "subEst": [
+      "ticket"
+    ],
+    "scores": {
+      "s": 4,
+      "o": 2,
       "e": 2.5
     },
     "estimated": {
