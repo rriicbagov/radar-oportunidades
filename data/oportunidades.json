@@ -1,51 +1,5 @@
 [
   {
-    "id": "conabip-gestion",
-    "title": "Gestión de las Bibliotecas 2026",
-    "org": "Secretaría de Cultura de la Nación y CONABIP",
-    "state": "Abierta",
-    "deadline": "2026-12-31",
-    "dateText": "Adhesión sin fecha límite · ejercicio 2026",
-    "types": [
-      "Financiera"
-    ],
-    "themes": [
-      "Cultura"
-    ],
-    "amount": "No especificado",
-    "objective": "Solventar gastos habituales y fortalecer la autonomía, capacidad de gestión e inserción comunitaria de bibliotecas populares.",
-    "eligibility": "Bibliotecas populares registradas en CONABIP de todo el país.",
-    "requirements": "Presentar la solicitud del ejercicio 2026 por TAD. Mantener la regularidad institucional y el alta de beneficiario, contar con las rendiciones 2025 aprobadas y tener al día las demás líneas. Las bibliotecas que ya presentaron la solicitud no deben repetirla.",
-    "scores": {
-      "s": 2,
-      "o": 1,
-      "e": 2.5
-    },
-    "estimated": {
-      "s": false,
-      "o": false,
-      "e": true
-    },
-    "links": [
-      "https://www.conabip.gob.ar/content/recursos-para-la-gesti%C3%B3n-de-las-bibliotecas-2026"
-    ],
-    "extracted": false,
-    "product": "cooperacion",
-    "verifiedAt": "2026-12-28",
-    "dateNote": "La ficha corresponde al ejercicio 2026. La CONABIP no fija un día límite para adherirse.",
-    "sub": {
-      "eje": 2,
-      "urg": 0,
-      "part": 1,
-      "tipo": 1,
-      "contra": 1,
-      "ticket": 0.5
-    },
-    "subEst": [
-      "ticket"
-    ]
-  },
-  {
     "id": "fna-industrias",
     "title": "Línea de préstamos para Industrias Culturales",
     "org": "Fondo Nacional de las Artes",
@@ -1426,51 +1380,6 @@
     "verifiedAt": "2026-12-31"
   },
   {
-    "id": "santander",
-    "title": "Curso Abre tus sentidos: Discapacidad, Inclusión y Empleo",
-    "org": "Fundación Universia · Santander Open Academy",
-    "state": "Abierta",
-    "deadline": "2026-12-31",
-    "dateText": "31/12/2026",
-    "types": [
-      "Técnica"
-    ],
-    "themes": [
-      "Educación",
-      "Otras"
-    ],
-    "amount": "Curso virtual gratuito de ocho horas, con certificado al finalizar.",
-    "objective": "Formar en inclusión laboral, accesibilidad, marcos internacionales y estrategias ESG mediante una experiencia inmersiva.",
-    "eligibility": "Personas mayores de 18 años de cualquier país.",
-    "requirements": "Registro e inscripción en la plataforma de Santander Open Academy. Se cursa desde una computadora: no funciona en teléfonos ni tabletas.",
-    "scores": {
-      "s": 2,
-      "o": 1,
-      "e": 2
-    },
-    "estimated": {
-      "s": false,
-      "o": false,
-      "e": false
-    },
-    "links": [
-      "https://app.santanderopenacademy.com/es/course/abre-tus-sentidos-discapacidad-inclusion-empleo",
-      "https://www.fundacionuniversia.net/es/formacion/esg-abre-tus-sentidos-discapacidad-inclusion-empleo.html"
-    ],
-    "extracted": false,
-    "product": "becas",
-    "verifiedAt": "2026-12-28",
-    "sub": {
-      "eje": 2,
-      "urg": 0,
-      "part": 1,
-      "tipo": 1,
-      "contra": 1,
-      "ticket": 0
-    },
-    "subEst": []
-  },
-  {
     "id": "fondo-vela",
     "title": "Fondo de Impacto VELA",
     "org": "CAF, Sonen Capital y Fondo de Fondos",
@@ -1916,54 +1825,6 @@
     "reviewNote": "19/12/2026: el Fondo de Respuesta a Crisis de CIVICUS, que comparte estas subvenciones, anuncia una pausa en nuevas solicitudes hasta principios de 2027. Reactivar cuando se confirme la reapertura."
   },
   {
-    "id": "hawkwatch-global-raptor-grant-2026",
-    "title": "Global Raptor Research and Conservation Grant 2026",
-    "org": "HawkWatch International",
-    "product": "cooperacion",
-    "state": "Abierta",
-    "deadline": "2026-12-31",
-    "dateText": "31/12/2026",
-    "dateNote": "Cierra el 31/12/2026 a las 23:59 de la zona de montaña de EE. UU. (03:59 del 01/01/2027 en Córdoba).",
-    "types": [
-      "Financiera"
-    ],
-    "themes": [
-      "Ambiente y Economía Circular",
-      "Ciencia, tecnología e innovación"
-    ],
-    "amount": "Hasta USD 3.500 por proyecto; hasta tres proyectos por año",
-    "objective": "Apoyar investigación y conservación local de rapaces amenazadas o poco estudiadas.",
-    "eligibility": "Ciudadanos o residentes permanentes del país del proyecto, asociados a ONG o universidad registrada localmente; proyectos fuera de EE.UU., Canadá y Europa.",
-    "requirements": "Especie prioritaria según RCPI-EDGE; solicitud en inglés y resultados completados en 18 meses; institución receptora de los fondos.",
-    "links": [
-      "https://hawkwatch.org/investing-in-others/grrcg/"
-    ],
-    "scores": {
-      "s": 4,
-      "o": 1,
-      "e": 2.0
-    },
-    "estimated": {
-      "s": false,
-      "o": false,
-      "e": true
-    },
-    "extracted": true,
-    "verifiedAt": "2026-12-28",
-    "deadlineAt": "2027-01-01T06:59:00Z",
-    "sub": {
-      "eje": 4,
-      "urg": 0,
-      "part": 1,
-      "tipo": 1,
-      "contra": 0.5,
-      "ticket": 0.5
-    },
-    "subEst": [
-      "contra"
-    ]
-  },
-  {
     "id": "animal-welfare-travel-training-2027",
     "title": "Science for Animal Welfare · Viajes, formación y eventos",
     "org": "Science for Animal Welfare",
@@ -2204,96 +2065,6 @@
     "subEst": []
   },
   {
-    "id": "registro-mercados-artesanales-2026",
-    "title": "Registro Argentino de Mercados Artesanales 2026",
-    "org": "Secretaría de Cultura de la Nación",
-    "product": "cooperacion",
-    "state": "Abierta",
-    "deadline": "2026-12-31",
-    "dateText": "31/12/2026",
-    "dateNote": "Inscripción hasta 31/12/2026. Admite áreas provinciales y municipales.",
-    "types": [
-      "Técnica"
-    ],
-    "themes": [
-      "Cultura",
-      "Desarrollo productivo"
-    ],
-    "amount": "Registro y visibilidad institucional; no es una subvención monetaria.",
-    "objective": "Registrar mercados artesanales, producir indicadores federales y fortalecer articulación y circulación de productos del sector.",
-    "eligibility": "Mercados artesanales, áreas gubernamentales provinciales y municipales, equipos técnicos y espacios de comercialización.",
-    "requirements": "Inscripción y documentación conforme a las bases oficiales enlazadas.",
-    "scores": {
-      "s": 4,
-      "o": 1,
-      "e": 1
-    },
-    "estimated": {
-      "s": false,
-      "o": false,
-      "e": false
-    },
-    "links": [
-      "https://www.argentina.gob.ar/cultura/convocatorias/16797"
-    ],
-    "extracted": true,
-    "verifiedAt": "2026-12-28",
-    "sub": {
-      "eje": 4,
-      "urg": 0,
-      "part": 1,
-      "tipo": 0,
-      "contra": 1,
-      "ticket": 0
-    },
-    "subEst": []
-  },
-  {
-    "id": "red-federal-teatros-2026",
-    "title": "Red Federal de Teatros · Adhesión de salas 2026",
-    "org": "Secretaría de Cultura de la Nación · Teatro Nacional Cervantes",
-    "product": "cooperacion",
-    "state": "Abierta",
-    "deadline": "2026-12-31",
-    "dateText": "31/12/2026",
-    "dateNote": "La inscripción permanece abierta durante todo 2026.",
-    "types": [
-      "Técnica"
-    ],
-    "themes": [
-      "Cultura",
-      "Educación"
-    ],
-    "amount": "Capacitaciones, asesorías y articulación; sin aporte monetario anunciado",
-    "objective": "Fortalecer gestión, infraestructura, producción y circulación de las salas mediante una red federal.",
-    "eligibility": "Salas existentes de gestión provincial, municipal, universitaria pública o de colectividades, fuera del alcance de la Ley Nacional del Teatro 24.800. No se admiten salas nuevas por construir o inaugurar.",
-    "requirements": "El responsable debe registrar su persona y el espacio en el Registro Federal de Cultura mediante Somos Cultura, solicitar adhesión y adjuntar información técnica y documentación respaldatoria.",
-    "links": [
-      "https://www.argentina.gob.ar/cultura/convocatorias/16690"
-    ],
-    "scores": {
-      "s": 2,
-      "o": 1,
-      "e": 2.5
-    },
-    "estimated": {
-      "s": false,
-      "o": false,
-      "e": false
-    },
-    "extracted": true,
-    "verifiedAt": "2026-12-28",
-    "sub": {
-      "eje": 2,
-      "urg": 0,
-      "part": 1,
-      "tipo": 1,
-      "contra": 1,
-      "ticket": 0.5
-    },
-    "subEst": []
-  },
-  {
     "id": "iki-medium-grants-2026",
     "title": "IKI Medium Grants 2026",
     "org": "Iniciativa Internacional del Clima (IKI)",
@@ -2327,7 +2098,7 @@
       "e": true
     },
     "extracted": true,
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2027-01-01",
     "deadlineAt": "2027-01-12T10:59:00Z",
     "sub": {
       "eje": 2,
@@ -2516,7 +2287,7 @@
       "e": false
     },
     "extracted": true,
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2027-01-01",
     "sub": {
       "eje": 2,
       "urg": 1,
@@ -2562,7 +2333,7 @@
       "e": false
     },
     "extracted": true,
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2027-01-01",
     "sub": {
       "eje": 2,
       "urg": 1,
@@ -2608,7 +2379,7 @@
       "e": true
     },
     "extracted": true,
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2027-01-01",
     "sub": {
       "eje": 4,
       "urg": 2,
@@ -2694,7 +2465,7 @@
     ],
     "scores": {
       "s": 2,
-      "o": 2,
+      "o": 1,
       "e": 2.5
     },
     "estimated": {
@@ -2703,11 +2474,11 @@
       "e": false
     },
     "extracted": true,
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2027-01-01",
     "dateNote": "Inscripción hasta el 10/01/2027. Los equipos registrados pueden entregar la propuesta hasta el 31/01/2027.",
     "sub": {
       "eje": 2,
-      "urg": 1,
+      "urg": 0,
       "part": 1,
       "tipo": 1,
       "contra": 1,
@@ -2749,7 +2520,7 @@
       "e": false
     },
     "extracted": true,
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2027-01-01",
     "sub": {
       "eje": 4,
       "urg": 1,
@@ -2793,7 +2564,7 @@
       "e": false
     },
     "extracted": true,
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2027-01-01",
     "dateNote": "Cierra el 1 de febrero a las 23:59 UTC−12, el 2 de febrero a las 08:59 en Córdoba.",
     "deadlineAt": "2027-02-02T11:59:00Z",
     "sub": {
@@ -2854,155 +2625,13 @@
     "subEst": []
   },
   {
-    "id": "caf-pyme-verde-2026",
-    "title": "Pyme verde y socialmente sostenible",
-    "org": "CAF · Banco de Desarrollo de América Latina y el Caribe",
-    "product": "becas",
-    "state": "Abierta",
-    "deadline": "2026-12-31",
-    "dateText": "31/12/2026",
-    "dateNote": "Último día de inscripción publicado por CAF. Hora sin especificar.",
-    "types": [
-      "Técnica"
-    ],
-    "themes": [
-      "Educación",
-      "Desarrollo productivo",
-      "Desarrollo sostenible",
-      "Ambiente y Economía Circular"
-    ],
-    "amount": "Formación virtual gratuita.",
-    "objective": "Incorporar criterios ambientales, sociales y de gobernanza al modelo de negocio de una pyme.",
-    "eligibility": "Emprendedores y profesionales interesados en la gestión sostenible de pequeñas y medianas empresas.",
-    "requirements": "Inscripción directa con cuenta en Capacitaciones CAF. Curso virtual en español.",
-    "links": [
-      "https://www.caf.com/es/capacitaciones/pyme-verde-y-socialmente-sostenible-retos-y-oportunidades/"
-    ],
-    "scores": {
-      "s": 4,
-      "o": 1,
-      "e": 2.5
-    },
-    "estimated": {
-      "s": false,
-      "o": false,
-      "e": false
-    },
     "extracted": true,
-    "verifiedAt": "2026-12-28",
-    "sub": {
-      "eje": 4,
-      "urg": 0,
-      "part": 1,
-      "tipo": 1,
-      "contra": 1,
-      "ticket": 0.5
-    },
-    "subEst": []
-  },
-  {
-    "id": "caf-cadenas-clusteres-2026",
-    "title": "Cadenas productivas y clústeres",
-    "org": "CAF · Banco de Desarrollo de América Latina y el Caribe",
-    "product": "becas",
-    "state": "Abierta",
-    "deadline": "2026-12-31",
-    "dateText": "31/12/2026",
-    "dateNote": "Último día de inscripción publicado por CAF. Hora sin especificar.",
-    "types": [
-      "Técnica"
-    ],
-    "themes": [
-      "Educación",
-      "Desarrollo productivo",
-      "Desarrollo sostenible",
-      "Ambiente y Economía Circular"
-    ],
-    "amount": "Formación virtual gratuita.",
-    "objective": "Identificar cadenas de valor y oportunidades de asociación entre pymes.",
-    "eligibility": "Emprendedores y equipos de pymes interesados en la integración productiva.",
-    "requirements": "Inscripción directa con cuenta en Capacitaciones CAF. Curso virtual en español.",
-    "links": [
-      "https://www.caf.com/es/capacitaciones/cadenas-productivas-y-clusteres-como-se-beneficia-mi-pyme-de-la-integracion-productiva/"
-    ],
-    "scores": {
-      "s": 4,
-      "o": 1,
-      "e": 2.5
-    },
-    "estimated": {
-      "s": false,
-      "o": false,
-      "e": false
-    },
-    "extracted": true,
-    "verifiedAt": "2026-12-28",
-    "sub": {
-      "eje": 4,
-      "urg": 0,
-      "part": 1,
-      "tipo": 1,
-      "contra": 1,
-      "ticket": 0.5
-    },
-    "subEst": []
-  },
-  {
-    "id": "caf-riesgos-ambientales-2026",
-    "title": "Gestión de riesgos ambientales y sociales para instituciones financieras",
-    "org": "CAF · Banco de Desarrollo de América Latina y el Caribe",
-    "product": "becas",
-    "state": "Abierta",
-    "deadline": "2026-12-31",
-    "dateText": "31/12/2026",
-    "dateNote": "Último día de inscripción publicado por CAF. Hora sin especificar.",
-    "types": [
-      "Técnica"
-    ],
-    "themes": [
-      "Educación",
-      "Desarrollo productivo",
-      "Desarrollo sostenible",
-      "Ambiente y Economía Circular"
-    ],
-    "amount": "Formación virtual gratuita.",
-    "objective": "Incorporar los riesgos ambientales y sociales al análisis de las operaciones financieras.",
-    "eligibility": "Profesionales financieros y de sostenibilidad, analistas de riesgos, funcionarios y estudiantes.",
-    "requirements": "Inscripción directa con cuenta en Capacitaciones CAF. Curso virtual en español.",
-    "links": [
-      "https://www.caf.com/es/capacitaciones/mooc-gestion-de-riesgos-ambientales-y-sociales-para-instituciones-financieras/",
-      "https://www.caf.com/en/courses/environmental-and-social-risk-management-for-financial-institutions/"
-    ],
-    "scores": {
-      "s": 4,
-      "o": 1,
-      "e": 2.5
-    },
-    "estimated": {
-      "s": false,
-      "o": false,
-      "e": false
-    },
-    "extracted": true,
-    "verifiedAt": "2026-12-28",
-    "sub": {
-      "eje": 4,
-      "urg": 0,
-      "part": 1,
-      "tipo": 1,
-      "contra": 1,
-      "ticket": 0.5
-    },
-    "subEst": []
-  },
-  {
-    "extracted": true,
-    "verifiedAt": "2026-12-30",
+    "verifiedAt": "2027-01-01",
     "addedAt": "2026-11-25",
     "id": "alemania-microproyectos-2027",
     "title": "Microproyectos 2027 · Fondo anual de la Embajada de Alemania",
     "org": "Embajada de la República Federal de Alemania en Buenos Aires",
-    "state": "Próxima apertura",
+    "state": "Abierta",
     "deadline": "2027-03-31",
     "dateText": "Recepción del 1/1/2027 al 31/03/2027",
     "dateNote": "Las bases fijan la recepción del 1/1 al 31/3 de cada año; los documentos no mencionan 2027 de forma expresa. Resultados en abril y ejecución hasta el 31/12.",
@@ -3095,7 +2724,7 @@
   },
   {
     "extracted": true,
-    "verifiedAt": "2026-12-30",
+    "verifiedAt": "2027-01-01",
     "addedAt": "2026-11-25",
     "id": "tinker-institucional-2027",
     "title": "Subvenciones Institucionales 2027 · Gobernanza democrática y educación",
@@ -3295,7 +2924,7 @@
   },
   {
     "extracted": true,
-    "verifiedAt": "2026-12-30",
+    "verifiedAt": "2027-01-01",
     "addedAt": "2026-11-26",
     "estimated": {
       "s": false,
@@ -3310,7 +2939,7 @@
     "id": "global-food-system-challenge-2027",
     "title": "Global Food System Challenge 2027 · Seeding The Future",
     "org": "Welthungerhilfe y Seeding The Future Foundation",
-    "state": "Próxima apertura",
+    "state": "Abierta",
     "deadline": "2027-02-15",
     "dateText": "Postulación del 1/1/2027 al 15/2/2027",
     "dateNote": "Sexta edición. Resultados: Seed Grants en junio de 2027; Growth Grants y Gran Premio en julio de 2027.",
@@ -3422,11 +3051,11 @@
       "https://initiatives.weforum.org/technology-pioneers/criteria"
     ],
     "extracted": true,
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2027-01-01",
     "addedAt": "2026-11-29",
     "sub": {
       "eje": 4,
-      "urg": 2,
+      "urg": 1,
       "part": 1,
       "tipo": 0,
       "contra": 1,
@@ -3435,7 +3064,7 @@
     "subEst": [],
     "scores": {
       "s": 4,
-      "o": 3,
+      "o": 2,
       "e": 1
     },
     "estimated": {
@@ -3480,7 +3109,7 @@
       "e": false
     },
     "extracted": true,
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2027-01-01",
     "addedAt": "2026-11-29",
     "sub": {
       "eje": 2,
@@ -4069,54 +3698,6 @@
     }
   },
   {
-    "id": "carrot-ventures-agrifood-challenge",
-    "title": "Desafío Carrot Ventures–XPRIZE Canada · Premio a innovación agroalimentaria",
-    "org": "Carrot Ventures (con XPRIZE Canada Hub)",
-    "product": "premios",
-    "state": "Abierta",
-    "deadline": "2026-12-31",
-    "dateText": "31/12/2026",
-    "dateNote": "Período de competencia del 6 de octubre al 31 de diciembre de 2026, sin hora de cierre indicada. Evaluación de finalistas y anuncio de ganadores previstos para enero de 2027.",
-    "types": [
-      "Mixta"
-    ],
-    "themes": [
-      "Desarrollo productivo",
-      "Ciencia, tecnología e innovación",
-      "Emprendedurismo"
-    ],
-    "amount": "USD 150.000 de premio, más una posible inversión posterior de hasta USD 1,5 millones sujeta a due diligence",
-    "objective": "Premiar e impulsar tecnologías agroalimentarias que reduzcan pérdidas y mejoren la productividad con menos insumos, y llevarlas al mercado.",
-    "eligibility": "Startups, investigadores, innovadores independientes, oficinas de transferencia tecnológica, empresas y productores. La convocatoria es global y el formulario no excluye a Argentina, aunque la evaluación pondera la aplicación en Canadá.",
-    "requirements": "Hay que elegir una de dos líneas: Food Innovation o Produce More with Less. El formulario en línea pide describir la innovación, su propiedad intelectual, su etapa de desarrollo, el problema que resuelve y cómo beneficiaría al agro canadiense.",
-    "links": [
-      "https://carrotventures.com/xprize-challenge/",
-      "https://carrotventures.com/xprize-application/"
-    ],
-    "extracted": true,
-    "addedAt": "2026-12-03",
-    "verifiedAt": "2026-12-28",
-    "sub": {
-      "part": 1,
-      "tipo": 1,
-      "contra": 1,
-      "ticket": 1,
-      "eje": 4,
-      "urg": 0
-    },
-    "subEst": [],
-    "scores": {
-      "s": 4,
-      "o": 1,
-      "e": 3
-    },
-    "estimated": {
-      "s": false,
-      "o": false,
-      "e": false
-    }
-  },
-  {
     "id": "bayer-women-entrepreneurship-prize-2027",
     "title": "Premio Bayer Foundation a Mujeres Emprendedoras 2027 · Salud y seguridad alimentaria",
     "org": "Bayer Foundation",
@@ -4198,12 +3779,12 @@
       "contra": 1,
       "ticket": 0.5,
       "eje": 4,
-      "urg": 2
+      "urg": 1
     },
     "subEst": [],
     "scores": {
       "s": 4,
-      "o": 3,
+      "o": 2,
       "e": 2.5
     },
     "estimated": {
@@ -4252,52 +3833,6 @@
     "scores": {
       "s": 4,
       "o": 3,
-      "e": 3
-    },
-    "estimated": {
-      "s": false,
-      "o": false,
-      "e": false
-    }
-  },
-  {
-    "id": "sfaw-centennial-prize-2027",
-    "title": "Premio Centenario de Investigación de Science for Animal Welfare · Proyectos sobre bienestar animal",
-    "org": "Science for Animal Welfare (ex UFAW)",
-    "product": "premios",
-    "state": "Abierta",
-    "deadline": "2026-12-31",
-    "dateText": "31/12/2026",
-    "dateNote": "La nota conceptual vence el 31/12/2026, sin hora indicada. Los preseleccionados reciben la invitación hasta el 28/02/2027 y presentan la propuesta completa hasta el 15/05/2027, puede haber entrevistas y el fallo se espera para fines de agosto de 2027. Los proyectos empezarían a fines de 2027 o comienzos de 2028.",
-    "types": [
-      "Financiera"
-    ],
-    "themes": [
-      "Ciencia, tecnología e innovación",
-      "Desarrollo sostenible"
-    ],
-    "amount": "Hasta GBP 250.000 (aprox. USD 330.000) para proyectos de 2 a 4 años. Cubre salarios y costos de investigación, en general no overheads.",
-    "objective": "Financiar una investigación científica rigurosa que resuelva un problema importante de bienestar animal o una pregunta fundamental del área.",
-    "eligibility": "Investigadores de cualquier país, Argentina incluida, vinculados a una institución de investigación que pueda alojar el proyecto y administrar fondos en libras.",
-    "requirements": "En la primera etapa se presenta una nota conceptual en línea, con CV, publicaciones y presupuesto resumido, y con aval de la institución anfitriona. El proyecto debe cumplir las normas éticas y locales que correspondan.",
-    "links": [
-      "https://scienceforanimalwelfare.org/award/centenary-research-award/"
-    ],
-    "extracted": true,
-    "addedAt": "2026-12-03",
-    "verifiedAt": "2026-12-28",
-    "sub": {
-      "part": 0.5,
-      "tipo": 1,
-      "contra": 1,
-      "ticket": 1,
-      "eje": 4,
-      "urg": 0
-    },
-    "subEst": [],
-    "scores": {
-      "s": 4,
-      "o": 0.5,
       "e": 3
     },
     "estimated": {
@@ -4669,11 +4204,11 @@
     ],
     "product": "premios",
     "extracted": false,
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2027-01-01",
     "addedAt": "2026-12-04",
     "sub": {
       "eje": 2,
-      "urg": 2,
+      "urg": 1,
       "part": 0.5,
       "tipo": 0.5,
       "contra": 1,
@@ -4685,7 +4220,7 @@
     ],
     "scores": {
       "s": 2,
-      "o": 2.5,
+      "o": 1.5,
       "e": 2.0
     },
     "estimated": {
@@ -4722,7 +4257,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-05",
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2027-01-01",
     "sub": {
       "part": 0,
       "tipo": 1,
@@ -4773,19 +4308,19 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-05",
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2027-01-01",
     "sub": {
       "part": 1,
       "tipo": 1,
       "contra": 1,
       "ticket": 1,
       "eje": 2,
-      "urg": 2
+      "urg": 1
     },
     "subEst": [],
     "scores": {
       "s": 2,
-      "o": 3,
+      "o": 2,
       "e": 3
     },
     "estimated": {
@@ -5023,12 +4558,12 @@
       "contra": 1,
       "ticket": 0,
       "eje": 4,
-      "urg": 2
+      "urg": 1
     },
     "subEst": [],
     "scores": {
       "s": 4,
-      "o": 3,
+      "o": 2,
       "e": 1
     },
     "estimated": {
@@ -5212,7 +4747,7 @@
     "deadlineAt": "2027-03-30T02:59:00Z",
     "extracted": true,
     "addedAt": "2026-12-18",
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2027-01-01",
     "sub": {
       "part": 1,
       "tipo": 1,
@@ -5261,7 +4796,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-18",
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2027-01-01",
     "sub": {
       "part": 1,
       "tipo": 0,
@@ -5275,106 +4810,6 @@
       "s": 2,
       "o": 2,
       "e": 1
-    },
-    "estimated": {
-      "s": false,
-      "o": false,
-      "e": false
-    }
-  },
-  {
-    "id": "itec-eficiencia-energetica-2027",
-    "title": "ITEC · La eficiencia energética como primer combustible · febrero 2027",
-    "org": "Gobierno de la India (ITEC) · Escuela de Negocios NTPC",
-    "product": "becas",
-    "state": "Abierta",
-    "deadline": "2026-12-31",
-    "dateText": "31/12/2026",
-    "dateNote": "El curso se dicta en la India del 15/02 al 19/02/2027. El boletín de becas de la Provincia de Buenos Aires fija el 28/12/2026 como cierre para sus postulantes. Desde Córdoba se postula por el punto focal provincial o directo ante la DNCIN, y el instructivo ITEC 2026 pide que el legajo llegue a más tardar 45 días antes del inicio (01/01/2027, feriado), así que conviene enviarlo hasta el 31/12/2026. Confirmar el plazo en becasinternacionales@mrecic.gov.ar.",
-    "types": [
-      "Mixta"
-    ],
-    "themes": [
-      "Ambiente y Economía Circular",
-      "Desarrollo sostenible",
-      "Desarrollo productivo"
-    ],
-    "amount": "Curso, pasaje Ezeiza–India ida y vuelta, traslados internos, alojamiento, comidas, estipendio para gastos y atención médica de urgencia en hospitales públicos indios (se recomienda sumar un seguro de viaje).",
-    "objective": "Mostrar cómo la India usa la eficiencia energética: normas y etiquetado, compras agregadas (UJALA, SLNP), códigos de edificación eficiente, rehabilitación energética y financiamiento para pymes con fondos climáticos y empresas de servicios energéticos (ESCO).",
-    "eligibility": "Profesionales argentinos de 25 a 45 años (salvo que el curso fije otra edad), con experiencia laboral en el tema, inglés práctico y aptitud médica. Dirigido a funcionarios públicos y privados, universidades y cámaras empresarias, con experiencia laboral en el área.",
-    "requirements": "Enviar en un solo PDF a becasinternacionales@mrecic.gov.ar y becasbilaterales@mrecic.gov.ar (o por el punto focal provincial): nota de solicitud DNCIN 2026; aval de la institución donde trabaja (o dos cartas de autoridades académicas); formulario ITEC en línea, en inglés, impreso y con el informe médico firmado; pasaporte vigente hasta 6 meses después del curso; títulos; certificado de inglés; CV en inglés y certificado de vacuna contra la fiebre amarilla. No se puede postular a dos cursos a la vez.",
-    "links": [
-      "https://www.argentina.gob.ar/educacion/campusargentinaglobal/becas-extranjero/itec-india",
-      "https://www.cancilleria.gob.ar/userfiles/ut/instructivo_itec_-_2026.pdf",
-      "https://www.itecgoi.in/applicant-country?salt3=bxlovaKGMXS8SpOYOPDCxv+G5LLBQb5TtgBAS071K2Q=&salt=3cOF5WFq09yE19rWLz4t6g==&salt2=3+fIymD4Yhuwh98Ax2fauA=="
-    ],
-    "reviewNote": "Datos del curso tomados del boletín provincial del 17/12/2026; el portal ITEC no pudo abrirse para confirmarlos. El plazo sale del instructivo ITEC 2026 de Cancillería.",
-    "extracted": true,
-    "addedAt": "2026-12-18",
-    "verifiedAt": "2026-12-18",
-    "sub": {
-      "eje": 4,
-      "part": 1,
-      "tipo": 1,
-      "contra": 1,
-      "ticket": 0.5,
-      "urg": 0
-    },
-    "subEst": [],
-    "scores": {
-      "s": 4,
-      "o": 1,
-      "e": 2.5
-    },
-    "estimated": {
-      "s": false,
-      "o": false,
-      "e": false
-    }
-  },
-  {
-    "id": "itec-pymes-innovacion-2027",
-    "title": "ITEC · Pymes globales con gestión estratégica de la innovación · febrero 2027",
-    "org": "Gobierno de la India (ITEC) · Instituto Internacional de Investigación de Cultivos para los Trópicos Semiáridos (ICRISAT)",
-    "product": "becas",
-    "state": "Abierta",
-    "deadline": "2026-12-31",
-    "dateText": "31/12/2026",
-    "dateNote": "El curso se dicta en la India del 15/02 al 26/02/2027. El boletín de becas de la Provincia de Buenos Aires fija el 28/12/2026 como cierre para sus postulantes. Desde Córdoba se postula por el punto focal provincial o directo ante la DNCIN, y el instructivo ITEC 2026 pide que el legajo llegue a más tardar 45 días antes del inicio (01/01/2027, feriado), así que conviene enviarlo hasta el 31/12/2026. Confirmar el plazo en becasinternacionales@mrecic.gov.ar.",
-    "types": [
-      "Mixta"
-    ],
-    "themes": [
-      "Desarrollo productivo",
-      "Emprendedurismo",
-      "Ciencia, tecnología e innovación"
-    ],
-    "amount": "Curso, pasaje Ezeiza–India ida y vuelta, traslados internos, alojamiento, comidas, estipendio para gastos y atención médica de urgencia en hospitales públicos indios (se recomienda sumar un seguro de viaje).",
-    "objective": "Desarrollar capacidades para gestionar el ciclo completo de la innovación en organizaciones: tecnologías emergentes, propiedad intelectual, transferencia tecnológica y estrategias de innovación alineadas con la competitividad.",
-    "eligibility": "Profesionales argentinos de 25 a 45 años (salvo que el curso fije otra edad), con experiencia laboral en el tema, inglés práctico y aptitud médica. Dirigido a responsables de políticas y funcionarios, sector privado, instituciones académicas y de investigación, y profesionales de emprendimiento, propiedad intelectual y transferencia tecnológica.",
-    "requirements": "Enviar en un solo PDF a becasinternacionales@mrecic.gov.ar y becasbilaterales@mrecic.gov.ar (o por el punto focal provincial): nota de solicitud DNCIN 2026; aval de la institución donde trabaja (o dos cartas de autoridades académicas); formulario ITEC en línea, en inglés, impreso y con el informe médico firmado; pasaporte vigente hasta 6 meses después del curso; títulos; certificado de inglés; CV en inglés y certificado de vacuna contra la fiebre amarilla. No se puede postular a dos cursos a la vez.",
-    "links": [
-      "https://www.argentina.gob.ar/educacion/campusargentinaglobal/becas-extranjero/itec-india",
-      "https://www.cancilleria.gob.ar/userfiles/ut/instructivo_itec_-_2026.pdf",
-      "https://www.itecgoi.in/applicant-country?salt3=WXWMwDKppLJe6QkxkoNXEQdmBleMFP8pihqqTzw2qx8=&salt=vgnK19b5Z5vdBOt264tV/g==&salt2=e6JAoSQdpcVqPz3ul8AQjw=="
-    ],
-    "reviewNote": "Datos del curso tomados del boletín provincial del 17/12/2026; el portal ITEC no pudo abrirse para confirmarlos. El plazo sale del instructivo ITEC 2026 de Cancillería. El boletín indica fechas de febrero de 2026; se entiende que es febrero de 2027, como el resto de la tanda.",
-    "extracted": true,
-    "addedAt": "2026-12-18",
-    "verifiedAt": "2026-12-18",
-    "sub": {
-      "eje": 4,
-      "part": 1,
-      "tipo": 1,
-      "contra": 1,
-      "ticket": 0.5,
-      "urg": 0
-    },
-    "subEst": [],
-    "scores": {
-      "s": 4,
-      "o": 1,
-      "e": 2.5
     },
     "estimated": {
       "s": false,
@@ -5407,7 +4842,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-18",
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2027-01-01",
     "sub": {
       "eje": 4,
       "part": 0.5,
@@ -5503,7 +4938,7 @@
     "reviewNote": "Argentina no es miembro de la OCDE: la elegibilidad depende de cada puesto.",
     "extracted": true,
     "addedAt": "2026-12-18",
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2027-01-01",
     "sub": {
       "eje": 2,
       "part": 1,
@@ -5551,7 +4986,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-18",
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2027-01-01",
     "sub": {
       "eje": 4,
       "part": 1,
@@ -5601,7 +5036,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-19",
-    "verifiedAt": "2026-12-26",
+    "verifiedAt": "2027-01-01",
     "sub": {
       "part": 1,
       "tipo": 1,
@@ -5993,7 +5428,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-25",
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2027-01-01",
     "sub": {
       "part": 1,
       "tipo": 0.5,
@@ -6042,7 +5477,7 @@
     "deadlineAt": "2027-01-15T22:59:00Z",
     "extracted": true,
     "addedAt": "2026-12-25",
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2027-01-01",
     "sub": {
       "part": 0.5,
       "tipo": 1,
@@ -6080,7 +5515,7 @@
       "Ciencia, tecnología e innovación",
       "Ambiente y Economía Circular"
     ],
-    "amount": "Gran premio de USD 100.000. En total se reparten más de USD 100.000 en premios no dilutivos, sujetos a lo que se recaude cada año, además de mentorías.",
+    "amount": "Más de USD 100.000 entre el gran premio y otros premios en efectivo no dilutivos (el monto final depende de lo recaudado cada año), además de mentorías.",
     "objective": "Impulsar startups lideradas por estudiantes universitarios que desarrollen tecnologías de clima y energía.",
     "eligibility": "Equipos de al menos dos personas en los que la mitad o más de los fundadores sean estudiantes o posdoctorandos de cualquier universidad del mundo. Incluye universidades de Córdoba y del resto de Argentina. Los equipos constituidos fuera de EE. UU. pueden tener cargos al cobrar el premio.",
     "requirements": "Los miembros que cuentan para el requisito deben estar inscriptos desde el semestre de otoño boreal de 2026 y egresar en diciembre de 2026 o después. La startup debe haber recaudado menos de USD 100.000 en capital dilutivo. La postulación se hace con el formulario en línea.",
@@ -6091,7 +5526,7 @@
     ],
     "extracted": true,
     "addedAt": "2026-12-25",
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2027-01-01",
     "sub": {
       "part": 1,
       "tipo": 1,
